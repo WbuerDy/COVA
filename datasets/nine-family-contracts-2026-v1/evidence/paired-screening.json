@@ -1,0 +1,676 @@
+{
+  "additional_publisher_labeled_source_only": {
+    "families": {
+      "bad_randomness": 4,
+      "front_running": 2
+    },
+    "path": "source-only.jsonl",
+    "rows": 5
+  },
+  "both_fields_compile": 28,
+  "candidate_decisions": [
+    {
+      "basis": "initialize can overwrite authority repeatedly. The proposed initializer modifier alone still permits a first-caller race; the source does not need a strict ordering for takeover.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "access_control",
+      "record_id": "ZKVULN-0007",
+      "row": 7,
+      "source_compiles": true
+    },
+    {
+      "basis": "Reserve B never becomes nonzero. The source already accepts a caller-specified minimum and lacks a reachable price-impact example.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0010",
+      "row": 10,
+      "source_compiles": true
+    },
+    {
+      "basis": "The corrected withdrawal restores the account on a failed low-level CALL; the corrected approval uses a checked token helper. The original has no way to credit its payments mapping. The low-level approval path is directly callable.",
+      "control_compiles": true,
+      "decision": "included_paired",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0012",
+      "row": 12,
+      "source_compiles": true
+    },
+    {
+      "basis": "Unresolved pricing function; both source fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "logic_error",
+      "record_id": "ZKVULN-0016",
+      "row": 16,
+      "source_compiles": false
+    },
+    {
+      "basis": "Publisher control fails compilation against Chainlink Contracts 1.2.0 due to undeclared identifiers. The original field compiles.",
+      "control_compiles": false,
+      "decision": "included_source-only",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-0017",
+      "row": 17,
+      "source_compiles": true
+    },
+    {
+      "basis": "Publisher control fails compilation due to undeclared keyHash and fee. The original field compiles.",
+      "control_compiles": false,
+      "decision": "included_source-only",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-0057",
+      "row": 30,
+      "source_compiles": true
+    },
+    {
+      "basis": "Earlier TIME-05 addresses vesting, outside the present three categories.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-0058",
+      "row": 31,
+      "source_compiles": true
+    },
+    {
+      "basis": "Earlier TIME-06 addresses timed auction settlement; time sensitivity alone does not establish the requested additional family.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-0059",
+      "row": 32,
+      "source_compiles": true
+    },
+    {
+      "basis": "The compiled source has no way to populate payees or shares. The only ignored call is inside that permanently empty loop.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0060",
+      "row": 33,
+      "source_compiles": true
+    },
+    {
+      "basis": "Typed ERC-20 transfer and transferFrom returns. No unchecked low-level operation.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0061",
+      "row": 34,
+      "source_compiles": true
+    },
+    {
+      "basis": "The corrected constructor invokes the pinned OpenZeppelin 4.9.6 UpgradeableBeacon constructor, whose Ownable base records the deployment owner atomically.",
+      "control_compiles": true,
+      "decision": "included_paired",
+      "original_category": "uninitialized_proxy",
+      "record_id": "ZKVULN-0069",
+      "row": 42,
+      "source_compiles": true
+    },
+    {
+      "basis": "The source checks nonzero shares. Missing redemption operation and token address setup conflict with the claimed prior-deposit loss sequence.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "precision_loss",
+      "record_id": "ZKVULN-0072",
+      "row": 45,
+      "source_compiles": true
+    },
+    {
+      "basis": "The cited authorization uses tx.origin. No source-grounded winner based on transaction order corroborates the suggested front-running explanation.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "tx_origin",
+      "record_id": "1010",
+      "row": 67,
+      "source_compiles": true
+    },
+    {
+      "basis": "The corrected wrapper forwards the caller-specified minimum rather than a constant zero. The outcome is contingent on execution by the configured external router; the wrapper is not a full production trading integration.",
+      "control_compiles": true,
+      "decision": "included_paired",
+      "original_category": "front_running",
+      "record_id": "1014",
+      "row": 71,
+      "source_compiles": true
+    },
+    {
+      "basis": "Corrected source replaces deterministic next-index assignment at mint with a caller-bound commitment plus a later computed token ID. Collision handling and broader mint fairness are outside that scoped check.",
+      "control_compiles": true,
+      "decision": "included_paired",
+      "original_category": "front_running",
+      "record_id": "1015",
+      "row": 72,
+      "source_compiles": true
+    },
+    {
+      "basis": "Neither debt nor collateral can be populated. No position with a reachable liquidation outcome in this complete specimen.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "1016",
+      "row": 73,
+      "source_compiles": true
+    },
+    {
+      "basis": "Merkle root is always zero: no constructor or setter. The transfer in the claimed preemption outcome is only a comment.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "1017",
+      "row": 74,
+      "source_compiles": true
+    },
+    {
+      "basis": "Allowance replacement and consumption appear, but all token balances are zero without any mint, deposit, or positive initial balance. No nonzero alternate spending outcome is reachable. Kept as a screening counterexample, not a positive.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "1018",
+      "row": 75,
+      "source_compiles": true
+    },
+    {
+      "basis": "Both fields compile. The proposed new commitment is not bound to the submitting address and the block hash has no expiry check. The control does not fully establish the claimed ordering or randomness protection.",
+      "control_compiles": true,
+      "decision": "included_source-only",
+      "original_category": "front_running",
+      "record_id": "1019",
+      "row": 76,
+      "source_compiles": true
+    },
+    {
+      "basis": "The library setter is unrestricted even after initialization; front-running is not required. The low-level dispatch is checked.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "delegatecall",
+      "record_id": "2002",
+      "row": 79,
+      "source_compiles": true
+    },
+    {
+      "basis": "Typed ERC-20 methods rather than EVM call/send/delegatecall.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "3000",
+      "row": 96,
+      "source_compiles": true
+    },
+    {
+      "basis": "Corrected source requires the success flag before setting the paid state to true.",
+      "control_compiles": true,
+      "decision": "included_paired",
+      "original_category": "unchecked_return",
+      "record_id": "3001",
+      "row": 97,
+      "source_compiles": true
+    },
+    {
+      "basis": "EVM contract creation return code rather than CALL/SEND-family success.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "3002",
+      "row": 98,
+      "source_compiles": true
+    },
+    {
+      "basis": "Corrected source checks the delegatecall result before the counter update.",
+      "control_compiles": true,
+      "decision": "included_paired",
+      "original_category": "unchecked_return",
+      "record_id": "3003",
+      "row": 99,
+      "source_compiles": true
+    },
+    {
+      "basis": "Exactly matches v2 education E033 UncheckedSendPayout after normalizing full declaration tokens. Seven-token Jaccard 1.0. Both source and control compiled; excluded as a duplicate.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "3004",
+      "row": 100,
+      "source_compiles": true
+    },
+    {
+      "basis": "Both source fields compile. The corrected result consumer is internal and has no public/external entry point or caller. It is not a usable VRF callback. The original field has a payable entry and direct outcome-dependent transfer.",
+      "control_compiles": true,
+      "decision": "included_source-only",
+      "original_category": "timestamp_dependence",
+      "record_id": "3010",
+      "row": 106,
+      "source_compiles": true
+    },
+    {
+      "basis": "Clock boundary without an original independent front-running label; closely related to the existing timed-auction exercise.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "3011",
+      "row": 107,
+      "source_compiles": true
+    },
+    {
+      "basis": "Earlier TIME-07 addresses cliff bookkeeping, outside these three categories.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "3012",
+      "row": 108,
+      "source_compiles": true
+    },
+    {
+      "basis": "Reveal delay is timing rather than randomness. All same-block transactions see the same timestamp.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "3013",
+      "row": 109,
+      "source_compiles": true
+    },
+    {
+      "basis": "Append-only chronological records retain submission order for tied timestamps, as the code compares strict greater-than only.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "3014",
+      "row": 110,
+      "source_compiles": true
+    },
+    {
+      "basis": "The text mentions block hashes, but the actual contract records user-supplied prices under a block-number key and does not draw random values.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "price_manipulation",
+      "record_id": "4002",
+      "row": 141,
+      "source_compiles": true
+    },
+    {
+      "basis": "The original compiles with its own IERC20Permit and official imported IERC20. The proposed control refers to interfaces absent from its source field, so the unchanged control fails compilation.",
+      "control_compiles": false,
+      "decision": "included_source-only",
+      "original_category": "signature_replay",
+      "record_id": "PERMIT-001",
+      "row": 153,
+      "source_compiles": true
+    },
+    {
+      "basis": "The declared 0.4.x input uses an address payable parameter unsupported by the pinned 0.4.26 compiler. No edit to the publisher’s specimen.",
+      "control_compiles": true,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "LEGACY-005",
+      "row": 158,
+      "source_compiles": false
+    },
+    {
+      "basis": "The initializer write remains overwriteable. The proposed corrected source also contains an invalid literal.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "uninitialized_proxy",
+      "record_id": "COMPOUND-003",
+      "row": 161,
+      "source_compiles": true
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0752",
+      "row": 251,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0753",
+      "row": 252,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0754",
+      "row": 253,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0759",
+      "row": 254,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0760",
+      "row": 255,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0764",
+      "row": 256,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0773",
+      "row": 257,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0775",
+      "row": 258,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0783",
+      "row": 259,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0797",
+      "row": 260,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0802",
+      "row": 261,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed swap/approve templates; undefined state/declarations prevent compiling both fields.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "front_running",
+      "record_id": "ZKVULN-0836",
+      "row": 262,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0966",
+      "row": 274,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0967",
+      "row": 275,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0968",
+      "row": 276,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0969",
+      "row": 277,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0970",
+      "row": 278,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0971",
+      "row": 279,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0973",
+      "row": 280,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0981",
+      "row": 281,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0987",
+      "row": 282,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-0994",
+      "row": 283,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-1000",
+      "row": 284,
+      "source_compiles": false
+    },
+    {
+      "basis": "One of two renamed unchecked templates; raw expressions appear outside a function or required declarations are missing. Both fields fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "unchecked_return",
+      "record_id": "ZKVULN-1008",
+      "row": 285,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1608",
+      "row": 332,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1609",
+      "row": 333,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1610",
+      "row": 334,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1611",
+      "row": 335,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1613",
+      "row": 336,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1619",
+      "row": 337,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1624",
+      "row": 338,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1646",
+      "row": 339,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1650",
+      "row": 340,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1673",
+      "row": 341,
+      "source_compiles": false
+    },
+    {
+      "basis": "Generic renamed timestamp-modulo lottery or generic one-year gate template; source and proposed control fail compilation.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "timestamp_dependence",
+      "record_id": "ZKVULN-1692",
+      "row": 342,
+      "source_compiles": false
+    },
+    {
+      "basis": "The target and corrected fields omit IERC20. The description of interleaving between statements within the same transaction is not supported by the code.",
+      "control_compiles": false,
+      "decision": "excluded",
+      "original_category": "vault_inflation",
+      "record_id": "vault_singleassetvault",
+      "row": 397,
+      "source_compiles": false
+    }
+  ],
+  "combined_source_classification_only": {
+    "distinct_programs": 11,
+    "families": {
+      "bad_randomness": 4,
+      "front_running": 5,
+      "unchecked_low_level_calls": 3
+    }
+  },
+  "compiler_examined": 70,
+  "input_records": 419,
+  "limits": [
+    "A source-only specimen must not be represented as a validated fix or as a real production audit. Among the source-only examples, two control fields compile but have missing or incomplete operational protection; three controls do not compile.",
+    "There is no independent bad-randomness category among the 19 author categories. All four accepted bad_randomness projections cite a publisher statement about the on-chain lottery inputs and the corresponding source operation.",
+    "The 11 sources are one controlled teaching publication, not 11 independent projects. The public cleaned card has no explicit project-wide license.",
+    "The checked compiler inputs used unmodified strings with pinned library versions. No target was deployed or executed. Economic impact and completeness of the surrounding project were not asserted."
+  ],
+  "original_relevant_tags": {
+    "front_running": 19,
+    "timestamp_dependence": 20,
+    "unchecked_return": 21
+  },
+  "provided_419_record_json_sha256": "996bae4801084e70838e8925f78aabc47a3db08fb3c6fdbe44ed6bdf293ebaa4",
+  "public_parquet_sha256": "06745e76de4dfe4f80072a1a10bfbee84c7ed303aade6bac9e1b2eafcd17aee1",
+  "scope_verified_pairs": {
+    "families": {
+      "front_running": 3,
+      "unchecked_low_level_calls": 3
+    },
+    "path": "rows.jsonl",
+    "rows": 6
+  },
+  "selected_source_group_count": 1,
+  "source": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/commit/622b974c81c9b27c74d1f9212064a623285f8b83"
+}

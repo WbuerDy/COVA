@@ -1,0 +1,20 @@
+{
+  "SWC-100": "Function default visibility enabling unintended access",
+  "SWC-101": "Integer overflow and underflow",
+  "SWC-104": "Unchecked call return value",
+  "SWC-105": "Unprotected Ether withdrawal",
+  "SWC-106": "Unprotected SELFDESTRUCT instruction",
+  "SWC-107": "Reentrancy",
+  "SWC-109": "Uninitialized local storage pointer; not an uninitialized scalar state variable",
+  "SWC-112": "Delegatecall to an untrusted callee",
+  "SWC-113": "Denial of service with failed call",
+  "SWC-114": "Transaction order dependence",
+  "SWC-115": "Authorization through tx.origin",
+  "SWC-116": "Block values as a proxy for time",
+  "SWC-118": "Incorrect constructor name",
+  "SWC-120": "Weak randomness from chain attributes",
+  "SWC-124": "Write to arbitrary storage location",
+  "SWC-128": "Denial of service with block gas limit; not merely a gas optimization issue",
+  "short_address": "Short address / ABI input length issue (benchmark label, not an SWC ID)",
+  "no_target": "No target vulnerability found within the analyzed scope; not a safety proof"
+}

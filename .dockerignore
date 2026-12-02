@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!pyproject.toml
+!requirements.txt
+!contract_evidence/
+!contract_evidence/**
+**/__pycache__/
+**/*.pyc

@@ -1,0 +1,42 @@
+[
+  {
+    "query": "\"weak randomness\" solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22weak+randomness%22+solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"predictable randomness\" solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22predictable+randomness%22+solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"unchecked low-level\" solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22unchecked+low-level%22+solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"unchecked call\" solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22unchecked+call%22+solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"bad randomness\" solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22bad+randomness%22+solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"\u77ed\u5730\u5740\" Solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22%E7%9F%AD%E5%9C%B0%E5%9D%80%22+Solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"short address\" Solidity in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22short+address%22+Solidity+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  },
+  {
+    "query": "\"timestamp manipulation\" solidity training in:readme",
+    "url": "https://api.github.com/search/repositories?q=%22timestamp+manipulation%22+solidity+training+in%3Areadme+created%3A2026-01-01..2026-11-22&per_page=75&sort=stars",
+    "as_of": "2026-11-22"
+  }
+]

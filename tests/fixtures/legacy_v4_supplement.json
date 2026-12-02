@@ -1,0 +1,2819 @@
+{
+  "record": {
+    "id": "legacy-batch",
+    "source": "library L {function sub(uint x,uint y) internal returns(uint){require(x>=y);return x-y;}function add(uint x,uint y) internal returns(uint){return x+y;}} contract C {function f(uint a,uint b) public returns(uint){return L.sub(a,b)+L.add(a,b);}}",
+    "evidence": [
+      {
+        "id": "r1",
+        "source": "fixture",
+        "category": "SWC-101",
+        "snapshot_id": "165dcdeb32704b149faadddf7f0104aa173ae8dc2ab2d4f3e3ce1820d21f95e8",
+        "quotes": [
+          "L.sub(a,b)"
+        ]
+      }
+    ]
+  },
+  "labels": {
+    "SWC-101": "Arithmetic",
+    "no_target": "None"
+  },
+  "row": {
+    "protocol_version": 4,
+    "evidence_packet": {
+      "schema_version": 1,
+      "source_policy": "strict_no_source",
+      "candidates": [
+        {
+          "id": "C1",
+          "category": "SWC-101",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "F2",
+            "F3",
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "M1",
+            "O1",
+            "O2",
+            "R1",
+            "S1",
+            "S2"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "unknown",
+              "support": "unknown",
+              "scope": "unknown",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R1"
+              ]
+            }
+          ]
+        }
+      ],
+      "compiler": {
+        "status": "unknown",
+        "version": null
+      },
+      "evidence": [
+        {
+          "id": "F1",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "internal"
+        },
+        {
+          "id": "F2",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "internal"
+        },
+        {
+          "id": "F3",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "public"
+        },
+        {
+          "id": "O1",
+          "kind": "operation",
+          "operation": "arithmetic",
+          "function_id": "F3",
+          "order": 0,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X1"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X2"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O2",
+          "kind": "operation",
+          "operation": "call",
+          "function_id": "F3",
+          "order": 1,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X1"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X2"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "G1",
+          "kind": "guard",
+          "guard_kind": "require",
+          "function_id": "F1",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "condition": {
+            "kind": "binary",
+            "operator": ">=",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V4",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V5",
+                "role": "unknown_symbol"
+              }
+            ]
+          },
+          "operation_relations": [],
+          "block_ids": [
+            "B3",
+            "B4"
+          ],
+          "control_ids": []
+        },
+        {
+          "id": "G2",
+          "kind": "control_transfer",
+          "function_id": "F1",
+          "order": 2,
+          "applicability": "not_proven",
+          "control_path": [],
+          "effect": "function_return",
+          "block_ids": [
+            "B3",
+            "B4"
+          ],
+          "expression": {
+            "kind": "binary",
+            "operator": "-",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V4",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V5",
+                "role": "unknown_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "id": "G3",
+          "kind": "control_transfer",
+          "function_id": "F2",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "effect": "function_return",
+          "block_ids": [
+            "B3",
+            "B5"
+          ],
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V6",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V7",
+                "role": "unknown_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "id": "G4",
+          "kind": "control_transfer",
+          "function_id": "F3",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "effect": "function_return",
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X1"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X2"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D1",
+          "kind": "call_relation",
+          "function_id": "F3",
+          "order": 1,
+          "target_function_ids": [
+            "F1"
+          ],
+          "resolution": "lexical_candidate",
+          "control_path": [],
+          "binding_basis": "lexical_declaration",
+          "alternatives": [
+            {
+              "target_function_id": "F1",
+              "binding_status": "bound_syntax",
+              "argument_bindings": [
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  }
+                },
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                }
+              ],
+              "summary_id": "S1"
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "kind": "call_relation",
+          "function_id": "F3",
+          "order": 3,
+          "target_function_ids": [
+            "F2"
+          ],
+          "resolution": "lexical_candidate",
+          "control_path": [],
+          "binding_basis": "lexical_declaration",
+          "alternatives": [
+            {
+              "target_function_id": "F2",
+              "binding_status": "bound_syntax",
+              "argument_bindings": [
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  }
+                },
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                }
+              ],
+              "summary_id": "S2"
+            }
+          ]
+        },
+        {
+          "id": "S1",
+          "kind": "library_summary",
+          "function_id": "F1",
+          "precondition_kinds": [
+            "unspecified_caller_assumptions"
+          ],
+          "preconditions": [
+            {
+              "kind": "unspecified_caller_assumptions",
+              "status": "assumption_not_verified",
+              "expression": {
+                "kind": "unknown_expression"
+              }
+            }
+          ],
+          "check_ids": [
+            "G1"
+          ],
+          "conditional_effects": [
+            {
+              "effect": "return",
+              "order": 2,
+              "condition_status": "reachable_execution_required",
+              "control_path": [],
+              "expression": {
+                "kind": "binary",
+                "operator": "-",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "conditional_not_verified"
+        },
+        {
+          "id": "S2",
+          "kind": "library_summary",
+          "function_id": "F2",
+          "precondition_kinds": [
+            "unspecified_caller_assumptions"
+          ],
+          "preconditions": [
+            {
+              "kind": "unspecified_caller_assumptions",
+              "status": "assumption_not_verified",
+              "expression": {
+                "kind": "unknown_expression"
+              }
+            }
+          ],
+          "check_ids": [],
+          "conditional_effects": [
+            {
+              "effect": "return",
+              "order": 0,
+              "condition_status": "reachable_execution_required",
+              "control_path": [],
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "conditional_not_verified"
+        },
+        {
+          "id": "M1",
+          "kind": "missing_fact",
+          "missing_kind": "library_implementation",
+          "candidate_ids": [
+            "C1"
+          ],
+          "related_ids": [
+            "F2",
+            "S2"
+          ]
+        },
+        {
+          "id": "R1",
+          "kind": "report",
+          "run_id": "T1",
+          "category": "SWC-101",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O1"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        }
+      ],
+      "tool_runs": [
+        {
+          "id": "T1",
+          "tool": "other",
+          "status": "unknown",
+          "supports": null,
+          "scope": "unknown",
+          "target_report_count": 1,
+          "unmapped_report_count": 0
+        }
+      ],
+      "coverage": {
+        "status": "candidate_evidence_available",
+        "scope_kind": "target_candidate_context",
+        "target_candidate_count": 1,
+        "target_report_count": 1,
+        "excluded_unmapped_reports": 0,
+        "selected_function_count": 3,
+        "total_function_count": 3,
+        "unreported_categories": [],
+        "omitted_context_function_count": 0,
+        "omitted_context_operation_count": 3
+      },
+      "semantics": [
+        "reports_are_hypotheses_not_verdicts",
+        "unknown_capability_or_tool_silence_is_not_negative_evidence",
+        "syntactic_order_is_not_execution_or_dominance_proof",
+        "guards_apply_only_within_their_recorded_scope",
+        "library_checks_do_not_protect_unrelated_operations",
+        "conditional_library_effects_require_reachable_execution",
+        "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+        "omitted_and_unmapped_evidence_cannot_establish_safety",
+        "no_source_or_unrestricted_text_is_available_in_this_packet",
+        "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+      ],
+      "symbol_types": [
+        {
+          "id": "V1",
+          "type_family": "unknown",
+          "type_basis": "unknown"
+        },
+        {
+          "id": "V2",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V3",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V4",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V5",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V6",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V7",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        }
+      ]
+    },
+    "final_evidence_packet": {
+      "schema_version": 1,
+      "source_policy": "strict_no_source",
+      "candidates": [
+        {
+          "id": "C1",
+          "category": "SWC-101",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "F2",
+            "F3",
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "M1",
+            "O1",
+            "O2",
+            "O3",
+            "O4",
+            "O5",
+            "R1",
+            "S1",
+            "S2"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "unknown",
+              "support": "unknown",
+              "scope": "unknown",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R1"
+              ]
+            }
+          ]
+        }
+      ],
+      "compiler": {
+        "status": "unknown",
+        "version": null
+      },
+      "evidence": [
+        {
+          "id": "F1",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "internal"
+        },
+        {
+          "id": "F2",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "internal"
+        },
+        {
+          "id": "F3",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "public"
+        },
+        {
+          "id": "O1",
+          "kind": "operation",
+          "operation": "arithmetic",
+          "function_id": "F3",
+          "order": 0,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X1"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X2"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O2",
+          "kind": "operation",
+          "operation": "call",
+          "function_id": "F3",
+          "order": 1,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X1"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X2"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "G1",
+          "kind": "guard",
+          "guard_kind": "require",
+          "function_id": "F1",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "condition": {
+            "kind": "binary",
+            "operator": ">=",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V4",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V5",
+                "role": "unknown_symbol"
+              }
+            ]
+          },
+          "operation_relations": [],
+          "block_ids": [
+            "B3",
+            "B4"
+          ],
+          "control_ids": []
+        },
+        {
+          "id": "G2",
+          "kind": "control_transfer",
+          "function_id": "F1",
+          "order": 2,
+          "applicability": "not_proven",
+          "control_path": [],
+          "effect": "function_return",
+          "block_ids": [
+            "B3",
+            "B4"
+          ],
+          "expression": {
+            "kind": "binary",
+            "operator": "-",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V4",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V5",
+                "role": "unknown_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "id": "G3",
+          "kind": "control_transfer",
+          "function_id": "F2",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "effect": "function_return",
+          "block_ids": [
+            "B3",
+            "B5"
+          ],
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V6",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V7",
+                "role": "unknown_symbol"
+              }
+            ]
+          }
+        },
+        {
+          "id": "G4",
+          "kind": "control_transfer",
+          "function_id": "F3",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "effect": "function_return",
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X1"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "unknown_symbol"
+                  },
+                  "member_id": "X2"
+                },
+                "arguments": [
+                  {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "D1",
+          "kind": "call_relation",
+          "function_id": "F3",
+          "order": 1,
+          "target_function_ids": [
+            "F1"
+          ],
+          "resolution": "lexical_candidate",
+          "control_path": [],
+          "binding_basis": "lexical_declaration",
+          "alternatives": [
+            {
+              "target_function_id": "F1",
+              "binding_status": "bound_syntax",
+              "argument_bindings": [
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  }
+                },
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                }
+              ],
+              "summary_id": "S1"
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "kind": "call_relation",
+          "function_id": "F3",
+          "order": 3,
+          "target_function_ids": [
+            "F2"
+          ],
+          "resolution": "lexical_candidate",
+          "control_path": [],
+          "binding_basis": "lexical_declaration",
+          "alternatives": [
+            {
+              "target_function_id": "F2",
+              "binding_status": "bound_syntax",
+              "argument_bindings": [
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "unknown_symbol"
+                  }
+                },
+                {
+                  "parameter": {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  },
+                  "argument": {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "unknown_symbol"
+                  }
+                }
+              ],
+              "summary_id": "S2"
+            }
+          ]
+        },
+        {
+          "id": "S1",
+          "kind": "library_summary",
+          "function_id": "F1",
+          "precondition_kinds": [
+            "unspecified_caller_assumptions"
+          ],
+          "preconditions": [
+            {
+              "kind": "unspecified_caller_assumptions",
+              "status": "assumption_not_verified",
+              "expression": {
+                "kind": "unknown_expression"
+              }
+            }
+          ],
+          "check_ids": [
+            "G1"
+          ],
+          "conditional_effects": [
+            {
+              "effect": "return",
+              "order": 2,
+              "condition_status": "reachable_execution_required",
+              "control_path": [],
+              "expression": {
+                "kind": "binary",
+                "operator": "-",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "conditional_not_verified"
+        },
+        {
+          "id": "S2",
+          "kind": "library_summary",
+          "function_id": "F2",
+          "precondition_kinds": [
+            "unspecified_caller_assumptions"
+          ],
+          "preconditions": [
+            {
+              "kind": "unspecified_caller_assumptions",
+              "status": "assumption_not_verified",
+              "expression": {
+                "kind": "unknown_expression"
+              }
+            }
+          ],
+          "check_ids": [],
+          "conditional_effects": [
+            {
+              "effect": "return",
+              "order": 0,
+              "condition_status": "reachable_execution_required",
+              "control_path": [],
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            }
+          ],
+          "status": "conditional_not_verified"
+        },
+        {
+          "id": "M1",
+          "kind": "missing_fact",
+          "missing_kind": "library_implementation",
+          "candidate_ids": [
+            "C1"
+          ],
+          "related_ids": [
+            "F2",
+            "S2"
+          ]
+        },
+        {
+          "id": "R1",
+          "kind": "report",
+          "run_id": "T1",
+          "category": "SWC-101",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O1"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        },
+        {
+          "id": "O3",
+          "kind": "operation",
+          "operation": "arithmetic",
+          "function_id": "F2",
+          "order": 0,
+          "block_ids": [
+            "B3",
+            "B5"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "binary",
+            "operator": "+",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V6",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V7",
+                "role": "unknown_symbol"
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O4",
+          "kind": "operation",
+          "operation": "call",
+          "function_id": "F1",
+          "order": 0,
+          "block_ids": [
+            "B3",
+            "B4"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "call",
+            "callee": {
+              "kind": "builtin",
+              "role": "require"
+            },
+            "arguments": [
+              {
+                "kind": "binary",
+                "operator": ">=",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O5",
+          "kind": "operation",
+          "operation": "arithmetic",
+          "function_id": "F1",
+          "order": 2,
+          "block_ids": [
+            "B3",
+            "B4"
+          ],
+          "indexing_mode": "lexical_fallback",
+          "expression": {
+            "kind": "binary",
+            "operator": "-",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V4",
+                "role": "unknown_symbol"
+              },
+              {
+                "kind": "symbol",
+                "id": "V5",
+                "role": "unknown_symbol"
+              }
+            ]
+          },
+          "control_path": []
+        }
+      ],
+      "tool_runs": [
+        {
+          "id": "T1",
+          "tool": "other",
+          "status": "unknown",
+          "supports": null,
+          "scope": "unknown",
+          "target_report_count": 1,
+          "unmapped_report_count": 0
+        }
+      ],
+      "coverage": {
+        "status": "candidate_evidence_available",
+        "scope_kind": "target_candidate_context",
+        "target_candidate_count": 1,
+        "target_report_count": 1,
+        "excluded_unmapped_reports": 0,
+        "selected_function_count": 3,
+        "total_function_count": 3,
+        "unreported_categories": [],
+        "omitted_context_function_count": 0,
+        "omitted_context_operation_count": 3
+      },
+      "semantics": [
+        "reports_are_hypotheses_not_verdicts",
+        "unknown_capability_or_tool_silence_is_not_negative_evidence",
+        "syntactic_order_is_not_execution_or_dominance_proof",
+        "guards_apply_only_within_their_recorded_scope",
+        "library_checks_do_not_protect_unrelated_operations",
+        "conditional_library_effects_require_reachable_execution",
+        "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+        "omitted_and_unmapped_evidence_cannot_establish_safety",
+        "no_source_or_unrestricted_text_is_available_in_this_packet",
+        "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+      ],
+      "symbol_types": [
+        {
+          "id": "V1",
+          "type_family": "unknown",
+          "type_basis": "unknown"
+        },
+        {
+          "id": "V2",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V3",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V4",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V5",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V6",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        },
+        {
+          "id": "V7",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "lexical_declaration"
+        }
+      ]
+    },
+    "evidence_versions": [
+      {
+        "packet": {
+          "schema_version": 1,
+          "source_policy": "strict_no_source",
+          "candidates": [
+            {
+              "id": "C1",
+              "category": "SWC-101",
+              "alignment": "aligned",
+              "evidence_ids": [
+                "D1",
+                "D2",
+                "F1",
+                "F2",
+                "F3",
+                "G1",
+                "G2",
+                "G3",
+                "G4",
+                "M1",
+                "O1",
+                "O2",
+                "R1",
+                "S1",
+                "S2"
+              ],
+              "tool_observations": [
+                {
+                  "run_id": "T1",
+                  "status": "unknown",
+                  "support": "unknown",
+                  "scope": "unknown",
+                  "observation": "reported",
+                  "polarity": "support",
+                  "report_ids": [
+                    "R1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "compiler": {
+            "status": "unknown",
+            "version": null
+          },
+          "evidence": [
+            {
+              "id": "F1",
+              "kind": "function",
+              "file_id": "P1",
+              "function_kind": "function",
+              "visibility": "internal"
+            },
+            {
+              "id": "F2",
+              "kind": "function",
+              "file_id": "P1",
+              "function_kind": "function",
+              "visibility": "internal"
+            },
+            {
+              "id": "F3",
+              "kind": "function",
+              "file_id": "P1",
+              "function_kind": "function",
+              "visibility": "public"
+            },
+            {
+              "id": "O1",
+              "kind": "operation",
+              "operation": "arithmetic",
+              "function_id": "F3",
+              "order": 0,
+              "block_ids": [
+                "B1",
+                "B2"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X1"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X2"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "control_path": []
+            },
+            {
+              "id": "O2",
+              "kind": "operation",
+              "operation": "call",
+              "function_id": "F3",
+              "order": 1,
+              "block_ids": [
+                "B1",
+                "B2"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X1"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X2"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "control_path": []
+            },
+            {
+              "id": "G1",
+              "kind": "guard",
+              "guard_kind": "require",
+              "function_id": "F1",
+              "order": 0,
+              "applicability": "not_proven",
+              "control_path": [],
+              "condition": {
+                "kind": "binary",
+                "operator": ">=",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              "operation_relations": [],
+              "block_ids": [
+                "B3",
+                "B4"
+              ],
+              "control_ids": []
+            },
+            {
+              "id": "G2",
+              "kind": "control_transfer",
+              "function_id": "F1",
+              "order": 2,
+              "applicability": "not_proven",
+              "control_path": [],
+              "effect": "function_return",
+              "block_ids": [
+                "B3",
+                "B4"
+              ],
+              "expression": {
+                "kind": "binary",
+                "operator": "-",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "G3",
+              "kind": "control_transfer",
+              "function_id": "F2",
+              "order": 0,
+              "applicability": "not_proven",
+              "control_path": [],
+              "effect": "function_return",
+              "block_ids": [
+                "B3",
+                "B5"
+              ],
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "G4",
+              "kind": "control_transfer",
+              "function_id": "F3",
+              "order": 0,
+              "applicability": "not_proven",
+              "control_path": [],
+              "effect": "function_return",
+              "block_ids": [
+                "B1",
+                "B2"
+              ],
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X1"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X2"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "D1",
+              "kind": "call_relation",
+              "function_id": "F3",
+              "order": 1,
+              "target_function_ids": [
+                "F1"
+              ],
+              "resolution": "lexical_candidate",
+              "control_path": [],
+              "binding_basis": "lexical_declaration",
+              "alternatives": [
+                {
+                  "target_function_id": "F1",
+                  "binding_status": "bound_syntax",
+                  "argument_bindings": [
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V4",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      }
+                    },
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V5",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    }
+                  ],
+                  "summary_id": "S1"
+                }
+              ]
+            },
+            {
+              "id": "D2",
+              "kind": "call_relation",
+              "function_id": "F3",
+              "order": 3,
+              "target_function_ids": [
+                "F2"
+              ],
+              "resolution": "lexical_candidate",
+              "control_path": [],
+              "binding_basis": "lexical_declaration",
+              "alternatives": [
+                {
+                  "target_function_id": "F2",
+                  "binding_status": "bound_syntax",
+                  "argument_bindings": [
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V6",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      }
+                    },
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V7",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    }
+                  ],
+                  "summary_id": "S2"
+                }
+              ]
+            },
+            {
+              "id": "S1",
+              "kind": "library_summary",
+              "function_id": "F1",
+              "precondition_kinds": [
+                "unspecified_caller_assumptions"
+              ],
+              "preconditions": [
+                {
+                  "kind": "unspecified_caller_assumptions",
+                  "status": "assumption_not_verified",
+                  "expression": {
+                    "kind": "unknown_expression"
+                  }
+                }
+              ],
+              "check_ids": [
+                "G1"
+              ],
+              "conditional_effects": [
+                {
+                  "effect": "return",
+                  "order": 2,
+                  "condition_status": "reachable_execution_required",
+                  "control_path": [],
+                  "expression": {
+                    "kind": "binary",
+                    "operator": "-",
+                    "operands": [
+                      {
+                        "kind": "symbol",
+                        "id": "V4",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V5",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "status": "conditional_not_verified"
+            },
+            {
+              "id": "S2",
+              "kind": "library_summary",
+              "function_id": "F2",
+              "precondition_kinds": [
+                "unspecified_caller_assumptions"
+              ],
+              "preconditions": [
+                {
+                  "kind": "unspecified_caller_assumptions",
+                  "status": "assumption_not_verified",
+                  "expression": {
+                    "kind": "unknown_expression"
+                  }
+                }
+              ],
+              "check_ids": [],
+              "conditional_effects": [
+                {
+                  "effect": "return",
+                  "order": 0,
+                  "condition_status": "reachable_execution_required",
+                  "control_path": [],
+                  "expression": {
+                    "kind": "binary",
+                    "operator": "+",
+                    "operands": [
+                      {
+                        "kind": "symbol",
+                        "id": "V6",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V7",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "status": "conditional_not_verified"
+            },
+            {
+              "id": "M1",
+              "kind": "missing_fact",
+              "missing_kind": "library_implementation",
+              "candidate_ids": [
+                "C1"
+              ],
+              "related_ids": [
+                "F2",
+                "S2"
+              ]
+            },
+            {
+              "id": "R1",
+              "kind": "report",
+              "run_id": "T1",
+              "category": "SWC-101",
+              "polarity": "support",
+              "alignment": "aligned",
+              "operation_ids": [
+                "O1"
+              ],
+              "parent_report_ids": [],
+              "provenance_status": "no_parent_refs"
+            }
+          ],
+          "tool_runs": [
+            {
+              "id": "T1",
+              "tool": "other",
+              "status": "unknown",
+              "supports": null,
+              "scope": "unknown",
+              "target_report_count": 1,
+              "unmapped_report_count": 0
+            }
+          ],
+          "coverage": {
+            "status": "candidate_evidence_available",
+            "scope_kind": "target_candidate_context",
+            "target_candidate_count": 1,
+            "target_report_count": 1,
+            "excluded_unmapped_reports": 0,
+            "selected_function_count": 3,
+            "total_function_count": 3,
+            "unreported_categories": [],
+            "omitted_context_function_count": 0,
+            "omitted_context_operation_count": 3
+          },
+          "semantics": [
+            "reports_are_hypotheses_not_verdicts",
+            "unknown_capability_or_tool_silence_is_not_negative_evidence",
+            "syntactic_order_is_not_execution_or_dominance_proof",
+            "guards_apply_only_within_their_recorded_scope",
+            "library_checks_do_not_protect_unrelated_operations",
+            "conditional_library_effects_require_reachable_execution",
+            "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+            "omitted_and_unmapped_evidence_cannot_establish_safety",
+            "no_source_or_unrestricted_text_is_available_in_this_packet",
+            "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+          ],
+          "symbol_types": [
+            {
+              "id": "V1",
+              "type_family": "unknown",
+              "type_basis": "unknown"
+            },
+            {
+              "id": "V2",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V3",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V4",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V5",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V6",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V7",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            }
+          ]
+        },
+        "packet_sha256": "29dd37961e8764729e7b5a781ee681d3bc05b00e750dabef7081ffb70241f1f1"
+      },
+      {
+        "packet": {
+          "schema_version": 1,
+          "source_policy": "strict_no_source",
+          "candidates": [
+            {
+              "id": "C1",
+              "category": "SWC-101",
+              "alignment": "aligned",
+              "evidence_ids": [
+                "D1",
+                "D2",
+                "F1",
+                "F2",
+                "F3",
+                "G1",
+                "G2",
+                "G3",
+                "G4",
+                "M1",
+                "O1",
+                "O2",
+                "O3",
+                "O4",
+                "O5",
+                "R1",
+                "S1",
+                "S2"
+              ],
+              "tool_observations": [
+                {
+                  "run_id": "T1",
+                  "status": "unknown",
+                  "support": "unknown",
+                  "scope": "unknown",
+                  "observation": "reported",
+                  "polarity": "support",
+                  "report_ids": [
+                    "R1"
+                  ]
+                }
+              ]
+            }
+          ],
+          "compiler": {
+            "status": "unknown",
+            "version": null
+          },
+          "evidence": [
+            {
+              "id": "F1",
+              "kind": "function",
+              "file_id": "P1",
+              "function_kind": "function",
+              "visibility": "internal"
+            },
+            {
+              "id": "F2",
+              "kind": "function",
+              "file_id": "P1",
+              "function_kind": "function",
+              "visibility": "internal"
+            },
+            {
+              "id": "F3",
+              "kind": "function",
+              "file_id": "P1",
+              "function_kind": "function",
+              "visibility": "public"
+            },
+            {
+              "id": "O1",
+              "kind": "operation",
+              "operation": "arithmetic",
+              "function_id": "F3",
+              "order": 0,
+              "block_ids": [
+                "B1",
+                "B2"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X1"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X2"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "control_path": []
+            },
+            {
+              "id": "O2",
+              "kind": "operation",
+              "operation": "call",
+              "function_id": "F3",
+              "order": 1,
+              "block_ids": [
+                "B1",
+                "B2"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X1"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X2"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "control_path": []
+            },
+            {
+              "id": "G1",
+              "kind": "guard",
+              "guard_kind": "require",
+              "function_id": "F1",
+              "order": 0,
+              "applicability": "not_proven",
+              "control_path": [],
+              "condition": {
+                "kind": "binary",
+                "operator": ">=",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              "operation_relations": [],
+              "block_ids": [
+                "B3",
+                "B4"
+              ],
+              "control_ids": []
+            },
+            {
+              "id": "G2",
+              "kind": "control_transfer",
+              "function_id": "F1",
+              "order": 2,
+              "applicability": "not_proven",
+              "control_path": [],
+              "effect": "function_return",
+              "block_ids": [
+                "B3",
+                "B4"
+              ],
+              "expression": {
+                "kind": "binary",
+                "operator": "-",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "G3",
+              "kind": "control_transfer",
+              "function_id": "F2",
+              "order": 0,
+              "applicability": "not_proven",
+              "control_path": [],
+              "effect": "function_return",
+              "block_ids": [
+                "B3",
+                "B5"
+              ],
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "G4",
+              "kind": "control_transfer",
+              "function_id": "F3",
+              "order": 0,
+              "applicability": "not_proven",
+              "control_path": [],
+              "effect": "function_return",
+              "block_ids": [
+                "B1",
+                "B2"
+              ],
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X1"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "call",
+                    "callee": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "unknown_symbol"
+                      },
+                      "member_id": "X2"
+                    },
+                    "arguments": [
+                      {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "id": "D1",
+              "kind": "call_relation",
+              "function_id": "F3",
+              "order": 1,
+              "target_function_ids": [
+                "F1"
+              ],
+              "resolution": "lexical_candidate",
+              "control_path": [],
+              "binding_basis": "lexical_declaration",
+              "alternatives": [
+                {
+                  "target_function_id": "F1",
+                  "binding_status": "bound_syntax",
+                  "argument_bindings": [
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V4",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      }
+                    },
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V5",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    }
+                  ],
+                  "summary_id": "S1"
+                }
+              ]
+            },
+            {
+              "id": "D2",
+              "kind": "call_relation",
+              "function_id": "F3",
+              "order": 3,
+              "target_function_ids": [
+                "F2"
+              ],
+              "resolution": "lexical_candidate",
+              "control_path": [],
+              "binding_basis": "lexical_declaration",
+              "alternatives": [
+                {
+                  "target_function_id": "F2",
+                  "binding_status": "bound_syntax",
+                  "argument_bindings": [
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V6",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "unknown_symbol"
+                      }
+                    },
+                    {
+                      "parameter": {
+                        "kind": "symbol",
+                        "id": "V7",
+                        "role": "unknown_symbol"
+                      },
+                      "argument": {
+                        "kind": "symbol",
+                        "id": "V3",
+                        "role": "unknown_symbol"
+                      }
+                    }
+                  ],
+                  "summary_id": "S2"
+                }
+              ]
+            },
+            {
+              "id": "S1",
+              "kind": "library_summary",
+              "function_id": "F1",
+              "precondition_kinds": [
+                "unspecified_caller_assumptions"
+              ],
+              "preconditions": [
+                {
+                  "kind": "unspecified_caller_assumptions",
+                  "status": "assumption_not_verified",
+                  "expression": {
+                    "kind": "unknown_expression"
+                  }
+                }
+              ],
+              "check_ids": [
+                "G1"
+              ],
+              "conditional_effects": [
+                {
+                  "effect": "return",
+                  "order": 2,
+                  "condition_status": "reachable_execution_required",
+                  "control_path": [],
+                  "expression": {
+                    "kind": "binary",
+                    "operator": "-",
+                    "operands": [
+                      {
+                        "kind": "symbol",
+                        "id": "V4",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V5",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "status": "conditional_not_verified"
+            },
+            {
+              "id": "S2",
+              "kind": "library_summary",
+              "function_id": "F2",
+              "precondition_kinds": [
+                "unspecified_caller_assumptions"
+              ],
+              "preconditions": [
+                {
+                  "kind": "unspecified_caller_assumptions",
+                  "status": "assumption_not_verified",
+                  "expression": {
+                    "kind": "unknown_expression"
+                  }
+                }
+              ],
+              "check_ids": [],
+              "conditional_effects": [
+                {
+                  "effect": "return",
+                  "order": 0,
+                  "condition_status": "reachable_execution_required",
+                  "control_path": [],
+                  "expression": {
+                    "kind": "binary",
+                    "operator": "+",
+                    "operands": [
+                      {
+                        "kind": "symbol",
+                        "id": "V6",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V7",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "status": "conditional_not_verified"
+            },
+            {
+              "id": "M1",
+              "kind": "missing_fact",
+              "missing_kind": "library_implementation",
+              "candidate_ids": [
+                "C1"
+              ],
+              "related_ids": [
+                "F2",
+                "S2"
+              ]
+            },
+            {
+              "id": "R1",
+              "kind": "report",
+              "run_id": "T1",
+              "category": "SWC-101",
+              "polarity": "support",
+              "alignment": "aligned",
+              "operation_ids": [
+                "O1"
+              ],
+              "parent_report_ids": [],
+              "provenance_status": "no_parent_refs"
+            },
+            {
+              "id": "O3",
+              "kind": "operation",
+              "operation": "arithmetic",
+              "function_id": "F2",
+              "order": 0,
+              "block_ids": [
+                "B3",
+                "B5"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "binary",
+                "operator": "+",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V6",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V7",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              "control_path": []
+            },
+            {
+              "id": "O4",
+              "kind": "operation",
+              "operation": "call",
+              "function_id": "F1",
+              "order": 0,
+              "block_ids": [
+                "B3",
+                "B4"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "call",
+                "callee": {
+                  "kind": "builtin",
+                  "role": "require"
+                },
+                "arguments": [
+                  {
+                    "kind": "binary",
+                    "operator": ">=",
+                    "operands": [
+                      {
+                        "kind": "symbol",
+                        "id": "V4",
+                        "role": "unknown_symbol"
+                      },
+                      {
+                        "kind": "symbol",
+                        "id": "V5",
+                        "role": "unknown_symbol"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "control_path": []
+            },
+            {
+              "id": "O5",
+              "kind": "operation",
+              "operation": "arithmetic",
+              "function_id": "F1",
+              "order": 2,
+              "block_ids": [
+                "B3",
+                "B4"
+              ],
+              "indexing_mode": "lexical_fallback",
+              "expression": {
+                "kind": "binary",
+                "operator": "-",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V4",
+                    "role": "unknown_symbol"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V5",
+                    "role": "unknown_symbol"
+                  }
+                ]
+              },
+              "control_path": []
+            }
+          ],
+          "tool_runs": [
+            {
+              "id": "T1",
+              "tool": "other",
+              "status": "unknown",
+              "supports": null,
+              "scope": "unknown",
+              "target_report_count": 1,
+              "unmapped_report_count": 0
+            }
+          ],
+          "coverage": {
+            "status": "candidate_evidence_available",
+            "scope_kind": "target_candidate_context",
+            "target_candidate_count": 1,
+            "target_report_count": 1,
+            "excluded_unmapped_reports": 0,
+            "selected_function_count": 3,
+            "total_function_count": 3,
+            "unreported_categories": [],
+            "omitted_context_function_count": 0,
+            "omitted_context_operation_count": 3
+          },
+          "semantics": [
+            "reports_are_hypotheses_not_verdicts",
+            "unknown_capability_or_tool_silence_is_not_negative_evidence",
+            "syntactic_order_is_not_execution_or_dominance_proof",
+            "guards_apply_only_within_their_recorded_scope",
+            "library_checks_do_not_protect_unrelated_operations",
+            "conditional_library_effects_require_reachable_execution",
+            "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+            "omitted_and_unmapped_evidence_cannot_establish_safety",
+            "no_source_or_unrestricted_text_is_available_in_this_packet",
+            "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+          ],
+          "symbol_types": [
+            {
+              "id": "V1",
+              "type_family": "unknown",
+              "type_basis": "unknown"
+            },
+            {
+              "id": "V2",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V3",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V4",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V5",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V6",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            },
+            {
+              "id": "V7",
+              "type_family": "unsigned_integer",
+              "bits": 256,
+              "type_basis": "lexical_declaration"
+            }
+          ]
+        },
+        "packet_sha256": "5fe265776c558eac2647efaa5a1ae056f59cb2be90aa9eeca47178e64844d524",
+        "requests": [
+          {
+            "candidate_id": "C1",
+            "kind": "library_body",
+            "evidence_id": "S2"
+          },
+          {
+            "candidate_id": "C1",
+            "kind": "library_body",
+            "evidence_id": "S1"
+          }
+        ],
+        "outcomes": [
+          {
+            "candidate_id": "C1",
+            "kind": "library_body",
+            "evidence_id": "S2",
+            "status": "added",
+            "added_evidence_ids": [
+              "O3"
+            ]
+          },
+          {
+            "candidate_id": "C1",
+            "kind": "library_body",
+            "evidence_id": "S1",
+            "status": "added",
+            "added_evidence_ids": [
+              "O4",
+              "O5"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

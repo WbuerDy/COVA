@@ -1,0 +1,192 @@
+{
+  "new-file.json": {
+    "sha256": "f97c12877b984c8273fbb1663d0842609ab470065e3f7d33d9f0831b66c281fe",
+    "public_locators": [
+      "https://github.com/jcltd303-hub/SmartKontrakt/commit/780a8ccccea0344280035423720d9f32729d2633.patch"
+    ]
+  },
+  "instrumented/receipt.json": {
+    "sha256": "bdc5d3fe71587c79d05712aec7d99a5d012046fe8b5451c3bb864dd4af2d9557",
+    "public_locators": [
+      "https://github.com/EllenClarke101/msc-dissertation-smart-contract-evaluation",
+      "https://github.com/EllenClarke101/msc-dissertation-smart-contract-evaluation/blob/ae2ffb74f985096cdf1974ddad62994bf311d3a2/gigahorse-examples/short-address/short_address/src/MyToken.sol"
+    ]
+  },
+  "variant-receipts.jsonl": {
+    "sha256": "295e69acc083afb23ca76445149cd2d27621a2a66959b9cebf125a307b1ee58b",
+    "public_locators": [
+      "https://raw.githubusercontent.com/Aisha8665/smartbugs-curated-clean-upgraded-1CpC/fd202a1032a4e5e3629f70460446683958b2670e/dataset/short_addresses/sss_address_example.sol",
+      "https://raw.githubusercontent.com/Ayushrpatil/AegisAI/6a2c34f302518677342804d2e9134dc74bd45dbb/Contracts/dataset/short_addresses/short_address_example.sol",
+      "https://raw.githubusercontent.com/PugarHuda/fevm-replay/dc1261e60b62cbda3847992ea411ccb0533da452/README.md",
+      "https://raw.githubusercontent.com/jamalxcode/smartcontract/9de0a52daa2aa5a53d479d885d753acb854d6c5e/README.md",
+      "https://raw.githubusercontent.com/mollesskin/combined_sdp/a227d8b1cef21744c00c1fa406eecc15635502cc/dataset/short_addresses/short_address_example.sol",
+      "https://raw.githubusercontent.com/mollesskin/combined_sdp/a227d8b1cef21744c00c1fa406eecc15635502cc/experiments/multifamily_behavioral_v1/vendor/pinned/smartbugs-curated/0.4.x/contracts/dataset/short_addresses/short_address_example.sol",
+      "https://raw.githubusercontent.com/sjag77/LineGuard/v1.0.0/README.md"
+    ]
+  },
+  "ctf-wiki-prior.json": {
+    "sha256": "7c75a5789cd7fe667edb33980ddc2bea0d7bd08dde219ca093fb2d5ab3b02bc1",
+    "public_locators": [
+      "https://raw.githubusercontent.com/ctf-wiki/ctf-wiki/ddc1317a25892c16f89d73521a77e751312fc5a2/docs/zh/docs/blockchain/ethereum/attacks/shortaddress.md",
+      "https://raw.githubusercontent.com/ctf-wiki/ctf-wiki/fa49716b3bb33cb6935d650d09582416beb9a45f/docs/zh/docs/blockchain/ethereum/attacks/shortaddress.md"
+    ]
+  },
+  "courses.jsonl": {
+    "sha256": "91fdd81e27884e20e7f1671162d9456ffbf50e59a447369e9991d81c1ca40c4c",
+    "public_locators": [
+      "https://github.com/bethanyuo/solidity-security/commit/HEAD.patch",
+      "https://github.com/denismp/smart-contract-short-address-attack/commit/HEAD.patch",
+      "https://github.com/smartdec/smartcheck/commit/HEAD.patch",
+      "https://github.com/xf97/JiuZhou/commit/HEAD.patch",
+      "https://tc.gts3.org/cs8803/2023-spring/lab/lab05.html",
+      "https://tc.gts3.org/cs8803/2026-fall/lab/lab05.html",
+      "https://tc.gts3.org/cs8803/2026-spring/lab/lab05.html"
+    ]
+  },
+  "doi.jsonl": {
+    "sha256": "7facda1b97e2c3bcc60f5d0a64b931a0de7e01f6aaed3adce8ea058cfa15c32a",
+    "public_locators": []
+  },
+  "archives.jsonl": {
+    "sha256": "950cfb88d758467beadd4490c148438458c00b0fad3be7ef70e980a755195777",
+    "public_locators": [
+      "https://github.com/AliBakhshi-Codes/caveat-public",
+      "https://github.com/Ashin-06/defi-sentinel",
+      "https://github.com/CDU55/LLM-Smart-Contract-Analysis-Benchmark",
+      "https://github.com/Echo-wxy/DG-VDT",
+      "https://github.com/EllenClarke101/msc-dissertation-smart-contract-evaluation",
+      "https://github.com/Encribe/vuln",
+      "https://github.com/Hts-Public-Fork/VulnPlanet",
+      "https://github.com/JohnNabwanda/Blockchain-forensics",
+      "https://github.com/LookHookInfo/Ecosystem-LookHook",
+      "https://github.com/NickMJohnson/SolidGuard",
+      "https://github.com/Salah-SH/SolidityRAG",
+      "https://github.com/SibeiC/Papermoon-Intern-Project",
+      "https://github.com/Xwiuu/cryptosec-lab",
+      "https://github.com/aleister1102/semgrep-solidity",
+      "https://github.com/awsreck/solidity-security-notes",
+      "https://github.com/bigear88/defi-llm-vulnerability-detection",
+      "https://github.com/cataug/Spec2Test",
+      "https://github.com/enhansome/enhansome-SmartContracts-audit-checklist",
+      "https://github.com/jamalxcode/smartcontract",
+      "https://github.com/kauntiaakash2/SoliBenched",
+      "https://github.com/lzixin353-collab/campus-credit-blockchain-dapp",
+      "https://github.com/nguyenlab/sc-hca-sgnn",
+      "https://github.com/notdenethsahil/Vulnerability-Scanner",
+      "https://github.com/nquynh06/sc-detection",
+      "https://github.com/root3315/smart-contract-auditor",
+      "https://github.com/slippage7/rail-bridge-arc",
+      "https://github.com/ulmaulana/Ethereum-Smart-Contract-Vuln-Detection-RAG",
+      "https://github.com/vectorix-cross/blockchainguide",
+      "https://github.com/xitLiQuidity/smart-contract-vuln-classifier"
+    ]
+  },
+  "secondary-archives.jsonl": {
+    "sha256": "61128a188c1a33222c19dd7c74906f63d3933c359ad247e75bc2d953824c9333",
+    "public_locators": [
+      "https://github.com/0xmarch-food/0xmarch-food.github.io",
+      "https://github.com/Encribe/vuln",
+      "https://github.com/Hts-Public-Fork/VulnPlanet",
+      "https://github.com/PugarHuda/fevm-replay",
+      "https://github.com/SorobanGuard/Guard-CLI",
+      "https://github.com/bigear88/DmAVID-thesis",
+      "https://github.com/bigear88/defi-llm-vulnerability-detection",
+      "https://github.com/ctf-wiki/ctf-wiki",
+      "https://github.com/phylaxsystems/credible-std",
+      "https://github.com/trevofinance/trevokeyless"
+    ]
+  },
+  "sourcegraph.jsonl": {
+    "sha256": "31930a1de99ee92828ab4b14356cb53d843fa75fe98d42c9af09de406b29d607",
+    "public_locators": []
+  },
+  "sourcegraph-archived.jsonl": {
+    "sha256": "753d07056112494ccd5172d6617184226090b78337963717d9dff52d8a995df8",
+    "public_locators": []
+  },
+  "hf-scan.jsonl": {
+    "sha256": "34d246f962bf667f06235ee327636938c22d015ae932ea45273885110504f30e",
+    "public_locators": []
+  },
+  "hf-extra.jsonl": {
+    "sha256": "ae51dabebe0b877bfff87210c2a9f60c0f39b1d5cdbc29ab246fd51a64ebec1b",
+    "public_locators": [
+      "https://huggingface.co/datasets/Lunarnight/Smart_Contract_Vulnerability_Dataset/resolve/f3bd8940391e585a4b2289148c8da372f7f6d66c/smartcontract_vuleablities%20_dataset.jsonl",
+      "https://huggingface.co/datasets/gayan2002/Smart_Contract_Vulnerability_Dataset/resolve/6dcba0ff16131cc90e93cf3694cb4f1e31843f8d/smartcontract_vuleablities%20_dataset.jsonl",
+      "https://huggingface.co/datasets/ibraheemJhullan/Smart_Contract_Vulnerability_Dataset/resolve/a56fe054bb3f4c9c0ba0081200bb55a9762f02bc/smartcontract_vuleablities%20_dataset.jsonl",
+      "https://huggingface.co/datasets/jhsu12/solidity-vulnerability-eval-dataset/resolve/fd1b524548a9b05515f89cb6193dcdfa68667066/data/train-00000-of-00001.parquet",
+      "https://huggingface.co/datasets/pug30/Smart_Contract_Vulnerability_Dataset/resolve/f1cba6bc3b1c14a12639df3a83326aa88105999b/smartcontract_vuleablities%20_dataset.jsonl",
+      "https://huggingface.co/datasets/xj210/solidity_vulnerability_audit_dataset/resolve/9d00eac362ea85f133e8b4acf2b7e9dfb87aa159/train/solidity_vulnerability_audit_dataset.jsonl"
+    ]
+  },
+  "hf-cards.jsonl": {
+    "sha256": "937c84a39b15382fb8a2c7ba38861e933117734b1f38f34527daaf6f66432f24",
+    "public_locators": []
+  },
+  "history-indices.jsonl": {
+    "sha256": "8a6ff3d061897ad52c5f9db62696f55bfdc601492119d6a6c67b92a800420e2a",
+    "public_locators": [
+      "https://arxiv.org/abs/2601.06914",
+      "https://arxiv.org/abs/2603.08580",
+      "https://arxiv.org/abs/2604.13611",
+      "https://arxiv.org/abs/2605.29059",
+      "https://arxiv.org/abs/2606.03387",
+      "https://arxiv.org/abs/2611.04411",
+      "https://data.mendeley.com/datasets/kd3vcpnn9v",
+      "https://data.mendeley.com/datasets/kd3vcpnn9v/1",
+      "https://data.mendeley.com/datasets/kd3vcpnn9v/2",
+      "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/0SP3OO",
+      "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/IPPTIX",
+      "https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/STQMMB",
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.45",
+      "https://figshare.com/articles/dataset/_b_Smart_Contract_Vulnerabilities_Tools_and_Benchmarks_An_Updated_Systematic_Literature_Review_b_/27224493",
+      "https://figshare.com/articles/dataset/_b_Smart_Contract_Vulnerabilities_Tools_and_Benchmarks_An_Updated_Systematic_Literature_Review_b_/27224493/1",
+      "https://ieee-dataport.org/documents/sarmf-bench-reproducible-smart-contract-vulnerability-benchmark-dataset",
+      "https://osf.io/ejwdc/",
+      "https://osf.io/fntmk/",
+      "https://underline.io/lecture/142755-bugsweeper-function-level-detection-of-smart-contract-vulnerabilities-using-graph-neural-networks",
+      "https://underline.io/lecture/145352-208-bugsweeper-function-level-detection-of-smart-contract-vulnerabilities-using-graph-neural-networks",
+      "https://zenodo.org/doi/10.5281/zenodo.15680735",
+      "https://zenodo.org/doi/10.5281/zenodo.18519253",
+      "https://zenodo.org/doi/10.5281/zenodo.18806347",
+      "https://zenodo.org/doi/10.5281/zenodo.18806348",
+      "https://zenodo.org/doi/10.5281/zenodo.19682588",
+      "https://zenodo.org/doi/10.5281/zenodo.19682589",
+      "https://zenodo.org/doi/10.5281/zenodo.19798258",
+      "https://zenodo.org/doi/10.5281/zenodo.19798259",
+      "https://zenodo.org/doi/10.5281/zenodo.20109866",
+      "https://zenodo.org/doi/10.5281/zenodo.20109867",
+      "https://zenodo.org/doi/10.5281/zenodo.20625813",
+      "https://zenodo.org/doi/10.5281/zenodo.20625814",
+      "https://zenodo.org/doi/10.5281/zenodo.21316588",
+      "https://zenodo.org/doi/10.5281/zenodo.21316589",
+      "https://zenodo.org/doi/10.5281/zenodo.21316865",
+      "https://zenodo.org/doi/10.5281/zenodo.21386025",
+      "https://zenodo.org/doi/10.5281/zenodo.21738192",
+      "https://zenodo.org/doi/10.5281/zenodo.21738193",
+      "https://zenodo.org/doi/10.5281/zenodo.21738212",
+      "https://zenodo.org/doi/10.5281/zenodo.21738213",
+      "https://zenodo.org/doi/10.5281/zenodo.21987060",
+      "https://zenodo.org/doi/10.5281/zenodo.22683327",
+      "https://zenodo.org/doi/10.5281/zenodo.22683328",
+      "https://zenodo.org/doi/10.5281/zenodo.23041170",
+      "https://zenodo.org/doi/10.5281/zenodo.23041171",
+      "https://zenodo.org/doi/10.5281/zenodo.23365068",
+      "https://zenodo.org/doi/10.5281/zenodo.23455111",
+      "https://zenodo.org/doi/10.5281/zenodo.23455112",
+      "https://zenodo.org/doi/10.5281/zenodo.23598730",
+      "https://zenodo.org/doi/10.5281/zenodo.23598731",
+      "https://zenodo.org/doi/10.5281/zenodo.23599476",
+      "https://zenodo.org/doi/10.5281/zenodo.23599477",
+      "https://zenodo.org/doi/10.5281/zenodo.23758031",
+      "https://zenodo.org/doi/10.5281/zenodo.23758032",
+      "https://zenodo.org/doi/10.5281/zenodo.24120793",
+      "https://zenodo.org/doi/10.5281/zenodo.24130949",
+      "https://zenodo.org/doi/10.5281/zenodo.24130950"
+    ]
+  },
+  "xwiuu.json": {
+    "sha256": "091031d3e3b23b516a21c50bbe5b3f067ce8a2ec7e147b1fa5ebd2179f1a3f8c",
+    "public_locators": []
+  }
+}

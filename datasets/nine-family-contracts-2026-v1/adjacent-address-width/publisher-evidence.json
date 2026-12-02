@@ -1,0 +1,38 @@
+{
+  "audit_timeline": {
+    "from": "2026-07-02",
+    "through": "2026-07-22"
+  },
+  "classic_abi_parameter_shift": false,
+  "date_basis": "Publisher page and BlogPosting datePublished 2026-09-17T00:00:00.000Z",
+  "merged_fix": "https://github.com/OpenZeppelin/tron-contracts/commit/130821eecad0dd01255a08c650563dcee5f42887",
+  "merged_pr": "https://github.com/OpenZeppelin/tron-contracts/pull/117",
+  "observed_merge_time": "2026-07-31T21:32:36Z",
+  "primary_effect": {
+    "basis": "Pinned pre-fix file; _onReceive consumes the converted address.",
+    "uri": "https://github.com/OpenZeppelin/tron-contracts/blob/06d69bcfc94ff7ba6824290959b75baf86d91f6c/contracts/crosschain/bridges/abstract/BridgeFungible.sol#L68-L70"
+  },
+  "primary_evidence_distinction": {
+    "audit": "The published low-severity finding describes delivery to a different account for an overlong network-prefixed recipient.",
+    "maintainer": "The linked merged correction records the shorter-than-width case separately in its regression title, which explicitly identifies a 19-byte recipient being padded to an unintended 20-byte address. The same receipt operation and exact-width check govern both cases.",
+    "same_group": true,
+    "short_variant_fix_reference": "https://github.com/OpenZeppelin/tron-contracts/blob/130821eecad0dd01255a08c650563dcee5f42887/contracts/crosschain/bridges/abstract/BridgeFungible.sol#L72",
+    "short_variant_title_reference": "https://github.com/OpenZeppelin/tron-contracts/blob/130821eecad0dd01255a08c650563dcee5f42887/test/crosschain/BridgeTRC20.test.js#L76",
+    "specific_variant_label_basis": "author-identified short input plus auditor-cited conversion line and consumer"
+  },
+  "related_inherited_effects": [
+    {
+      "type": "custodial release hook",
+      "uri": "https://github.com/OpenZeppelin/tron-contracts/blob/06d69bcfc94ff7ba6824290959b75baf86d91f6c/contracts/crosschain/bridges/BridgeTRC20.sol#L46-L48"
+    },
+    {
+      "type": "bridge mint hook",
+      "uri": "https://github.com/OpenZeppelin/tron-contracts/blob/06d69bcfc94ff7ba6824290959b75baf86d91f6c/contracts/crosschain/bridges/BridgeTRC7802.sol#L31-L32"
+    }
+  ],
+  "report": "https://www.openzeppelin.com/news/tron-foundation-library-and-upgradeable-contracts-audit#missing-documentation-for-decoding-21-byte-tron-addresses",
+  "report_date_published": "2026-09-17",
+  "report_source_link": "https://github.com/OpenZeppelin/tron-contracts/blob/06d69bcfc94ff7ba6824290959b75baf86d91f6c/contracts/crosschain/bridges/abstract/BridgeFungible.sol#L68",
+  "source_commit_basis": "Revision of the exact publisher hyperlink for the affected operation; report scope and finding links carry distinct revisions.",
+  "source_scope": "Abstract library template; publisher-named contract and explicit source line; child hook source is contextual and not counted separately."
+}

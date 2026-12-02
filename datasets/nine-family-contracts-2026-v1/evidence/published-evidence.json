@@ -1,0 +1,4802 @@
+{
+ "schema": "publisher-fixture-provenance-v1",
+ "scope": "Offline archival and label/source verification, without detection-model selection or target execution. Unit of counting and source/label dates are separate for synthetic variants and their historical host contracts.",
+ "frozen_roster_hashes": {
+  "hf-rows.jsonl": "769f24a648c5cddb0f5ddf62d5d03094079e0c80b30993fa840f22db7d03799f",
+  "rows.jsonl": "29c564512652e06ab500e045caea19753133a943fa977e44ec795041c6ad6500"
+ },
+ "Hugging_Face_nguyenlab": {
+  "dataset": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected",
+  "card": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/blob/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/README.md",
+  "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+  "released": "2026-02-17",
+  "stored_in": "23 Parquet shards with full code as UTF-8 strings; source rows have publisher-supplied .sol filenames",
+  "publisher_artifacts": [
+   {
+    "artifact": "injected_sc_coupled_statistics.json",
+    "sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "size": 21662066
+   },
+   {
+    "artifact": "injected_sc_point_statistics.json",
+    "sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "size": 154589769
+   },
+   {
+    "artifact": "part-00000.parquet",
+    "sha256": "fecfda89d73689145686999bc4168627fea2fab470fe84f48ef96074ac96069b",
+    "size": 38225475
+   },
+   {
+    "artifact": "part-00001.parquet",
+    "sha256": "36f4fa8f0177c85dc7733f5dceed23374dc4ebc9e3643d328ff6015ad55235a7",
+    "size": 37883151
+   },
+   {
+    "artifact": "part-00002.parquet",
+    "sha256": "1b44e2f0a8e02d4bb1500059b0142d90dbf83cb73215dc5205f25b511b2cb9bc",
+    "size": 38008159
+   },
+   {
+    "artifact": "part-00003.parquet",
+    "sha256": "8d84710b8bf4cf33a1c71d8b4bb1ba0b11db0cf7ca589e6c532a8586c1353bbd",
+    "size": 37921396
+   },
+   {
+    "artifact": "part-00004.parquet",
+    "sha256": "47dcd3ebd8e90b5e5a5955553f4f391e15ed9029d12cf782041f6700e4e2c6e7",
+    "size": 38201552
+   },
+   {
+    "artifact": "part-00005.parquet",
+    "sha256": "686d5b81b6a1127196d953551cbbc6e9b59e5dcf8527717d10817c9eeeeb1f66",
+    "size": 38349576
+   },
+   {
+    "artifact": "part-00006.parquet",
+    "sha256": "7b9fe898266988b9661627a0d366b308b0796474b6d2099eedb98762ec53ac97",
+    "size": 38307364
+   },
+   {
+    "artifact": "part-00007.parquet",
+    "sha256": "26ee8f4c5d3d41169f6b3182cfc077c9df37857cd5400515749c9a411b4fbd67",
+    "size": 37924642
+   },
+   {
+    "artifact": "part-00008.parquet",
+    "sha256": "c8f7bef7999f4fc10a5f7aa5b6083a348f84c91a516597f7f17b45af346a323a",
+    "size": 37783315
+   },
+   {
+    "artifact": "part-00009.parquet",
+    "sha256": "914e03ec95494faf3cfe14079a10fd47a5a6ee0332aff84229bd79cebe5fee32",
+    "size": 37487422
+   },
+   {
+    "artifact": "part-00010.parquet",
+    "sha256": "5d8a0efebe6bc6fab2d32a45b4e136327c7bbf9c7bc10a810f6db08d0e63025b",
+    "size": 37584419
+   },
+   {
+    "artifact": "part-00011.parquet",
+    "sha256": "d9168c34cef3090584ebba6738816c0db5fc242de557d0d2759973f048dc23fd",
+    "size": 37142206
+   },
+   {
+    "artifact": "part-00012.parquet",
+    "sha256": "79ebebcb4ae36bcb0901723bee4703c615e0079fb0bfaf0520d5a17126e9add5",
+    "size": 37696854
+   },
+   {
+    "artifact": "part-00013.parquet",
+    "sha256": "d59d046fbf47aa11c64d977932b9e690fd90ed97cd7bae27e01e0146ec48d29f",
+    "size": 37925043
+   },
+   {
+    "artifact": "part-00014.parquet",
+    "sha256": "9728c185457c2f79a430e6f1284399390e7f683dd023a668ae796a4ecd879c0e",
+    "size": 37495722
+   },
+   {
+    "artifact": "part-00015.parquet",
+    "sha256": "f0a34ee533acf37d69ad360ea4b6fb3d41757aa95f2bc2760caca5416a99064e",
+    "size": 38243127
+   },
+   {
+    "artifact": "part-00016.parquet",
+    "sha256": "829c9c9e4c391a5b45e9c2a3bb437802d0d879368dbc70b65de8456e4b93e046",
+    "size": 37978391
+   },
+   {
+    "artifact": "part-00017.parquet",
+    "sha256": "d73bf2a650a01243c236d4d899b50ec15a130667fa23183251e28c0eb98c1577",
+    "size": 37522141
+   },
+   {
+    "artifact": "part-00018.parquet",
+    "sha256": "749cd84026012f2715fbcbb75a26439c5624230c77b11ac5ef15d9cdfa1e1bbc",
+    "size": 37920090
+   },
+   {
+    "artifact": "part-00019.parquet",
+    "sha256": "f521ceb95780f41ddcea42d46e5c27a11acdc8659bd5e76d94e2b15209008dc0",
+    "size": 39225030
+   },
+   {
+    "artifact": "part-00020.parquet",
+    "sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "size": 43316412
+   },
+   {
+    "artifact": "part-00021.parquet",
+    "sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "size": 43206191
+   },
+   {
+    "artifact": "part-00022.parquet",
+    "sha256": "23f4f501d3169eb87a86cddcb0713a5de23c68447aafb3ce734523b2e5806f1e",
+    "size": 27260610
+   }
+  ],
+  "actual_parquet_native_labels": {
+   "timestamp": 32370,
+   "tx_origin": 36574,
+   "unchecked_send": 32370,
+   "overflow": 32370,
+   "underflow": 21249,
+   "unhandled_exception": 23601,
+   "reentrancy": 18793,
+   "cross-function": 28973
+  },
+  "actual_parquet_rows": 226300,
+  "total_shard_bytes": 872608288,
+  "short_address_rows_in_native_label_or_template": 0,
+  "bad_randomness_rows_in_native_label_or_template": 0,
+  "point_timestamp": {
+   "rows": 32370,
+   "source_contract_strings": 2243,
+   "template_counts": {
+    "timestamp_comparison": 16190,
+    "timestamp_equality_050": 5391,
+    "timestamp_equality": 10789
+   },
+   "author_compiled": 32331,
+   "operation_fully_within_stored_byte_interval_and_author_compiled": 174,
+   "these_with_written_threshold_in_enclosing_decl": 0,
+   "consequence": "Excluded from selected time records; default-zero thresholds in this exact-bound candidate subset do not demonstrate time-dependent effects."
+  },
+  "coupled_timestamp": {
+   "stored_native_field": "cross-function",
+   "stored_template": "timestamp_unlock",
+   "all_template_rows": 825,
+   "unique_sources_all": 189,
+   "rows_with_unique_author_statistics_filename_and_positive_vuln_type_timestamp": 805,
+   "issuer_compiled": 170,
+   "author_recorded_preparation": "2026-02-03",
+   "eligible_proven_parent_reconstructions": 157,
+   "parent_sources_among_these": 43,
+   "declared_contract_names_among_these": 39,
+   "status": "Non-human-validated third-party synthetic fixtures. Publisher compiled confirms compilation, not human review or independent vulnerability assurance."
+  },
+  "selected_counts": {
+   "timestamp": 25,
+   "unchecked_send": 6
+  },
+  "timestamp_distinct_parent_token_clusters_at_085": 25,
+  "timestamp_distinct_templates": 1,
+  "crosswalk": "unchecked_send maps to SmartBugs unchecked_low_level_calls. Coupled raw category cross-function joins a unique author statistics record labeled timestamp with identical filename and timestamp_unlock template. The mode and both native fields are retained.",
+  "coordinate_verification": [
+   "Decode the exact indexed Parquet row into UTF-8; check the pinned shard and source digests.",
+   "For directly stored coordinates, read actual code[start_byte:end_byte] using the listed component.",
+   "For the 24 mixed-newline records, download the exact named original SmartBugs-Wild parent file from the immutable Git revision. Outside the author-specified disjoint insertion intervals preserve every parent byte. Within each author interval insert the corresponding LF substring from the published code. Reject unless deleting exactly those intervals recovers the original pinned parent and converting CRLF to LF recovers the entire indexed code, both byte-for-byte.",
+   "Read the complete setter and executor statements at the published offsets before mapping to stored UTF-8 source lines. Check the same declared state field is set from chain time and a separate function uses this field in a guard dominating a payment or a contract state write. For unchecked send, require AST expression-statement equality with the marked complete send operation and an explicit positive amount or contract balance."
+  ],
+  "upstream_pre_parquet_controls": {
+   "public_revision": "5cffd4184a181c127c54fa8c81204d9fe771e6c5",
+   "candidate_point_raw_members": 10000,
+   "raw_timestamp_dot_sol_members": 810,
+   "contrasted_different_hosts": 25,
+   "normalization_CRLF_to_LF_exact": 25,
+   "raw_non_normalized_region_contains_time": 25,
+   "normalized_direct_region_contains_time": 0,
+   "controls": [
+    {
+     "filename": "0xcaedc7c111eeaad46656d99d6b5eb0b8ac573621_point_75_timestamp.sol",
+     "shard": "part-00002.parquet",
+     "row": 1313,
+     "raw_sha": "b6d757b5da1e52bf662a0ebe9f813362d65a5f57357579fad5e4d46bb703e1c4",
+     "current_sha": "7214dafd110e6fb23145f4e522d2311bcd3e2cc9379400cb023cb749885ac3e7",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 399,
+      "CRLF": 395
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xcaedc7c111eeaad46656d99d6b5eb0b8ac573621_point_75_timestamp.sol"
+    },
+    {
+     "filename": "0x4a9e09f6d1f643ee5f3b02039843d774a224577a_point_130_timestamp.sol",
+     "shard": "part-00005.parquet",
+     "row": 7841,
+     "raw_sha": "d1630bc9b1e8702d0dead4739904045eb0baa47e8ae4913cba375d4660bb0808",
+     "current_sha": "36c98f2886bdcbed47954d2f7e776793ba66e5930bbaad40a1e9d6adbd890b9d",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 481,
+      "CRLF": 475
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x4a9e09f6d1f643ee5f3b02039843d774a224577a_point_130_timestamp.sol"
+    },
+    {
+     "filename": "0x7b5804e0c25eaca3b759cbdb583d5c80b9706a3d_point_44_timestamp.sol",
+     "shard": "part-00000.parquet",
+     "row": 3696,
+     "raw_sha": "7603d8dfc2281b327b4bea91ca9b3174192472f395689780e0b074acfdb0e953",
+     "current_sha": "720490140cfd9f5683d6696d8672e25e4aba89e66eb0def990364136b64ab752",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 228,
+      "CRLF": 222
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x7b5804e0c25eaca3b759cbdb583d5c80b9706a3d_point_44_timestamp.sol"
+    },
+    {
+     "filename": "0xb7d9372dbcedffd7b58a15516e0b156204b764a8_point_72_timestamp.sol",
+     "shard": "part-00008.parquet",
+     "row": 3472,
+     "raw_sha": "05938bbdea524c22059e4a4c1cb85e4073195fa2df6761ce29992d59594bd915",
+     "current_sha": "be39cde875cca9293fd0741f81c1986f3e8362ccec308769b510a6cced40c162",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 644,
+      "CRLF": 638
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xb7d9372dbcedffd7b58a15516e0b156204b764a8_point_72_timestamp.sol"
+    },
+    {
+     "filename": "0xde4a88ef731cc55450c76e9307a64e94146006f7_point_30_timestamp.sol",
+     "shard": "part-00011.parquet",
+     "row": 2903,
+     "raw_sha": "ba541ed2b697f79cb57003a88f03f0c1d9bf83b962d03b0c394b6a5eb3ed5ecb",
+     "current_sha": "ff97827bd3eda6732546fe19d061515ab64df36484f36bc8a27c4ad66d4c19e0",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 126,
+      "CRLF": 122
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xde4a88ef731cc55450c76e9307a64e94146006f7_point_30_timestamp.sol"
+    },
+    {
+     "filename": "0xcf640abc9f61c5b755a2706b56f9b1da8517412d_point_40_timestamp.sol",
+     "shard": "part-00001.parquet",
+     "row": 2901,
+     "raw_sha": "c2c64b6967c612393a7f15d76a3563208d1dd1d661c36dc25e5c69844cd1a661",
+     "current_sha": "7fc39aa68d3b90284112789a2d381ef63708b906f420306b17804a8000a9ae07",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 344,
+      "CRLF": 338
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xcf640abc9f61c5b755a2706b56f9b1da8517412d_point_40_timestamp.sol"
+    },
+    {
+     "filename": "0x5b6f03513fef300f8b3d804ea4040abdee1f3aa2_point_50_timestamp.sol",
+     "shard": "part-00000.parquet",
+     "row": 7713,
+     "raw_sha": "a96b80789046ebc993f0f164d20747079164f08eb5cf9d729750b700288f8af0",
+     "current_sha": "bb19715b4f06964cd75403a747b31328b633962e6e52f6fc1c7cb71c7c33e8dd",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 610,
+      "CRLF": 606
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x5b6f03513fef300f8b3d804ea4040abdee1f3aa2_point_50_timestamp.sol"
+    },
+    {
+     "filename": "0x30521e4ccc4d0494d624394fc275ead318051de8_point_92_timestamp.sol",
+     "shard": "part-00002.parquet",
+     "row": 6851,
+     "raw_sha": "5413184dad90ccef71226d844d610670c72e4bc5b8e1079c66601ef474e6903a",
+     "current_sha": "bb507acfac37fed0e3dc072c2ea0e565a882f37eb90cf212abc675d8fac9adc0",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 307,
+      "CRLF": 303
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x30521e4ccc4d0494d624394fc275ead318051de8_point_92_timestamp.sol"
+    },
+    {
+     "filename": "0x965757249ed04f11f3180170dc5edf4341189de7_point_43_timestamp.sol",
+     "shard": "part-00004.parquet",
+     "row": 9860,
+     "raw_sha": "06cd1d485d0e979efa897e041c014e40c148b50a96b753c73ddb44868be4228d",
+     "current_sha": "51b0d7f32f525569d1a7efdf753d0608c8289c80bdc5e85da37686ab7f398f7f",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 90,
+      "CRLF": 84
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x965757249ed04f11f3180170dc5edf4341189de7_point_43_timestamp.sol"
+    },
+    {
+     "filename": "0x06a6fc23e6ec8a2b2aeeefd70d772dc3d6b45010_point_48_timestamp.sol",
+     "shard": "part-00016.parquet",
+     "row": 3691,
+     "raw_sha": "4c7f00b7e6a383b135b4e340a815a8c6c43f1d196af2d64fc4bde40b194fae1c",
+     "current_sha": "45a2ebf8c5d0cf38f0708ad54e2e380a3cb896c4930b5ff09d159c97be9e5319",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 297,
+      "CRLF": 293
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x06a6fc23e6ec8a2b2aeeefd70d772dc3d6b45010_point_48_timestamp.sol"
+    },
+    {
+     "filename": "0x3c1634291868ddffa037222991babfccd8400921_point_114_timestamp.sol",
+     "shard": "part-00003.parquet",
+     "row": 3503,
+     "raw_sha": "6a18bed15e78c4069440c648cdd5140a22561133ec597664a25804018276b8c1",
+     "current_sha": "0c4525c1849936be13d1007498bac3ed3439d586c2542c5c9170dabfc5bced34",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 824,
+      "CRLF": 818
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x3c1634291868ddffa037222991babfccd8400921_point_114_timestamp.sol"
+    },
+    {
+     "filename": "0x0da9326d7da81f8b19a8ec2d3255ab7076768c2d_point_70_timestamp.sol",
+     "shard": "part-00000.parquet",
+     "row": 3623,
+     "raw_sha": "f3c7df3365118ba4ced19838d0302d8383c31f22b391828d8b0f92703d2490f0",
+     "current_sha": "f4a345a2c0d85eaa59694df0f299610e87d72b09d0ab62805d660ba8ae5159e1",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 363,
+      "CRLF": 357
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x0da9326d7da81f8b19a8ec2d3255ab7076768c2d_point_70_timestamp.sol"
+    },
+    {
+     "filename": "0xe89c8b9ae5f727a5393a44c7a897cd814c7cd73a_point_73_timestamp.sol",
+     "shard": "part-00001.parquet",
+     "row": 3250,
+     "raw_sha": "1df3ac043e3f0e832727079f793fbdec284f3ed7c885103cc6765870a1e1e68f",
+     "current_sha": "04d8a0d7eb8ea80112b2daa1856dc983bc999dd1aa320ff7e52f7400b0a381f6",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 399,
+      "CRLF": 395
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xe89c8b9ae5f727a5393a44c7a897cd814c7cd73a_point_73_timestamp.sol"
+    },
+    {
+     "filename": "0xbd76f94b34a08c3a2afac3c3e612a23ab144eb2a_point_64_timestamp.sol",
+     "shard": "part-00009.parquet",
+     "row": 3379,
+     "raw_sha": "20fd73e7a4094609f615bb362a6adc178b1a8a5ce134a3f1cd174427dfe62ac4",
+     "current_sha": "1bd1816e9c54e75660e129d71e974931f77bbf8e4b65848cc3e8c2dbef852089",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 399,
+      "CRLF": 395
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xbd76f94b34a08c3a2afac3c3e612a23ab144eb2a_point_64_timestamp.sol"
+    },
+    {
+     "filename": "0x66decc2bf3ae56399d1492905c161954bf32b423_point_43_timestamp.sol",
+     "shard": "part-00015.parquet",
+     "row": 3480,
+     "raw_sha": "2407ba058699bc0a74fb5ad9d919374136a75f6bf24b30f7a7b0ca4d0f9b97b8",
+     "current_sha": "50ace9ccea4593c702438e520ac217ac81ec1a6692d9a10106f661aa41c6d471",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 239,
+      "CRLF": 235
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x66decc2bf3ae56399d1492905c161954bf32b423_point_43_timestamp.sol"
+    },
+    {
+     "filename": "0xc33d0345d1c0320577f9aed42a51bec6e6cc13b6_point_48_timestamp.sol",
+     "shard": "part-00003.parquet",
+     "row": 303,
+     "raw_sha": "d7153825cd2e16b06ff9997b9767a9490811dc5038e29045566a25e70e2aa02c",
+     "current_sha": "cdeef2683123fab8a5c2bb6f14d2ceaabd25560b3f7a9396b3a569518858969f",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 236,
+      "CRLF": 230
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xc33d0345d1c0320577f9aed42a51bec6e6cc13b6_point_48_timestamp.sol"
+    },
+    {
+     "filename": "0xd8c3427412911b39e184cd47f1d58dd8c85e270d_point_22_timestamp.sol",
+     "shard": "part-00014.parquet",
+     "row": 8564,
+     "raw_sha": "09d7b3726e6da0955e23728e186320c8639a0f3d9298f9303905ecb528973e70",
+     "current_sha": "17ddeb8eac172ddaaad013480606bc08539e18bd8d5c50afcc18571028689b09",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 260,
+      "CRLF": 254
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xd8c3427412911b39e184cd47f1d58dd8c85e270d_point_22_timestamp.sol"
+    },
+    {
+     "filename": "0xcd5070939c1310249c034bd8eae42c0f0dfe327f_point_22_timestamp.sol",
+     "shard": "part-00008.parquet",
+     "row": 1769,
+     "raw_sha": "67062bc9e5218e3c076556fdd8300d08c680b2b39055f78b28fff27bf04dfb26",
+     "current_sha": "ad8a92ea794c97ff4e66d5ad6e026e060de6293d7f15cc4a7956031d30e7e4fe",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 195,
+      "CRLF": 191
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xcd5070939c1310249c034bd8eae42c0f0dfe327f_point_22_timestamp.sol"
+    },
+    {
+     "filename": "0x056e963f69e5fe8b28591cdc469ad671d245dc0d_point_10_timestamp.sol",
+     "shard": "part-00000.parquet",
+     "row": 8372,
+     "raw_sha": "d3aeaf09560090c66b87f06570272b490a25760f093f6a6fb64446fe473db273",
+     "current_sha": "03cb9efc56110d6a8ea390345dbeff30a6239155470c54a73a92bfac0bb143e2",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 52,
+      "CRLF": 46
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x056e963f69e5fe8b28591cdc469ad671d245dc0d_point_10_timestamp.sol"
+    },
+    {
+     "filename": "0x3efe8983a02980710d9d83834baf8782fca702a3_point_103_timestamp.sol",
+     "shard": "part-00010.parquet",
+     "row": 1073,
+     "raw_sha": "5f1163792a5564a3927a3a892b4940fcbcd1e33c94b5dcb683dc56a562b94999",
+     "current_sha": "8c5cfec5c76bb6da8c98b961e4f9761ec2b54fd05ee66c40f11b8eec324aae56",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 502,
+      "CRLF": 496
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x3efe8983a02980710d9d83834baf8782fca702a3_point_103_timestamp.sol"
+    },
+    {
+     "filename": "0xff02b17386f94da201cff84a6a7482ec2c452ef3_point_114_timestamp.sol",
+     "shard": "part-00018.parquet",
+     "row": 6071,
+     "raw_sha": "4ae7d7df0ebe56279776adc175abc997bc4d5d4a70e5b1cfa7d07fc8b401ff83",
+     "current_sha": "bf1cbff4cefbcf28f875147cb71ec6d6491b1af2223e9e132a1321b8d7a50c89",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 675,
+      "CRLF": 669
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xff02b17386f94da201cff84a6a7482ec2c452ef3_point_114_timestamp.sol"
+    },
+    {
+     "filename": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599_point_100_timestamp.sol",
+     "shard": "part-00015.parquet",
+     "row": 186,
+     "raw_sha": "607ed14114715a709bc0e52736ab39d4658d36b5a17d6be2ea4930da852ad00e",
+     "current_sha": "82a595905dc3aab5b65d586e0d30cefdc1700a1f281bf51b317a86510ebcc9d2",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 662,
+      "CRLF": 658
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x2260fac5e5542a773aa44fbcfedf7c193bc2c599_point_100_timestamp.sol"
+    },
+    {
+     "filename": "0x96e9ace417632353da8133f8471769c796641c30_point_17_timestamp.sol",
+     "shard": "part-00001.parquet",
+     "row": 5189,
+     "raw_sha": "e6fdd6644f2f076250e0f324117590f2d1cf7cd4a2a3fc9f611c5073ece9d541",
+     "current_sha": "19882aee63086af3e9f649712a7d980366ac55a3749095aa38f45cf4ee6f53d0",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 258,
+      "CRLF": 252
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0x96e9ace417632353da8133f8471769c796641c30_point_17_timestamp.sol"
+    },
+    {
+     "filename": "0xf70d0c8faa25be716e3160b880fad246bbbbafd2_point_36_timestamp.sol",
+     "shard": "part-00007.parquet",
+     "row": 3107,
+     "raw_sha": "1973d71e9868b2cdc805b548075d6cefd3ea5ab09544b3ffc56e2578bb74574e",
+     "current_sha": "4182efe7648abf46a272a99373b30981e15398c2201c9ed7c99787991dc24a00",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 151,
+      "CRLF": 145
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xf70d0c8faa25be716e3160b880fad246bbbbafd2_point_36_timestamp.sol"
+    },
+    {
+     "filename": "0xa8bf8d59fac7134a822ab47bf2d4506438530964_point_59_timestamp.sol",
+     "shard": "part-00014.parquet",
+     "row": 331,
+     "raw_sha": "01cc4b45b053a48ad5ee33d9635cad8832a1b391c48a9144254d36bb860d5323",
+     "current_sha": "3cec9f630cb17a8e64770c201dafc2ccad657e82ad567977a3d7723b1e4d550a",
+     "norm_equal": true,
+     "raw_LF": false,
+     "raw_CRLF": false,
+     "original_lineends": {
+      "LF": 327,
+      "CRLF": 321
+     },
+     "raw_region_contains_time": true,
+     "normalized_region_contains_time": false,
+     "upstream": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/5cffd4184a181c127c54fa8c81204d9fe771e6c5/injected_sc/point/0xa8bf8d59fac7134a822ab47bf2d4506438530964_point_59_timestamp.sol"
+    }
+   ]
+  },
+  "three_replacements": {
+   "prior_rows_sha256": "98a87a70f14324a6a94e42c816d22c18c6b14827352375d9acc78a68ddd6acdf",
+   "reason": "Three complete-link pairs exceeded the previously published 0.85 normalized parent token five-gram Jaccard threshold. Replace the larger ID in each offending pair, preferring candidates with minimal worst-pair Jaccard to the retained set, then frozen metadata SHA. All other IDs and bytes retained.",
+   "changes": {
+    "HFT013": {
+     "old_sha256": "11717e72f26ccb100a0f464136fb0bc995ce790ee851c6842451550ac79726a1",
+     "old_name": "AdvCloudToken",
+     "old_source": "data/smartbugs-wild-clean-contracts/0x64c7da318530f02f36225107786ab6963bf6add8.sol",
+     "new_sha256": "84b26a70cc6ba405fb9e1fe147aa7cdc0b98828f89826782578fa1f6b9fc1732",
+     "new_name": "NewLRCLongTermHoldingContract",
+     "new_source": "data/smartbugs-wild-clean-contracts/0xc8fcc48d1454a83589169294470549a2e1713dec.sol",
+     "max_parent_fivegram_jaccard_against_rows_already_kept": 0.11045576407506702
+    },
+    "HFT014": {
+     "old_sha256": "5061d5240d7f2da458a94cb7a5a339fe383c8cdf884891645c973695cfdb8035",
+     "old_name": "RICHToken",
+     "old_source": "data/smartbugs-wild-clean-contracts/0x198482924b5ed2c8dd5a0c824fcd618c6b49e6e8.sol",
+     "new_sha256": "49c692a2e67a4c8630105b8620da6c96f8f77d02e930f8b09bf6523f5600c75d",
+     "new_name": "KittyBounties",
+     "new_source": "data/smartbugs-wild-clean-contracts/0x6ebcab35ae8d2999e04742695b70f8d2e8c0f0e6.sol",
+     "max_parent_fivegram_jaccard_against_rows_already_kept": 0.14325842696629212
+    },
+    "HFT019": {
+     "old_sha256": "84250b83d85c19c2c0c1d0ba4d6034758346cb0256fff2246e7e07a8bf848be6",
+     "old_name": "CMKR_PrivateDistribute",
+     "old_source": "data/smartbugs-wild-clean-contracts/0xf279585a0c4ebe2471be7dac0c5ff6372636df55.sol",
+     "new_sha256": "c4dcdb61c916731639a02c80d9f57fb0ed3705ed546c4fb7794624ac784115fc",
+     "new_name": "ethGame",
+     "new_source": "data/smartbugs-wild-clean-contracts/0x2c7b4144b737553743c3fc1988b9318eeb809bbb.sol",
+     "max_parent_fivegram_jaccard_against_rows_already_kept": 0.15555555555555556
+    }
+   },
+   "final_rows_sha256": "769f24a648c5cddb0f5ddf62d5d03094079e0c80b30993fa840f22db7d03799f"
+  },
+  "selected_rows": [
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 8599,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xfb252087abd657d69e243efaba2d972432f695c8.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 19252,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.9",
+    "regions_bytes": [
+     {
+      "start_byte": 22470,
+      "end_byte": 22565,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 15274,
+      "end_byte": 15361,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 8608,
+      "end_byte": 8667,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       22470,
+       22565
+      ],
+      "token_bytes": [
+       22487,
+       22502
+      ],
+      "statement_bytes": [
+       22479,
+       22519
+      ],
+      "range_contains_entire_statement": true
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       15274,
+       15361
+      ],
+      "token_bytes": [
+       15297,
+       15312
+      ],
+      "statement_bytes": [
+       15283,
+       15322
+      ],
+      "range_contains_entire_statement": true
+     }
+    ],
+    "source_byte_interval": [
+     22479,
+     22519
+    ],
+    "normalized_member_utf8_sha256": "7e0a99c1bff3bcbd299b4ba678078ba80c8bada2af18a1df95a05b03c73fb488",
+    "source_field_sha256": "7e0a99c1bff3bcbd299b4ba678078ba80c8bada2af18a1df95a05b03c73fb488",
+    "id": "HFT001",
+    "declared_contract": "Etherclear",
+    "declaration_lines": [
+     229,
+     897
+    ],
+    "normalized_source_lines": [
+     652,
+     652
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xfb252087abd657d69e243efaba2d972432f695c8_coupled_4.sol",
+    "contract_token_sha256": "2b7b1f1f10afdd190e96bd8dd82bb85f610ca5a470b0b29a70a06047a4302288",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xfb252087abd657d69e243efaba2d972432f695c8.sol",
+    "parent_sha256": "53d7227bd02935a92fae98556cec55ca9bcd6a35c03cb8cc7d6b361a42a1c9c5"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00019.parquet",
+    "parquet_sha256": "f521ceb95780f41ddcea42d46e5c27a11acdc8659bd5e76d94e2b15209008dc0",
+    "row_0based": 9250,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xe1746aa4c9489acabab5e5fcfe154a8cd8f40edf.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 20486,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.3",
+    "regions_bytes": [
+     {
+      "start_byte": 9051,
+      "end_byte": 9152,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 8114,
+      "end_byte": 8207,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 5710,
+      "end_byte": 5775,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       9051,
+       9152
+      ],
+      "token_bytes": [
+       8844,
+       8859
+      ],
+      "statement_bytes": [
+       8836,
+       8875
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       8827,
+       8928
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       8114,
+       8207
+      ],
+      "token_bytes": [
+       7935,
+       7950
+      ],
+      "statement_bytes": [
+       7922,
+       7960
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       7913,
+       8006
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     8836,
+     8875
+    ],
+    "normalized_member_utf8_sha256": "28e62aa06e1bea0f1c8a83075727197708a760f400ffc068ad6c3fb14abf7be9",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xe1746aa4c9489acabab5e5fcfe154a8cd8f40edf.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "cded1e2876031a81a061e9c4d2f4919f6146479aae8bf051fe0e6a3fc346c4b4",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "131090120fb4f64e13016ac19ed6cf29bc58c71890bf0280f69da73884077d5a",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "28e62aa06e1bea0f1c8a83075727197708a760f400ffc068ad6c3fb14abf7be9",
+    "id": "HFT002",
+    "declared_contract": "EtherDelta",
+    "declaration_lines": [
+     162,
+     430
+    ],
+    "normalized_source_lines": [
+     232,
+     232
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xe1746aa4c9489acabab5e5fcfe154a8cd8f40edf_coupled_16.sol",
+    "contract_token_sha256": "4cb1489894ca9ada1dc76113e903050bc915faef1140d83046edde5c85b2997e",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xe1746aa4c9489acabab5e5fcfe154a8cd8f40edf.sol",
+    "parent_sha256": "cded1e2876031a81a061e9c4d2f4919f6146479aae8bf051fe0e6a3fc346c4b4"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00021.parquet",
+    "parquet_sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "row_0based": 5280,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x000c100050e98c91f9114fa5dd75ce6869bf4f53.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 2809,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.6",
+    "regions_bytes": [
+     {
+      "start_byte": 30579,
+      "end_byte": 30668,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 25736,
+      "end_byte": 25833,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 23354,
+      "end_byte": 23415,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       25736,
+       25833
+      ],
+      "token_bytes": [
+       24939,
+       24954
+      ],
+      "statement_bytes": [
+       24931,
+       24971
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       24922,
+       25019
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       30579,
+       30668
+      ],
+      "token_bytes": [
+       29665,
+       29680
+      ],
+      "statement_bytes": [
+       29651,
+       29690
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       29642,
+       29731
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     24931,
+     24971
+    ],
+    "normalized_member_utf8_sha256": "48e58a0f01311665a03f5b60e5f7891569d995bf6520366131dfd4001fa00dea",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x000c100050e98c91f9114fa5dd75ce6869bf4f53.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "d0147544eab12638d6a251ce22cfab161047a4b370d8ece1887f04ab736fdbb5",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "a549117d129cd4d2af8f064fc45799104890d198336d87b2481936c0b72b7085",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "48e58a0f01311665a03f5b60e5f7891569d995bf6520366131dfd4001fa00dea",
+    "id": "HFT003",
+    "declared_contract": "C10Token",
+    "declaration_lines": [
+     758,
+     1069
+    ],
+    "normalized_source_lines": [
+     819,
+     819
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x000c100050e98c91f9114fa5dd75ce6869bf4f53_coupled_57.sol",
+    "contract_token_sha256": "5e19d684b1f807cf742856fb92bb7048da896064054a9ff1ba35096364d2e010",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x000c100050e98c91f9114fa5dd75ce6869bf4f53.sol",
+    "parent_sha256": "d0147544eab12638d6a251ce22cfab161047a4b370d8ece1887f04ab736fdbb5"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 5919,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x12345678979f29ebc99e00bdc5693ddea564ca80.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 19710,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.3",
+    "regions_bytes": [
+     {
+      "start_byte": 11102,
+      "end_byte": 11190,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 8675,
+      "end_byte": 8771,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 5287,
+      "end_byte": 5347,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       8675,
+       8771
+      ],
+      "token_bytes": [
+       8511,
+       8526
+      ],
+      "statement_bytes": [
+       8503,
+       8543
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       8494,
+       8590
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       11102,
+       11190
+      ],
+      "token_bytes": [
+       10882,
+       10897
+      ],
+      "statement_bytes": [
+       10868,
+       10907
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       10859,
+       10947
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     8503,
+     8543
+    ],
+    "normalized_member_utf8_sha256": "6673fcd44a1e9391b3e3de8242115526a5243a4e8cb59f4fd9e2840771c2e95a",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x12345678979f29ebc99e00bdc5693ddea564ca80.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "1af65a6d9ec50c0ec1bab03a41d186b2044a54c81981d803812c215c862c4011",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "3b0174a42c91c11882a5db37356999643fc8cf5227ba40ace7eeb544846ee2fd",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "6673fcd44a1e9391b3e3de8242115526a5243a4e8cb59f4fd9e2840771c2e95a",
+    "id": "HFT004",
+    "declared_contract": "Treasury",
+    "declaration_lines": [
+     90,
+     382
+    ],
+    "normalized_source_lines": [
+     186,
+     186
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x12345678979f29ebc99e00bdc5693ddea564ca80_coupled_6.sol",
+    "contract_token_sha256": "b63d8263a1954e7a72b73d931ac485639f13df0ac118b5cdcf7a60356b014597",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x12345678979f29ebc99e00bdc5693ddea564ca80.sol",
+    "parent_sha256": "1af65a6d9ec50c0ec1bab03a41d186b2044a54c81981d803812c215c862c4011"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 5101,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x6b9d46a223ffa343f8b14d855a8314b0eff7fcb7.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 20024,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.0",
+    "regions_bytes": [
+     {
+      "start_byte": 32862,
+      "end_byte": 32963,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 24028,
+      "end_byte": 24121,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 7952,
+      "end_byte": 8017,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       32862,
+       32963
+      ],
+      "token_bytes": [
+       32054,
+       32069
+      ],
+      "statement_bytes": [
+       32046,
+       32089
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       32037,
+       32138
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       24028,
+       24121
+      ],
+      "token_bytes": [
+       23428,
+       23443
+      ],
+      "statement_bytes": [
+       23411,
+       23453
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       23402,
+       23495
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     32046,
+     32089
+    ],
+    "normalized_member_utf8_sha256": "3f29a17379c7ddec736cc483fb0085e94874c790adcf22b1d3ea29a314abeee8",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x6b9d46a223ffa343f8b14d855a8314b0eff7fcb7.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "570017fb79a26e7d44b7bf26e02009525c4dd4b6d4b2ec839fd10b83780ab15e",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "49002dcf1b339a6a2ee4ac09d53b272ce9e5a678ef8215f865c44220eaf3168e",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "3f29a17379c7ddec736cc483fb0085e94874c790adcf22b1d3ea29a314abeee8",
+    "id": "HFT005",
+    "declared_contract": "FormSI060719",
+    "declaration_lines": [
+     221,
+     922
+    ],
+    "normalized_source_lines": [
+     833,
+     833
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x6b9d46a223ffa343f8b14d855a8314b0eff7fcb7_coupled_38.sol",
+    "contract_token_sha256": "a00567cbcedd607a00b98cc312dbe6dca5827a6ff0060093b03a593b9dccfaed",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x6b9d46a223ffa343f8b14d855a8314b0eff7fcb7.sol",
+    "parent_sha256": "570017fb79a26e7d44b7bf26e02009525c4dd4b6d4b2ec839fd10b83780ab15e"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00019.parquet",
+    "parquet_sha256": "f521ceb95780f41ddcea42d46e5c27a11acdc8659bd5e76d94e2b15209008dc0",
+    "row_0based": 8810,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x71d2edc7888dd67dff650cfb3da4f203aa026518.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 19586,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 2959,
+      "end_byte": 3056,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 2093,
+      "end_byte": 2190,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 721,
+      "end_byte": 790,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       2959,
+       3056
+      ],
+      "token_bytes": [
+       2903,
+       2918
+      ],
+      "statement_bytes": [
+       2895,
+       2939
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       2890,
+       2987
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       2093,
+       2190
+      ],
+      "token_bytes": [
+       2070,
+       2085
+      ],
+      "statement_bytes": [
+       2052,
+       2095
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       2043,
+       2140
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     2895,
+     2939
+    ],
+    "normalized_member_utf8_sha256": "4f2074a44e8b23eede1a3ae613a62681fe02c51c13c0fe0f680cdd1f892eae2b",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x71d2edc7888dd67dff650cfb3da4f203aa026518.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "db5a3cf3a8447651ba6e14274faa073a8a5fae96062967ef7c869dde2a24ee46",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "f2b4a792e04f66994f0a20965510246516b008af28f453bc7b1f3379d87f8855",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "4f2074a44e8b23eede1a3ae613a62681fe02c51c13c0fe0f680cdd1f892eae2b",
+    "id": "HFT006",
+    "declared_contract": "future1new",
+    "declaration_lines": [
+     13,
+     95
+    ],
+    "normalized_source_lines": [
+     77,
+     77
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x71d2edc7888dd67dff650cfb3da4f203aa026518_coupled_44.sol",
+    "contract_token_sha256": "57a00078e9fdb23ff85197784c5235f75dc267f1938ed58b10e05484fa715dae",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x71d2edc7888dd67dff650cfb3da4f203aa026518.sol",
+    "parent_sha256": "db5a3cf3a8447651ba6e14274faa073a8a5fae96062967ef7c869dde2a24ee46"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00021.parquet",
+    "parquet_sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "row_0based": 6136,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xf6e96d39b1dae67eef14d5c73a381cf0b8fc3b89.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 24851,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 3234,
+      "end_byte": 3329,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 1784,
+      "end_byte": 1871,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 720,
+      "end_byte": 779,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       3234,
+       3329
+      ],
+      "token_bytes": [
+       3177,
+       3192
+      ],
+      "statement_bytes": [
+       3169,
+       3209
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       3160,
+       3255
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       1784,
+       1871
+      ],
+      "token_bytes": [
+       1764,
+       1779
+      ],
+      "statement_bytes": [
+       1750,
+       1789
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       1741,
+       1828
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     3169,
+     3209
+    ],
+    "normalized_member_utf8_sha256": "45a62b6e67aedde3d3f1dd99f50f9a76dd906e5a4b96d17ef88396ee4b18004b",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xf6e96d39b1dae67eef14d5c73a381cf0b8fc3b89.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "4164e2c98d03c18a95090b97bbb669912040b6e18070451685cf878e4f9a937e",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "8af38286ea57fcb1ca180e9ac0eb2e8823b51a3e48825b7fe9105ef60db57fd9",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "45a62b6e67aedde3d3f1dd99f50f9a76dd906e5a4b96d17ef88396ee4b18004b",
+    "id": "HFT007",
+    "declared_contract": "future1ex",
+    "declaration_lines": [
+     13,
+     96
+    ],
+    "normalized_source_lines": [
+     82,
+     82
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xf6e96d39b1dae67eef14d5c73a381cf0b8fc3b89_coupled_74.sol",
+    "contract_token_sha256": "ded1cf8561a63f928c4593773c073641d6d1fd959063edc62c8fc18df6fdcc36",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xf6e96d39b1dae67eef14d5c73a381cf0b8fc3b89.sol",
+    "parent_sha256": "4164e2c98d03c18a95090b97bbb669912040b6e18070451685cf878e4f9a937e"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 6114,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xa562dc7657c333cac710175ae658ffa6f9414bbc.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 17712,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 7309,
+      "end_byte": 7413,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 5822,
+      "end_byte": 5918,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 2756,
+      "end_byte": 2824,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       7309,
+       7413
+      ],
+      "token_bytes": [
+       7117,
+       7132
+      ],
+      "statement_bytes": [
+       7109,
+       7153
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       7100,
+       7204
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       5822,
+       5918
+      ],
+      "token_bytes": [
+       5671,
+       5686
+      ],
+      "statement_bytes": [
+       5653,
+       5696
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       5644,
+       5740
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     7109,
+     7153
+    ],
+    "normalized_member_utf8_sha256": "26f82f47669f6525b41573d29de456c87c154683bab3f63de470a1c9062fde42",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xa562dc7657c333cac710175ae658ffa6f9414bbc.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "409063b0391467e3d226e803571de0e4a3e22c723c8fc84e555aaf7b2d74e9bf",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "c7f23393bcec1706743ec472e404b517726e55e6143b3ace4b4ff0e6108b9841",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "26f82f47669f6525b41573d29de456c87c154683bab3f63de470a1c9062fde42",
+    "id": "HFT008",
+    "declared_contract": "BITFRIENDZ",
+    "declaration_lines": [
+     109,
+     251
+    ],
+    "normalized_source_lines": [
+     217,
+     217
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xa562dc7657c333cac710175ae658ffa6f9414bbc_coupled_21.sol",
+    "contract_token_sha256": "ac2a49226ed05b8faa7cec8ae17d6922943a4af9d66fc58b85111203bb65f536",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xa562dc7657c333cac710175ae658ffa6f9414bbc.sol",
+    "parent_sha256": "409063b0391467e3d226e803571de0e4a3e22c723c8fc84e555aaf7b2d74e9bf"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00022.parquet",
+    "parquet_sha256": "23f4f501d3169eb87a86cddcb0713a5de23c68447aafb3ce734523b2e5806f1e",
+    "row_0based": 4104,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x06f997c86aa88ac040c69c691c86d2739556286a.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 25391,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 2414,
+      "end_byte": 2503,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 1559,
+      "end_byte": 1640,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 683,
+      "end_byte": 744,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       2414,
+       2503
+      ],
+      "token_bytes": [
+       2358,
+       2373
+      ],
+      "statement_bytes": [
+       2350,
+       2389
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       2345,
+       2434
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       1559,
+       1640
+      ],
+      "token_bytes": [
+       1534,
+       1549
+      ],
+      "statement_bytes": [
+       1521,
+       1559
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       1516,
+       1597
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     2350,
+     2389
+    ],
+    "normalized_member_utf8_sha256": "4b5a3bb6bcfc09d4ed877694b5d93edec844c192c2a5ba2c2dce4cd9fe9fa95c",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x06f997c86aa88ac040c69c691c86d2739556286a.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "58bd1e320080cdd7b19b8137d9de9da0bf15cbc511878313e494120a8744db1e",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "f11809c3e86d2cf84d14217ea6d0fbe759ae44a103e09e8cd9e1dc72dd118db2",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "4b5a3bb6bcfc09d4ed877694b5d93edec844c192c2a5ba2c2dce4cd9fe9fa95c",
+    "id": "HFT009",
+    "declared_contract": "future1",
+    "declaration_lines": [
+     13,
+     110
+    ],
+    "normalized_source_lines": [
+     77,
+     77
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00022.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x06f997c86aa88ac040c69c691c86d2739556286a_coupled_74.sol",
+    "contract_token_sha256": "4f92c15814ef39cb22d62c15caaf9e9df4e1f033b770c7f0b4ff45eda00e6df5",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x06f997c86aa88ac040c69c691c86d2739556286a.sol",
+    "parent_sha256": "58bd1e320080cdd7b19b8137d9de9da0bf15cbc511878313e494120a8744db1e"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 5002,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x5b7939811749068f6c3d7e689e396c66aad9854a.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 20620,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.7",
+    "regions_bytes": [
+     {
+      "start_byte": 7408,
+      "end_byte": 7504,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 927,
+      "end_byte": 1015,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 45,
+      "end_byte": 105,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       7408,
+       7504
+      ],
+      "token_bytes": [
+       7196,
+       7211
+      ],
+      "statement_bytes": [
+       7188,
+       7231
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       7179,
+       7275
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       927,
+       1015
+      ],
+      "token_bytes": [
+       917,
+       932
+      ],
+      "statement_bytes": [
+       900,
+       942
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       891,
+       979
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     7188,
+     7231
+    ],
+    "normalized_member_utf8_sha256": "66ae6e27cdd0d3d43534ecc72a0df79daaec7f98d134fcd51bafcdf6a5d4e9d8",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x5b7939811749068f6c3d7e689e396c66aad9854a.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "645207969fec17993e0d60405dc4a3a206ca47bed646101cf49202253e5b5c2e",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "c11672eb9e6b0ef0c5b3c0c84a63a0b43dbe5dd371cc98af45d667a1bd0f74db",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "66ae6e27cdd0d3d43534ecc72a0df79daaec7f98d134fcd51bafcdf6a5d4e9d8",
+    "id": "HFT010",
+    "declared_contract": "Regatta",
+    "declaration_lines": [
+     3,
+     441
+    ],
+    "normalized_source_lines": [
+     237,
+     237
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x5b7939811749068f6c3d7e689e396c66aad9854a_coupled_15.sol",
+    "contract_token_sha256": "e1fb9177f12224fef503ff5cefb53f49aec1e31b2a19200b3435126303a05d0d",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x5b7939811749068f6c3d7e689e396c66aad9854a.sol",
+    "parent_sha256": "645207969fec17993e0d60405dc4a3a206ca47bed646101cf49202253e5b5c2e"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00022.parquet",
+    "parquet_sha256": "23f4f501d3169eb87a86cddcb0713a5de23c68447aafb3ce734523b2e5806f1e",
+    "row_0based": 1205,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x8efc4b144da218886201a77e2f94c17b3a5b779a.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 6858,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.1",
+    "regions_bytes": [
+     {
+      "start_byte": 7267,
+      "end_byte": 7368,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 6012,
+      "end_byte": 6105,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 2792,
+      "end_byte": 2857,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       7267,
+       7368
+      ],
+      "token_bytes": [
+       7059,
+       7074
+      ],
+      "statement_bytes": [
+       7051,
+       7095
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       7042,
+       7143
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       6012,
+       6105
+      ],
+      "token_bytes": [
+       5848,
+       5863
+      ],
+      "statement_bytes": [
+       5830,
+       5873
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       5821,
+       5914
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     7051,
+     7095
+    ],
+    "normalized_member_utf8_sha256": "1ca60321cb2b140d9e00d89be468c58ce3928bcb140b8c31fd11711d5f6c0521",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x8efc4b144da218886201a77e2f94c17b3a5b779a.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "ed2e0cde077a6af5030beb898da30de8fd42f502f7eded27ccaeeb5fcdfdf6c1",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "038bd2313d217395ba3b5de0563ce38dbf29a1ae252741ee86b637952382ae0c",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "1ca60321cb2b140d9e00d89be468c58ce3928bcb140b8c31fd11711d5f6c0521",
+    "id": "HFT011",
+    "declared_contract": "CogmentoToken",
+    "declaration_lines": [
+     110,
+     257
+    ],
+    "normalized_source_lines": [
+     233,
+     233
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00022.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x8efc4b144da218886201a77e2f94c17b3a5b779a_coupled_13.sol",
+    "contract_token_sha256": "54c9cf5cce1783d5c72844ba0f11c5b3ba1844f10c9b6d6d92735b99d5c9c3fa",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x8efc4b144da218886201a77e2f94c17b3a5b779a.sol",
+    "parent_sha256": "ed2e0cde077a6af5030beb898da30de8fd42f502f7eded27ccaeeb5fcdfdf6c1"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00021.parquet",
+    "parquet_sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "row_0based": 6706,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xe8aefd62999994223272d5a06b083585a9da9c03.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 27151,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 9709,
+      "end_byte": 9808,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 8555,
+      "end_byte": 8646,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 6803,
+      "end_byte": 6866,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       9709,
+       9808
+      ],
+      "token_bytes": [
+       9490,
+       9505
+      ],
+      "statement_bytes": [
+       9482,
+       9522
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       9473,
+       9572
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       8555,
+       8646
+      ],
+      "token_bytes": [
+       8366,
+       8381
+      ],
+      "statement_bytes": [
+       8352,
+       8391
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       8343,
+       8434
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     9482,
+     9522
+    ],
+    "normalized_member_utf8_sha256": "ea7d8144a6c21bc2dabbc2fd9df59e7195f1f2f2d1eba635903e7e20152ec0b4",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xe8aefd62999994223272d5a06b083585a9da9c03.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "df4bbbaff22a4dfd0f590508c859ddec6c158e94cd2ff1d58d95c1ebdb388781",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "e2a135ecc5f499fea06c374d5c34ef356c136b505f2aa52b8f7d1cb2a2860d5c",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "ea7d8144a6c21bc2dabbc2fd9df59e7195f1f2f2d1eba635903e7e20152ec0b4",
+    "id": "HFT012",
+    "declared_contract": "AdvINFToken",
+    "declaration_lines": [
+     181,
+     259
+    ],
+    "normalized_source_lines": [
+     244,
+     244
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xe8aefd62999994223272d5a06b083585a9da9c03_coupled_10.sol",
+    "contract_token_sha256": "ae83a5508af90879f88b2543e0ef5172645ab1161b52bfb229e6d93fb097f219",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xe8aefd62999994223272d5a06b083585a9da9c03.sol",
+    "parent_sha256": "df4bbbaff22a4dfd0f590508c859ddec6c158e94cd2ff1d58d95c1ebdb388781"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 2202,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xc8fcc48d1454a83589169294470549a2e1713dec.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 24513,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.7",
+    "regions_bytes": [
+     {
+      "start_byte": 10707,
+      "end_byte": 10803,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 10004,
+      "end_byte": 10092,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 6737,
+      "end_byte": 6797,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       10707,
+       10803
+      ],
+      "token_bytes": [
+       10410,
+       10425
+      ],
+      "statement_bytes": [
+       10402,
+       10441
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       10393,
+       10489
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       10004,
+       10092
+      ],
+      "token_bytes": [
+       9728,
+       9743
+      ],
+      "statement_bytes": [
+       9715,
+       9753
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       9706,
+       9794
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     10402,
+     10441
+    ],
+    "normalized_member_utf8_sha256": "84b26a70cc6ba405fb9e1fe147aa7cdc0b98828f89826782578fa1f6b9fc1732",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xc8fcc48d1454a83589169294470549a2e1713dec.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "30afa2eb889abd5198fcead2895f434cd2cb31ff23c393fba87bf53dfbaebfa5",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "6a5b2549d76fa8dc01f2c951c7791500bdf994498f0bbcca915ee6addceb4ce2",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "84b26a70cc6ba405fb9e1fe147aa7cdc0b98828f89826782578fa1f6b9fc1732",
+    "id": "HFT013",
+    "declared_contract": "NewLRCLongTermHoldingContract",
+    "declaration_lines": [
+     199,
+     411
+    ],
+    "normalized_source_lines": [
+     322,
+     322
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xc8fcc48d1454a83589169294470549a2e1713dec_coupled_7.sol",
+    "contract_token_sha256": "595592ea72d1ee3b7bd4a12446dcda5c0b28733abf9668d17e54ab449f616777",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xc8fcc48d1454a83589169294470549a2e1713dec.sol",
+    "parent_sha256": "30afa2eb889abd5198fcead2895f434cd2cb31ff23c393fba87bf53dfbaebfa5"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 1009,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x6ebcab35ae8d2999e04742695b70f8d2e8c0f0e6.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 12819,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.0",
+    "regions_bytes": [
+     {
+      "start_byte": 39565,
+      "end_byte": 39649,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 35601,
+      "end_byte": 35693,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 18429,
+      "end_byte": 18491,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       35601,
+       35693
+      ],
+      "token_bytes": [
+       34884,
+       34899
+      ],
+      "statement_bytes": [
+       34876,
+       34919
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       34870,
+       34962
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       39565,
+       39649
+      ],
+      "token_bytes": [
+       38794,
+       38809
+      ],
+      "statement_bytes": [
+       38777,
+       38819
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       38771,
+       38855
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     34876,
+     34919
+    ],
+    "normalized_member_utf8_sha256": "49c692a2e67a4c8630105b8620da6c96f8f77d02e930f8b09bf6523f5600c75d",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x6ebcab35ae8d2999e04742695b70f8d2e8c0f0e6.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "0810004fc325947563860410eed791d97f0f183bf4c119493574bd32597fa231",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "5f76678df6833278396f5326307c0f47838a0fed21100ec201f6bf6b7cf1a597",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "49c692a2e67a4c8630105b8620da6c96f8f77d02e930f8b09bf6523f5600c75d",
+    "id": "HFT014",
+    "declared_contract": "KittyBounties",
+    "declaration_lines": [
+     494,
+     958
+    ],
+    "normalized_source_lines": [
+     736,
+     736
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x6ebcab35ae8d2999e04742695b70f8d2e8c0f0e6_coupled_11.sol",
+    "contract_token_sha256": "85629be13167eec62bf59fd496165071e91675000aa848f5188b3ab5c1199595",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x6ebcab35ae8d2999e04742695b70f8d2e8c0f0e6.sol",
+    "parent_sha256": "0810004fc325947563860410eed791d97f0f183bf4c119493574bd32597fa231"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 3962,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x945dabeec2b131aa91afc53909d1780ba4e4a9b5.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 2609,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.9",
+    "regions_bytes": [
+     {
+      "start_byte": 9527,
+      "end_byte": 9630,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 8323,
+      "end_byte": 8418,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 6459,
+      "end_byte": 6526,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       9527,
+       9630
+      ],
+      "token_bytes": [
+       9312,
+       9327
+      ],
+      "statement_bytes": [
+       9304,
+       9348
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       9295,
+       9398
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       8323,
+       8418
+      ],
+      "token_bytes": [
+       8148,
+       8163
+      ],
+      "statement_bytes": [
+       8130,
+       8173
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       8121,
+       8216
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     9304,
+     9348
+    ],
+    "normalized_member_utf8_sha256": "69dda44cc3a2321211813eda2b34485c5d73b45f5efd324929da5a10cea2c79a",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x945dabeec2b131aa91afc53909d1780ba4e4a9b5.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "2ca49093c4e4f3196b8329ad29dcdafb225996971c760ab251cff62941da9c2a",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "8f317ac81d51754143b8be8470dd02c7fe3d3395bc5afa5aa99a973fd1b6746d",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "69dda44cc3a2321211813eda2b34485c5d73b45f5efd324929da5a10cea2c79a",
+    "id": "HFT015",
+    "declared_contract": "MyAdvancedToken",
+    "declaration_lines": [
+     166,
+     256
+    ],
+    "normalized_source_lines": [
+     240,
+     240
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x945dabeec2b131aa91afc53909d1780ba4e4a9b5_coupled_4.sol",
+    "contract_token_sha256": "51af3d6edfe9e5593792b844d12a6f3f150018f7dbfd813d5916bb13de92a152",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x945dabeec2b131aa91afc53909d1780ba4e4a9b5.sol",
+    "parent_sha256": "2ca49093c4e4f3196b8329ad29dcdafb225996971c760ab251cff62941da9c2a"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00019.parquet",
+    "parquet_sha256": "f521ceb95780f41ddcea42d46e5c27a11acdc8659bd5e76d94e2b15209008dc0",
+    "row_0based": 9612,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x69788aa341bfca46ea181e99be6346b2269ecf4e.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 19255,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.7",
+    "regions_bytes": [
+     {
+      "start_byte": 12602,
+      "end_byte": 12697,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 11291,
+      "end_byte": 11394,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 8415,
+      "end_byte": 8482,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       11291,
+       11394
+      ],
+      "token_bytes": [
+       11020,
+       11035
+      ],
+      "statement_bytes": [
+       11012,
+       11055
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       11003,
+       11106
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       12602,
+       12697
+      ],
+      "token_bytes": [
+       12316,
+       12331
+      ],
+      "statement_bytes": [
+       12299,
+       12341
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       12290,
+       12385
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     11012,
+     11055
+    ],
+    "normalized_member_utf8_sha256": "07191f1adc732a2ca0f8736416d1330e9b70ff7b9f7551d08b4e313cc353a97b",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x69788aa341bfca46ea181e99be6346b2269ecf4e.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "97fec1dcff40275ba44b1908ede8628bec7b5d8a2b1345b11746d894f5c615e8",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "a883b7322b0dcb6c4792629702613c354fcff19c5fd5b8236d015c15bc13ebe9",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "07191f1adc732a2ca0f8736416d1330e9b70ff7b9f7551d08b4e313cc353a97b",
+    "id": "HFT016",
+    "declared_contract": "GenesisToken",
+    "declaration_lines": [
+     229,
+     342
+    ],
+    "normalized_source_lines": [
+     293,
+     293
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x69788aa341bfca46ea181e99be6346b2269ecf4e_coupled_15.sol",
+    "contract_token_sha256": "7a9aea8bcbb62d938b2633b25c2d6be4d0312c9d8e3286185808179cab9c5c41",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x69788aa341bfca46ea181e99be6346b2269ecf4e.sol",
+    "parent_sha256": "97fec1dcff40275ba44b1908ede8628bec7b5d8a2b1345b11746d894f5c615e8"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00019.parquet",
+    "parquet_sha256": "f521ceb95780f41ddcea42d46e5c27a11acdc8659bd5e76d94e2b15209008dc0",
+    "row_0based": 7714,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x4cb77c9fc336d3a7e847d96dc91fa28394080393.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 23264,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 4767,
+      "end_byte": 4866,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 2457,
+      "end_byte": 2548,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 1405,
+      "end_byte": 1468,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       4767,
+       4866
+      ],
+      "token_bytes": [
+       4614,
+       4629
+      ],
+      "statement_bytes": [
+       4606,
+       4646
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       4597,
+       4696
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       2457,
+       2548
+      ],
+      "token_bytes": [
+       2380,
+       2395
+      ],
+      "statement_bytes": [
+       2366,
+       2405
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       2357,
+       2448
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     4606,
+     4646
+    ],
+    "normalized_member_utf8_sha256": "c846451b34662948b1aaed7238f549583def76506ef012ca330ccbdbaed07402",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x4cb77c9fc336d3a7e847d96dc91fa28394080393.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "61e25021ccd0e7fa250f55ad14fa14a3603f09b3818b9e6f28dea12eb405ec34",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "0b2a4d8d772484f2efc2fc77b2e991410d3787765fd124b3f971c0ad462c800a",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "c846451b34662948b1aaed7238f549583def76506ef012ca330ccbdbaed07402",
+    "id": "HFT017",
+    "declared_contract": "RivetToken_Selfdrop",
+    "declaration_lines": [
+     60,
+     204
+    ],
+    "normalized_source_lines": [
+     178,
+     178
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x4cb77c9fc336d3a7e847d96dc91fa28394080393_coupled_8.sol",
+    "contract_token_sha256": "12ef96fb36b595eb0524aedb6bc730c3b0132bfe8147d163a549f471bc42c2f2",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x4cb77c9fc336d3a7e847d96dc91fa28394080393.sol",
+    "parent_sha256": "61e25021ccd0e7fa250f55ad14fa14a3603f09b3818b9e6f28dea12eb405ec34"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00021.parquet",
+    "parquet_sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "row_0based": 9678,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xd823721f953c2b8b745db8f1d4c652433e528037.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 24541,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.10",
+    "regions_bytes": [
+     {
+      "start_byte": 4100,
+      "end_byte": 4189,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 2871,
+      "end_byte": 2968,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 1790,
+      "end_byte": 1851,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       2871,
+       2968
+      ],
+      "token_bytes": [
+       2796,
+       2811
+      ],
+      "statement_bytes": [
+       2788,
+       2828
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       2779,
+       2876
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       4100,
+       4189
+      ],
+      "token_bytes": [
+       4009,
+       4024
+      ],
+      "statement_bytes": [
+       3995,
+       4034
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       3986,
+       4075
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     2788,
+     2828
+    ],
+    "normalized_member_utf8_sha256": "cf0147ebada785945897b773b60d2e3b8c148b07bc92bbdcee1e4e9041705cc1",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xd823721f953c2b8b745db8f1d4c652433e528037.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "e2c53f98d63d2b15f73af378c4d4099be096f3754608c4005871f57a0d6f3ec4",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "cc7f5a5d55fbdd474c336f665afa00c9b4a92c257969e7a3e99eb7e243748dab",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "cf0147ebada785945897b773b60d2e3b8c148b07bc92bbdcee1e4e9041705cc1",
+    "id": "HFT018",
+    "declared_contract": "Bussiness",
+    "declaration_lines": [
+     67,
+     134
+    ],
+    "normalized_source_lines": [
+     97,
+     97
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xd823721f953c2b8b745db8f1d4c652433e528037_coupled_5.sol",
+    "contract_token_sha256": "8131f4e52a2d1588a5d0dd32a51cb37e0588a71604c1b2d2bb3185b9882d9e58",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xd823721f953c2b8b745db8f1d4c652433e528037.sol",
+    "parent_sha256": "e2c53f98d63d2b15f73af378c4d4099be096f3754608c4005871f57a0d6f3ec4"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00021.parquet",
+    "parquet_sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "row_0based": 4424,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x2c7b4144b737553743c3fc1988b9318eeb809bbb.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 24981,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.0",
+    "regions_bytes": [
+     {
+      "start_byte": 6542,
+      "end_byte": 6644,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 6188,
+      "end_byte": 6282,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 5276,
+      "end_byte": 5342,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       6542,
+       6644
+      ],
+      "token_bytes": [
+       6375,
+       6390
+      ],
+      "statement_bytes": [
+       6367,
+       6409
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       6358,
+       6460
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       6188,
+       6282
+      ],
+      "token_bytes": [
+       6039,
+       6054
+      ],
+      "statement_bytes": [
+       6023,
+       6064
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       6014,
+       6108
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     6367,
+     6409
+    ],
+    "normalized_member_utf8_sha256": "c4dcdb61c916731639a02c80d9f57fb0ed3705ed546c4fb7794624ac784115fc",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x2c7b4144b737553743c3fc1988b9318eeb809bbb.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "bcf96c6299775bfed3adeb52a2ca1c8861915a983c75d18f8d2990ad61e6b1e1",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "8776034358bf76b5fcf4677880d03a6257df2061974f72f5d8ec2512ffbd961d",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "c4dcdb61c916731639a02c80d9f57fb0ed3705ed546c4fb7794624ac784115fc",
+    "id": "HFT019",
+    "declared_contract": "ethGame",
+    "declaration_lines": [
+     145,
+     298
+    ],
+    "normalized_source_lines": [
+     192,
+     192
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x2c7b4144b737553743c3fc1988b9318eeb809bbb_coupled_4.sol",
+    "contract_token_sha256": "96568e1fc420f342e21e54c28e8e473c7ee50a13aa0a27c04bca57bf2339e2ba",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x2c7b4144b737553743c3fc1988b9318eeb809bbb.sol",
+    "parent_sha256": "bcf96c6299775bfed3adeb52a2ca1c8861915a983c75d18f8d2990ad61e6b1e1"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00019.parquet",
+    "parquet_sha256": "f521ceb95780f41ddcea42d46e5c27a11acdc8659bd5e76d94e2b15209008dc0",
+    "row_0based": 8412,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xe5e744eb231f85ed330bce49522cdd6e2f5d5b83.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 3218,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.3",
+    "regions_bytes": [
+     {
+      "start_byte": 10388,
+      "end_byte": 10480,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 9802,
+      "end_byte": 9886,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 8938,
+      "end_byte": 8994,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       10388,
+       10480
+      ],
+      "token_bytes": [
+       10111,
+       10126
+      ],
+      "statement_bytes": [
+       10103,
+       10142
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       10094,
+       10186
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       9802,
+       9886
+      ],
+      "token_bytes": [
+       9544,
+       9559
+      ],
+      "statement_bytes": [
+       9531,
+       9569
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       9522,
+       9606
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     10103,
+     10142
+    ],
+    "normalized_member_utf8_sha256": "7e79e3caea9f6d00aaa604390d13b726eda64c3ae880e082c5321fdcc1a54b0c",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xe5e744eb231f85ed330bce49522cdd6e2f5d5b83.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "f28a8ce1c8e0c1fc5449cbe485bd9730e9f8ed347decde6fb6df8382b3f315dc",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "eda3dfdfd6f064c63228fab7ebd2dc643cdc4c1759779f699b8032155d44cc5f",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "7e79e3caea9f6d00aaa604390d13b726eda64c3ae880e082c5321fdcc1a54b0c",
+    "id": "HFT020",
+    "declared_contract": "DNLToken",
+    "declaration_lines": [
+     259,
+     328
+    ],
+    "normalized_source_lines": [
+     302,
+     302
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0xe5e744eb231f85ed330bce49522cdd6e2f5d5b83_coupled_17.sol",
+    "contract_token_sha256": "7573a355634a0dabab3db906e5bf45a5beeba8b3d4c40624b138feba12b6a41f",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xe5e744eb231f85ed330bce49522cdd6e2f5d5b83.sol",
+    "parent_sha256": "f28a8ce1c8e0c1fc5449cbe485bd9730e9f8ed347decde6fb6df8382b3f315dc"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 1059,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x538cc4af284ba376ad5bad0d364fbc9fb302546a.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 4163,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 10551,
+      "end_byte": 10638,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 9706,
+      "end_byte": 9801,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 4212,
+      "end_byte": 4277,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       9706,
+       9801
+      ],
+      "token_bytes": [
+       9443,
+       9458
+      ],
+      "statement_bytes": [
+       9435,
+       9475
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       9430,
+       9525
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       10551,
+       10638
+      ],
+      "token_bytes": [
+       10274,
+       10289
+      ],
+      "statement_bytes": [
+       10260,
+       10299
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       10255,
+       10342
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     9435,
+     9475
+    ],
+    "normalized_member_utf8_sha256": "5a069525ab3921a4c29dd291296462d86610151526f84ede87b0dcfc67f894e5",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x538cc4af284ba376ad5bad0d364fbc9fb302546a.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "10d275f17ad0f35dc5137580e49bc8ec2e5dafd43e13aff643f08b809f1bc60d",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "fb674e55c229cdc01beb904e40a80a64242df13a58d9d23b1166fac44fd97a63",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "5a069525ab3921a4c29dd291296462d86610151526f84ede87b0dcfc67f894e5",
+    "id": "HFT021",
+    "declared_contract": "EtherPornStars",
+    "declaration_lines": [
+     144,
+     320
+    ],
+    "normalized_source_lines": [
+     281,
+     281
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x538cc4af284ba376ad5bad0d364fbc9fb302546a_coupled_241.sol",
+    "contract_token_sha256": "982e8bccd49aa116c4cf5faaf5d55d84ea305da3943c5f9354e299105cf625c0",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x538cc4af284ba376ad5bad0d364fbc9fb302546a.sol",
+    "parent_sha256": "10d275f17ad0f35dc5137580e49bc8ec2e5dafd43e13aff643f08b809f1bc60d"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00022.parquet",
+    "parquet_sha256": "23f4f501d3169eb87a86cddcb0713a5de23c68447aafb3ce734523b2e5806f1e",
+    "row_0based": 235,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x657f73cb1877eb98ddd3381d825613336d8b8dbe.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 22089,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.3",
+    "regions_bytes": [
+     {
+      "start_byte": 5267,
+      "end_byte": 5356,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 4667,
+      "end_byte": 4764,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 147,
+      "end_byte": 208,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       4667,
+       4764
+      ],
+      "token_bytes": [
+       4522,
+       4537
+      ],
+      "statement_bytes": [
+       4514,
+       4553
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       4505,
+       4602
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       5267,
+       5356
+      ],
+      "token_bytes": [
+       5105,
+       5120
+      ],
+      "statement_bytes": [
+       5092,
+       5130
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       5083,
+       5172
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     4514,
+     4553
+    ],
+    "normalized_member_utf8_sha256": "992a6b1993091de544e96533878f63f5d9ef2eb843a27d1f51e4813c6296eabd",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x657f73cb1877eb98ddd3381d825613336d8b8dbe.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "35cebf72ed3b23ef82b65559f28e1dcc43c205a27bbe23da142ff8c4ace82303",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "de1b78e4341f7834ccbd39b038b22d21b6ed1cabdd973f71066dd29eba4e8b13",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "992a6b1993091de544e96533878f63f5d9ef2eb843a27d1f51e4813c6296eabd",
+    "id": "HFT022",
+    "declared_contract": "EthJackpot",
+    "declaration_lines": [
+     10,
+     257
+    ],
+    "normalized_source_lines": [
+     167,
+     167
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00022.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x657f73cb1877eb98ddd3381d825613336d8b8dbe_coupled_9.sol",
+    "contract_token_sha256": "98b2a8ba38e653c70859ce6fc5184896d660561c519bf2e32f1a19b2c6096729",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x657f73cb1877eb98ddd3381d825613336d8b8dbe.sol",
+    "parent_sha256": "35cebf72ed3b23ef82b65559f28e1dcc43c205a27bbe23da142ff8c4ace82303"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00021.parquet",
+    "parquet_sha256": "16f96a462f1f8df11626338a9c5a79088b8a42318ec3d9e7a31d3aa269951733",
+    "row_0based": 316,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x41c0332c833398b24095057446a20459d7b4b66d.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 6934,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.0",
+    "regions_bytes": [
+     {
+      "start_byte": 20079,
+      "end_byte": 20178,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 18850,
+      "end_byte": 18941,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 16819,
+      "end_byte": 16882,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       20079,
+       20178
+      ],
+      "token_bytes": [
+       19489,
+       19504
+      ],
+      "statement_bytes": [
+       19481,
+       19520
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       19472,
+       19571
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       18850,
+       18941
+      ],
+      "token_bytes": [
+       18292,
+       18307
+      ],
+      "statement_bytes": [
+       18279,
+       18317
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       18270,
+       18361
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     19481,
+     19520
+    ],
+    "normalized_member_utf8_sha256": "de13cef3d7043f4019cca4ad61ab6ec47e989ab9cb3e1d1930f83bac25a553a0",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x41c0332c833398b24095057446a20459d7b4b66d.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "33bd0dd0ea960340fddffbf056a1630d5db6e8cad043eea609853437a6ede7c2",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "4199b28bd15086e441ff262acc8f8844c1b651644054514e9fab7596842300aa",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "de13cef3d7043f4019cca4ad61ab6ec47e989ab9cb3e1d1930f83bac25a553a0",
+    "id": "HFT023",
+    "declared_contract": "Loche",
+    "declaration_lines": [
+     513,
+     631
+    ],
+    "normalized_source_lines": [
+     615,
+     615
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x41c0332c833398b24095057446a20459d7b4b66d_coupled_6.sol",
+    "contract_token_sha256": "53bb83c21cfc811e94a3b0d6dcf4782a3c70e3c2515ec37e7cab9f214a0a70c1",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x41c0332c833398b24095057446a20459d7b4b66d.sol",
+    "parent_sha256": "33bd0dd0ea960340fddffbf056a1630d5db6e8cad043eea609853437a6ede7c2"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00022.parquet",
+    "parquet_sha256": "23f4f501d3169eb87a86cddcb0713a5de23c68447aafb3ce734523b2e5806f1e",
+    "row_0based": 5751,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x9f7002b797ed7170d7e5c7326781bc0dd83055b9.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 27110,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.8",
+    "regions_bytes": [
+     {
+      "start_byte": 11930,
+      "end_byte": 12018,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 9160,
+      "end_byte": 9256,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 6097,
+      "end_byte": 6163,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       9160,
+       9256
+      ],
+      "token_bytes": [
+       8957,
+       8972
+      ],
+      "statement_bytes": [
+       8949,
+       8993
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       8944,
+       9040
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       11930,
+       12018
+      ],
+      "token_bytes": [
+       11669,
+       11684
+      ],
+      "statement_bytes": [
+       11651,
+       11694
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       11646,
+       11734
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     8949,
+     8993
+    ],
+    "normalized_member_utf8_sha256": "335d697dfc52945294dc37ac78d6231464e41645093c15a9d5b4ac7625a77d31",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x9f7002b797ed7170d7e5c7326781bc0dd83055b9.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "9b09a62141808bc0f0e35460689c6c8dd91c207fe4e41f0abe1e6571c70ddc48",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "11b462fc309619502a45bd59e0dfa1bbb6bb2424cbe2ce1ff3343891e2a904ef",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "335d697dfc52945294dc37ac78d6231464e41645093c15a9d5b4ac7625a77d31",
+    "id": "HFT024",
+    "declared_contract": "CAPZ",
+    "declaration_lines": [
+     142,
+     350
+    ],
+    "normalized_source_lines": [
+     221,
+     221
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00022.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x9f7002b797ed7170d7e5c7326781bc0dd83055b9_coupled_10.sol",
+    "contract_token_sha256": "78aa18c2cd906c0342f4c7f04eb64011b902c0879818b38dceea3fa26d336a73",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x9f7002b797ed7170d7e5c7326781bc0dd83055b9.sol",
+    "parent_sha256": "9b09a62141808bc0f0e35460689c6c8dd91c207fe4e41f0abe1e6571c70ddc48"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00020.parquet",
+    "parquet_sha256": "d9ad151ad031aa0257f012337a9c4a8b67a49ac45a8989beb83d1d0489b2580c",
+    "row_0based": 9406,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x0119d137982ec5d5ca3ecc2a2c234aae08192745.sol",
+    "vulnerability_type": "cross-function",
+    "publisher_statistics_type": "timestamp",
+    "template_name": "timestamp_unlock",
+    "publisher_statistics_file": "injected_sc_coupled_statistics.json",
+    "publisher_statistics_file_sha256": "2db018988e65af1c7eb4ad00134ad529a2bf4310b269679081066e5d8bdd5004",
+    "publisher_statistics_row": 17507,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 3636,
+      "end_byte": 3733,
+      "component": "executor",
+      "description": "Injected executor code"
+     },
+     {
+      "start_byte": 3193,
+      "end_byte": 3282,
+      "component": "setter",
+      "description": "Injected setter code"
+     },
+     {
+      "start_byte": 704,
+      "end_byte": 765,
+      "component": "state",
+      "description": "Injected state code"
+     }
+    ],
+    "mapping": "parent_bytes_and_publisher_insertion_offsets",
+    "verified_anchor": [
+     {
+      "role": "executor",
+      "publisher_region": [
+       3636,
+       3733
+      ],
+      "token_bytes": [
+       3566,
+       3581
+      ],
+      "statement_bytes": [
+       3558,
+       3598
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       3549,
+       3646
+      ]
+     },
+     {
+      "role": "setter",
+      "publisher_region": [
+       3193,
+       3282
+      ],
+      "token_bytes": [
+       3138,
+       3153
+      ],
+      "statement_bytes": [
+       3124,
+       3163
+      ],
+      "range_contains_entire_statement": true,
+      "normalized_source_window": [
+       3115,
+       3204
+      ]
+     }
+    ],
+    "source_byte_interval": [
+     3558,
+     3598
+    ],
+    "normalized_member_utf8_sha256": "8ad4c724789345e5abbebe70a0c6c4c2d6185c83ccd0190a060300b336f35cc5",
+    "parent_proof": {
+     "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x0119d137982ec5d5ca3ecc2a2c234aae08192745.sol",
+     "parent_revision": "91ec17573d3e0f42cc7d4a6d2883b941901c26e5",
+     "parent_sha256": "66e7886314abfe7d01124691b011915094bba7356e79c4c9990b3c9b7487aa6c",
+     "number_of_publisher_insertion_spans": 3,
+     "reconstructed_raw_sha256": "9a783f9fc0b12949af18b86671ff9c40a2df6648ab5650d132f7f3f26853b55c",
+     "strip_exact_publisher_spans_equals_pinned_parent": true,
+     "only_normalization_is_CRLF_to_LF": true
+    },
+    "source_field_sha256": "8ad4c724789345e5abbebe70a0c6c4c2d6185c83ccd0190a060300b336f35cc5",
+    "id": "HFT025",
+    "declared_contract": "EtherReserve",
+    "declaration_lines": [
+     23,
+     103
+    ],
+    "normalized_source_lines": [
+     95,
+     95
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_coupled_statistics.json",
+    "affected_source_field_value_filename": "0x0119d137982ec5d5ca3ecc2a2c234aae08192745_coupled_10.sol",
+    "contract_token_sha256": "07ded118131455182c1375335c892c1b002cd1b862601d0ffb3859c315c6f5ae",
+    "effect_scope": "One function writes a future time threshold to the declared state field. A second function reads that same field in a time guard before an asset transfer.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x0119d137982ec5d5ca3ecc2a2c234aae08192745.sol",
+    "parent_sha256": "66e7886314abfe7d01124691b011915094bba7356e79c4c9990b3c9b7487aa6c"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00013.parquet",
+    "parquet_sha256": "d59d046fbf47aa11c64d977932b9e690fd90ed97cd7bae27e01e0146ec48d29f",
+    "row_0based": 951,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xf5dce57282a584d2746faf1593d3121fcac444dc.sol",
+    "vulnerability_type": "unchecked_send",
+    "publisher_statistics_type": "unchecked_send",
+    "template_name": "unchecked_send_literal_legacy",
+    "publisher_statistics_file": "injected_sc_point_statistics.json",
+    "publisher_statistics_file_sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "publisher_statistics_row": 67844,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.8",
+    "regions_bytes": [
+     {
+      "start_byte": 98852,
+      "end_byte": 98895,
+      "component": "vulnerable_code",
+      "description": "Injected vulnerable_code code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [],
+    "source_byte_interval": [
+     98861,
+     98886
+    ],
+    "normalized_member_utf8_sha256": "f952f69a953b9f2f1f10b7fe6a2bdecd0cbc28f5b1afc85998243592a84c578b",
+    "source_field_sha256": "f952f69a953b9f2f1f10b7fe6a2bdecd0cbc28f5b1afc85998243592a84c578b",
+    "id": "HFC001",
+    "declared_contract": "CErc20",
+    "declaration_lines": [
+     2382,
+     2589
+    ],
+    "normalized_source_lines": [
+     2431,
+     2431
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00013.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_point_statistics.json",
+    "affected_source_field_value_filename": "0xf5dce57282a584d2746faf1593d3121fcac444dc_point_87_unchecked_send.sol",
+    "contract_token_sha256": "f5cf8893e9c75da131684415f02a9bd43141d1f26355bd21652a55473bbbe67b",
+    "effect_scope": "The author-labeled send specifies a positive literal or the contract balance and its entire AST statement discards the return.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xf5dce57282a584d2746faf1593d3121fcac444dc.sol",
+    "parent_sha256": "4337b4b8eff4a279319ff641c6a648ff2f3c782b00e3989988f09cba91f9312c"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00001.parquet",
+    "parquet_sha256": "36f4fa8f0177c85dc7733f5dceed23374dc4ebc9e3643d328ff6015ad55235a7",
+    "row_0based": 1787,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x5b3c2581171eec91d104caf4572a4806d8c8380a.sol",
+    "vulnerability_type": "unchecked_send",
+    "publisher_statistics_type": "unchecked_send",
+    "template_name": "unchecked_send_literal_legacy",
+    "publisher_statistics_file": "injected_sc_point_statistics.json",
+    "publisher_statistics_file_sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "publisher_statistics_row": 147910,
+    "publisher_compiled": true,
+    "solidity_version": "0.4.11",
+    "regions_bytes": [
+     {
+      "start_byte": 219,
+      "end_byte": 262,
+      "component": "vulnerable_code",
+      "description": "Injected vulnerable_code code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [],
+    "source_byte_interval": [
+     220,
+     245
+    ],
+    "normalized_member_utf8_sha256": "9f1c1d944fc47324e845d28d07c1ab6eebfea88dae522d51220d16af65660662",
+    "source_field_sha256": "9f1c1d944fc47324e845d28d07c1ab6eebfea88dae522d51220d16af65660662",
+    "id": "HFC002",
+    "declared_contract": "contractSKbasic",
+    "declaration_lines": [
+     3,
+     22
+    ],
+    "normalized_source_lines": [
+     10,
+     10
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00001.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_point_statistics.json",
+    "affected_source_field_value_filename": "0x5b3c2581171eec91d104caf4572a4806d8c8380a_point_4_unchecked_send.sol",
+    "contract_token_sha256": "22fd4f5e69ed10e919ec7385a5c403cc7b366e3eda8b0a5377661f568851ed7d",
+    "effect_scope": "The author-labeled send specifies a positive literal or the contract balance and its entire AST statement discards the return.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x5b3c2581171eec91d104caf4572a4806d8c8380a.sol",
+    "parent_sha256": "06210e553314fa4925951e949dc08407334d3c53c6d9bf8eaf4fafd8a9fc6cb9"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00010.parquet",
+    "parquet_sha256": "5d8a0efebe6bc6fab2d32a45b4e136327c7bbf9c7bc10a810f6db08d0e63025b",
+    "row_0based": 5758,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xbf093390d8046ae2d0f5465dec7001d65dc159d5.sol",
+    "vulnerability_type": "unchecked_send",
+    "publisher_statistics_type": "unchecked_send",
+    "template_name": "unchecked_send_literal_legacy",
+    "publisher_statistics_file": "injected_sc_point_statistics.json",
+    "publisher_statistics_file_sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "publisher_statistics_row": 102412,
+    "publisher_compiled": true,
+    "solidity_version": "0.4.25",
+    "regions_bytes": [
+     {
+      "start_byte": 6850,
+      "end_byte": 6893,
+      "component": "vulnerable_code",
+      "description": "Injected vulnerable_code code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [],
+    "source_byte_interval": [
+     6859,
+     6884
+    ],
+    "normalized_member_utf8_sha256": "33ee739127553be739d13c7fb78897c64bfab26df4d90937bc11f64503624c47",
+    "source_field_sha256": "33ee739127553be739d13c7fb78897c64bfab26df4d90937bc11f64503624c47",
+    "id": "HFC003",
+    "declared_contract": "TokenState",
+    "declaration_lines": [
+     204,
+     251
+    ],
+    "normalized_source_lines": [
+     234,
+     234
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00010.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_point_statistics.json",
+    "affected_source_field_value_filename": "0xbf093390d8046ae2d0f5465dec7001d65dc159d5_point_15_unchecked_send.sol",
+    "contract_token_sha256": "f177de859e2c0b2b3a13e3dbd44365a01be041301ad5e2c2f226fb9d93b742dc",
+    "effect_scope": "The author-labeled send specifies a positive literal or the contract balance and its entire AST statement discards the return.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xbf093390d8046ae2d0f5465dec7001d65dc159d5.sol",
+    "parent_sha256": "add9725823fac834db23b84cafa2c8f31cb16aa5bed12d7bba0a325b1fb81e5e"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00010.parquet",
+    "parquet_sha256": "5d8a0efebe6bc6fab2d32a45b4e136327c7bbf9c7bc10a810f6db08d0e63025b",
+    "row_0based": 966,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0x9655ff97770aecfa290f0805a007341e312c3f8b.sol",
+    "vulnerability_type": "unchecked_send",
+    "publisher_statistics_type": "unchecked_send",
+    "template_name": "unchecked_send_balance_legacy",
+    "publisher_statistics_file": "injected_sc_point_statistics.json",
+    "publisher_statistics_file_sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "publisher_statistics_row": 160948,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.8",
+    "regions_bytes": [
+     {
+      "start_byte": 142,
+      "end_byte": 199,
+      "component": "vulnerable_code",
+      "description": "Injected vulnerable_code code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [],
+    "source_byte_interval": [
+     148,
+     187
+    ],
+    "normalized_member_utf8_sha256": "bec45deed6419604c960e6a0edd8420c6df0311d2a9efa69002176341db49105",
+    "source_field_sha256": "bec45deed6419604c960e6a0edd8420c6df0311d2a9efa69002176341db49105",
+    "id": "HFC004",
+    "declared_contract": "ProofOfExistence",
+    "declaration_lines": [
+     2,
+     9
+    ],
+    "normalized_source_lines": [
+     5,
+     5
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00010.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_point_statistics.json",
+    "affected_source_field_value_filename": "0x9655ff97770aecfa290f0805a007341e312c3f8b_point_2_unchecked_send.sol",
+    "contract_token_sha256": "534c992baca26bb9bf9966febeef9527018672ffdd1048f7f91c1b07aa2bf2d0",
+    "effect_scope": "The author-labeled send specifies a positive literal or the contract balance and its entire AST statement discards the return.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0x9655ff97770aecfa290f0805a007341e312c3f8b.sol",
+    "parent_sha256": "bc2233fa9539608b132be67694a9a449ab5d78d4f47564165f0480e23c2704ee"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00015.parquet",
+    "parquet_sha256": "f0a34ee533acf37d69ad360ea4b6fb3d41757aa95f2bc2760caca5416a99064e",
+    "row_0based": 4156,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xeb26faf62c78df4b2516af8343699b0bd5738458.sol",
+    "vulnerability_type": "unchecked_send",
+    "publisher_statistics_type": "unchecked_send",
+    "template_name": "unchecked_send_balance_legacy",
+    "publisher_statistics_file": "injected_sc_point_statistics.json",
+    "publisher_statistics_file_sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "publisher_statistics_row": 132275,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.4",
+    "regions_bytes": [
+     {
+      "start_byte": 368,
+      "end_byte": 425,
+      "component": "vulnerable_code",
+      "description": "Injected vulnerable_code code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [],
+    "source_byte_interval": [
+     377,
+     416
+    ],
+    "normalized_member_utf8_sha256": "0fae6c17f188da1841e994bd0247bf523a25520d38cd6de4cbc00ba88c70a082",
+    "source_field_sha256": "0fae6c17f188da1841e994bd0247bf523a25520d38cd6de4cbc00ba88c70a082",
+    "id": "HFC005",
+    "declared_contract": "Migrations",
+    "declaration_lines": [
+     8,
+     30
+    ],
+    "normalized_source_lines": [
+     21,
+     21
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00015.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_point_statistics.json",
+    "affected_source_field_value_filename": "0xeb26faf62c78df4b2516af8343699b0bd5738458_point_5_unchecked_send.sol",
+    "contract_token_sha256": "7b1cf98053811d13420b03d9045c0eabf57287c55e167ee9c33c82f2f2ddd719",
+    "effect_scope": "The author-labeled send specifies a positive literal or the contract balance and its entire AST statement discards the return.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xeb26faf62c78df4b2516af8343699b0bd5738458.sol",
+    "parent_sha256": "2e7f4c180e1914063a45ef2350e89f2ff2389e9c1c4af113402f13d5502fe74a"
+   },
+   {
+    "revision": "8263fdecd75ae0fbd2700b5a4e12c3495633f2c7",
+    "parquet": "part-00001.parquet",
+    "parquet_sha256": "36f4fa8f0177c85dc7733f5dceed23374dc4ebc9e3643d328ff6015ad55235a7",
+    "row_0based": 6913,
+    "field": "code",
+    "source_contract": "data/smartbugs-wild-clean-contracts/0xa48711840b4ce07800b06ea4860d73ca55a836ec.sol",
+    "vulnerability_type": "unchecked_send",
+    "publisher_statistics_type": "unchecked_send",
+    "template_name": "unchecked_send_balance_legacy",
+    "publisher_statistics_file": "injected_sc_point_statistics.json",
+    "publisher_statistics_file_sha256": "68fc34d067056742271b7c4728f2735a488dcf19d67888da9f4da8e7a5c144e3",
+    "publisher_statistics_row": 154186,
+    "publisher_compiled": true,
+    "solidity_version": "0.5.2",
+    "regions_bytes": [
+     {
+      "start_byte": 304,
+      "end_byte": 361,
+      "component": "vulnerable_code",
+      "description": "Injected vulnerable_code code"
+     }
+    ],
+    "mapping": "stored_utf8",
+    "verified_anchor": [],
+    "source_byte_interval": [
+     307,
+     346
+    ],
+    "normalized_member_utf8_sha256": "1d93babc8d947d3076fd418bca285ed002566667721c12512999313e150ee5a2",
+    "source_field_sha256": "1d93babc8d947d3076fd418bca285ed002566667721c12512999313e150ee5a2",
+    "id": "HFC006",
+    "declared_contract": "EdosTokenSender",
+    "declaration_lines": [
+     3,
+     23
+    ],
+    "normalized_source_lines": [
+     8,
+     8
+    ],
+    "pinned_parquet_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00001.parquet",
+    "receipt_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/injected_sc_point_statistics.json",
+    "affected_source_field_value_filename": "0xa48711840b4ce07800b06ea4860d73ca55a836ec_point_20_unchecked_send.sol",
+    "contract_token_sha256": "dae0fd0a100c653a7a9e516605d236339c3496d25509d436ba10645847df0334",
+    "effect_scope": "The author-labeled send specifies a positive literal or the contract balance and its entire AST statement discards the return.",
+    "parent_url": "https://raw.githubusercontent.com/smartbugs/smartbugs-wild/91ec17573d3e0f42cc7d4a6d2883b941901c26e5/contracts/0xa48711840b4ce07800b06ea4860d73ca55a836ec.sol",
+    "parent_sha256": "d94111559a2e7d7cb9930410776d9641bf2b4dd0f750f7dfe1caf0d3a538a9f7"
+   }
+  ],
+  "source_coverage_boundary": "Older SmartBugs-Wild source parents preclude a claim of 25 new production projects or 25 mechanisms. Distinct host/contract names and a 0.85 parent token 5-gram Jaccard threshold are bounded diversity checks. All 25 timing fixtures share timestamp_unlock."
+ },
+ "Zenodo_Migliaccio_et_al": {
+  "paper": "https://arxiv.org/abs/2609.02624",
+  "archive": "https://zenodo.org/records/21136441",
+  "earlier_archive": "https://zenodo.org/records/19734895",
+  "earliest_same_dataset_bytes_verified": "2026-04-24",
+  "dated_named_archive": "2026-07-02",
+  "archive_md5_publisher_value": "md5:540190a461de47a715ddc7b0bde7c5e6",
+  "archive_size": 262886810,
+  "archive_url": "https://zenodo.org/api/records/21136441/files/dataset.zip/content",
+  "verification": "Pinned member CRC32 plus locally recomputed SHA256. Only member bytes/metadata of the validated contracts were read from the ZIP. Whole-archive MD5 value is supplied by Zenodo; supplementary v2 and v3 publish the same value.",
+  "raw_publisher_stage_D1_positive": 32,
+  "nine_family_rows": 26,
+  "native_and_other_coverage": {
+   "bad_randomness": 2,
+   "time_manipulation": 4,
+   "arithmetic": 5,
+   "access_control": 15
+  },
+  "distinct_selected_parent_group_count": 12,
+  "distinct_conservative_openSCV_template_groups": 6,
+  "timestamp_state_effects_by_declared_contract": {
+   "SimpleLotto": "Time guard controls a write to the players storage mapping.",
+   "StarRocket": "Time guard changes the result that is subsequently written into the results storage mapping."
+  },
+  "time_rows": 4,
+  "time_host_groups": 2,
+  "time_same_condition_template": 1,
+  "excluded_6_D1_rows": [
+   {
+    "member": "2.phase-assessment/samples_for_analysis/Delegatecall_to_Untrusted_Callee_SWC-112/2893/test3.sol",
+    "stage_D1_accepted": true,
+    "archive_native_category": "Delegatecall_to_Untrusted_Callee_SWC-112",
+    "basis": "native family outside target nine or SWC-113 external exception without independently binding DASP denial-of-service; not promoted"
+   },
+   {
+    "member": "2.phase-assessment/samples_for_analysis/Improper_Exception_Handling_of_External_Calls_SWC-113/2893/test1.sol",
+    "stage_D1_accepted": true,
+    "archive_native_category": "Improper_Exception_Handling_of_External_Calls_SWC-113",
+    "basis": "native family outside target nine or SWC-113 external exception without independently binding DASP denial-of-service; not promoted"
+   },
+   {
+    "member": "2.phase-assessment/samples_for_analysis/Improper_Exception_Handling_of_External_Calls_SWC-113/330/test1.sol",
+    "stage_D1_accepted": true,
+    "archive_native_category": "Improper_Exception_Handling_of_External_Calls_SWC-113",
+    "basis": "native family outside target nine or SWC-113 external exception without independently binding DASP denial-of-service; not promoted"
+   },
+   {
+    "member": "2.phase-assessment/samples_for_analysis/Improper_Exception_Handling_of_External_Calls_SWC-113/7820/test3.sol",
+    "stage_D1_accepted": true,
+    "archive_native_category": "Improper_Exception_Handling_of_External_Calls_SWC-113",
+    "basis": "native family outside target nine or SWC-113 external exception without independently binding DASP denial-of-service; not promoted"
+   },
+   {
+    "member": "2.phase-assessment/samples_for_analysis/Improper_Exception_Handling_of_External_Calls_SWC-113/5330/test1.sol",
+    "stage_D1_accepted": true,
+    "archive_native_category": "Improper_Exception_Handling_of_External_Calls_SWC-113",
+    "basis": "native family outside target nine or SWC-113 external exception without independently binding DASP denial-of-service; not promoted"
+   },
+   {
+    "member": "2.phase-assessment/samples_for_analysis/Use_of_Deprecated_Functions_SWC-111/2893/test1.sol",
+    "stage_D1_accepted": true,
+    "archive_native_category": "Use_of_Deprecated_Functions_SWC-111",
+    "basis": "native family outside target nine or SWC-113 external exception without independently binding DASP denial-of-service; not promoted"
+   }
+  ],
+  "confirmed_member_receipts": [
+   {
+    "id": "ZM001",
+    "member": "2.phase-assessment/samples_for_analysis/Bad_Randomness_SWC-120/2893/test2.sol",
+    "sha256": "77545b27d19d6410f6a2802eef7a50d44ebfe8e1b38cca03af479c0e0b5431b4",
+    "crc32": "c9fb8133",
+    "declaration": "testBank",
+    "declaration_lines": [
+     3,
+     43
+    ],
+    "publisher_marker_line": 29,
+    "standalone_comment": true,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Bad_Randomness_SWC-120/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2893",
+     "injected_contract_id": "test2",
+     "sample_id": "2893_2",
+     "category": "Bad_Randomness_SWC-120"
+    },
+    "parent_source_sha256": "6621e7c2fc9b3a32f40cd9271514c7cd35387445756e7e7f7610be00c65e5ce2",
+    "parent_group": "coimbra:sbwild:2893",
+    "template_group": "coimbra:openscv:Bad_Randomness_SWC-120",
+    "family": "bad_randomness"
+   },
+   {
+    "id": "ZM002",
+    "member": "2.phase-assessment/samples_for_analysis/Bad_Randomness_SWC-120/2893/test3.sol",
+    "sha256": "768a25d0ab3e04666a78a370058153d756dadd2cfcafab37fb39c66e7284a106",
+    "crc32": "416202cc",
+    "declaration": "testBank",
+    "declaration_lines": [
+     3,
+     43
+    ],
+    "publisher_marker_line": 31,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Bad_Randomness_SWC-120/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2893",
+     "injected_contract_id": "test3",
+     "sample_id": "2893_3",
+     "category": "Bad_Randomness_SWC-120"
+    },
+    "parent_source_sha256": "6621e7c2fc9b3a32f40cd9271514c7cd35387445756e7e7f7610be00c65e5ce2",
+    "parent_group": "coimbra:sbwild:2893",
+    "template_group": "coimbra:openscv:Bad_Randomness_SWC-120",
+    "family": "bad_randomness"
+   },
+   {
+    "id": "ZM003",
+    "member": "2.phase-assessment/samples_for_analysis/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/2854/test4.sol",
+    "sha256": "0ab54cbb32c52a3a2597e7f3d4a0668f2c5f325b405ac1550f1ddd13dad56743",
+    "crc32": "6aefc4d8",
+    "declaration": "SimpleLotto",
+    "declaration_lines": [
+     1,
+     47
+    ],
+    "publisher_marker_line": 32,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2854",
+     "injected_contract_id": "test4",
+     "sample_id": "2854_4",
+     "category": "Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116"
+    },
+    "parent_source_sha256": "4ca43b134a5995f1d620c0495ba613a096428cb02c4405c24ee0f82d35eacf3e",
+    "parent_group": "coimbra:sbwild:2854",
+    "template_group": "coimbra:openscv:Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116",
+    "family": "time_manipulation"
+   },
+   {
+    "id": "ZM004",
+    "member": "2.phase-assessment/samples_for_analysis/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/2854/test1.sol",
+    "sha256": "6a1fa805c379826033da8d7a7d9f6e62faa0b59f6f7d13b510cc7a1d7009a548",
+    "crc32": "e1e526ff",
+    "declaration": "SimpleLotto",
+    "declaration_lines": [
+     1,
+     47
+    ],
+    "publisher_marker_line": 32,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2854",
+     "injected_contract_id": "test1",
+     "sample_id": "2854_1",
+     "category": "Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116"
+    },
+    "parent_source_sha256": "4ca43b134a5995f1d620c0495ba613a096428cb02c4405c24ee0f82d35eacf3e",
+    "parent_group": "coimbra:sbwild:2854",
+    "template_group": "coimbra:openscv:Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116",
+    "family": "time_manipulation"
+   },
+   {
+    "id": "ZM005",
+    "member": "2.phase-assessment/samples_for_analysis/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/4880/test1.sol",
+    "sha256": "c67e9c5cf1ae0b514766ac9c2aaaa7fe6dd091725c98fbac9d5a708c23e4426a",
+    "crc32": "7d18a9bd",
+    "declaration": "StarRocket",
+    "declaration_lines": [
+     3,
+     68
+    ],
+    "publisher_marker_line": 54,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4880",
+     "injected_contract_id": "test1",
+     "sample_id": "4880_1",
+     "category": "Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116"
+    },
+    "parent_source_sha256": "276608bcd8825c11154f11bba4ddfe707ac7087b488fec6a2b09267534675800",
+    "parent_group": "coimbra:sbwild:4880",
+    "template_group": "coimbra:openscv:Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116",
+    "family": "time_manipulation"
+   },
+   {
+    "id": "ZM006",
+    "member": "2.phase-assessment/samples_for_analysis/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/4880/test9.sol",
+    "sha256": "2059ce1b2a2b861a2f10a311aca4764e6b8ec620d7373879590b861b8d4e5659",
+    "crc32": "fde386ef",
+    "declaration": "StarRocket",
+    "declaration_lines": [
+     3,
+     68
+    ],
+    "publisher_marker_line": 54,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4880",
+     "injected_contract_id": "test9",
+     "sample_id": "4880_9",
+     "category": "Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116"
+    },
+    "parent_source_sha256": "276608bcd8825c11154f11bba4ddfe707ac7087b488fec6a2b09267534675800",
+    "parent_group": "coimbra:sbwild:4880",
+    "template_group": "coimbra:openscv:Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116",
+    "family": "time_manipulation"
+   },
+   {
+    "id": "ZM007",
+    "member": "2.phase-assessment/samples_for_analysis/Integer_Overflow_SWC-101/707/test2.sol",
+    "sha256": "08246d2718a8181968b510d2cee19926827eb86317c5258098a10449d1efefca",
+    "crc32": "ed136f0e",
+    "declaration": "AbcdEfg",
+    "declaration_lines": [
+     3,
+     52
+    ],
+    "publisher_marker_line": 47,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Integer_Overflow_SWC-101/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "707",
+     "injected_contract_id": "test2",
+     "sample_id": "707_2",
+     "category": "Integer_Overflow_SWC-101"
+    },
+    "parent_source_sha256": "13fe30bc3c134421da7b69f833a7518473b1dfd6df2977b7c4f979beb51ba38a",
+    "parent_group": "coimbra:sbwild:707",
+    "template_group": "coimbra:openscv:Integer_Overflow_SWC-101",
+    "family": "arithmetic"
+   },
+   {
+    "id": "ZM008",
+    "member": "2.phase-assessment/samples_for_analysis/Integer_Overflow_SWC-101/707/test1.sol",
+    "sha256": "02ab0ba892425d2ebdc33f580c0f59b790208afa645a3b7f352cdf97006e4ab5",
+    "crc32": "e64ade70",
+    "declaration": "AbcdEfg",
+    "declaration_lines": [
+     3,
+     54
+    ],
+    "publisher_marker_line": 50,
+    "standalone_comment": true,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Integer_Overflow_SWC-101/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "707",
+     "injected_contract_id": "test1",
+     "sample_id": "707_1",
+     "category": "Integer_Overflow_SWC-101"
+    },
+    "parent_source_sha256": "13fe30bc3c134421da7b69f833a7518473b1dfd6df2977b7c4f979beb51ba38a",
+    "parent_group": "coimbra:sbwild:707",
+    "template_group": "coimbra:openscv:Integer_Overflow_SWC-101",
+    "family": "arithmetic"
+   },
+   {
+    "id": "ZM009",
+    "member": "2.phase-assessment/samples_for_analysis/Integer_Overflow_SWC-101/1472/test2.sol",
+    "sha256": "4b7f04c2dd1e8f71c7dca6bfb782fde85c12add7b3f9e1973d3743a1308f873c",
+    "crc32": "844bdf17",
+    "declaration": "MyBank",
+    "declaration_lines": [
+     3,
+     20
+    ],
+    "publisher_marker_line": 17,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Integer_Overflow_SWC-101/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "1472",
+     "injected_contract_id": "test2",
+     "sample_id": "1472_2",
+     "category": "Integer_Overflow_SWC-101"
+    },
+    "parent_source_sha256": "0f6cdd1f01f3d4b38037980aec2ae7003150732c2fbfe19f5b108a5f8a38b012",
+    "parent_group": "coimbra:sbwild:1472",
+    "template_group": "coimbra:openscv:Integer_Overflow_SWC-101",
+    "family": "arithmetic"
+   },
+   {
+    "id": "ZM010",
+    "member": "2.phase-assessment/samples_for_analysis/Integer_Underflow_SWC-101/2893/test1.sol",
+    "sha256": "b392320498291c427a682c114f9de5543bf5ea294b58a6730586dd74d9d2fd28",
+    "crc32": "339e72ee",
+    "declaration": "testBank",
+    "declaration_lines": [
+     3,
+     39
+    ],
+    "publisher_marker_line": 31,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Integer_Underflow_SWC-101/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2893",
+     "injected_contract_id": "test1",
+     "sample_id": "2893_1",
+     "category": "Integer_Underflow_SWC-101"
+    },
+    "parent_source_sha256": "6621e7c2fc9b3a32f40cd9271514c7cd35387445756e7e7f7610be00c65e5ce2",
+    "parent_group": "coimbra:sbwild:2893",
+    "template_group": "coimbra:openscv:Integer_Underflow_SWC-101",
+    "family": "arithmetic"
+   },
+   {
+    "id": "ZM011",
+    "member": "2.phase-assessment/samples_for_analysis/Integer_Underflow_SWC-101/2893/test3.sol",
+    "sha256": "cb76f9631851895fac53aab06440dbe85e89acae65b775fbbcb4560767bfb5c9",
+    "crc32": "14b06527",
+    "declaration": "testBank",
+    "declaration_lines": [
+     3,
+     40
+    ],
+    "publisher_marker_line": 31,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Integer_Underflow_SWC-101/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2893",
+     "injected_contract_id": "test3",
+     "sample_id": "2893_3",
+     "category": "Integer_Underflow_SWC-101"
+    },
+    "parent_source_sha256": "6621e7c2fc9b3a32f40cd9271514c7cd35387445756e7e7f7610be00c65e5ce2",
+    "parent_group": "coimbra:sbwild:2893",
+    "template_group": "coimbra:openscv:Integer_Underflow_SWC-101",
+    "family": "arithmetic"
+   },
+   {
+    "id": "ZM012",
+    "member": "2.phase-assessment/samples_for_analysis/Unprotected_Transfer_Value_SWC-105/4809/test1.sol",
+    "sha256": "def668e7a38b1512d12e88ca083abd3a71a532f47d3a33e0301ab7f2f0cb1f74",
+    "crc32": "cb333846",
+    "declaration": "TestBool",
+    "declaration_lines": [
+     3,
+     33
+    ],
+    "publisher_marker_line": 9,
+    "standalone_comment": true,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Unprotected_Transfer_Value_SWC-105/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4809",
+     "injected_contract_id": "test1",
+     "sample_id": "4809_1",
+     "category": "Unprotected_Transfer_Value_SWC-105"
+    },
+    "parent_source_sha256": "4b9f32d7b7046370bd1f1f1ae4d6cfb118d97a62903f4401a527411ff4c261e9",
+    "parent_group": "coimbra:sbwild:4809",
+    "template_group": "coimbra:openscv:Unprotected_Transfer_Value_SWC-105",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM013",
+    "member": "2.phase-assessment/samples_for_analysis/Unprotected_Transfer_Value_SWC-105/4809/test3.sol",
+    "sha256": "35282a3a7e073440f667ede7bb521bbba488a7c648f7c97c1979cae1f675d9f6",
+    "crc32": "c15ed0af",
+    "declaration": "TestBool",
+    "declaration_lines": [
+     3,
+     33
+    ],
+    "publisher_marker_line": 24,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Unprotected_Transfer_Value_SWC-105/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4809",
+     "injected_contract_id": "test3",
+     "sample_id": "4809_3",
+     "category": "Unprotected_Transfer_Value_SWC-105"
+    },
+    "parent_source_sha256": "4b9f32d7b7046370bd1f1f1ae4d6cfb118d97a62903f4401a527411ff4c261e9",
+    "parent_group": "coimbra:sbwild:4809",
+    "template_group": "coimbra:openscv:Unprotected_Transfer_Value_SWC-105",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM014",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/4809/test1.sol",
+    "sha256": "12034bd23088943ea551bb560904ecbbee9b7aba2ebf3bf11b8ca4ec42e35048",
+    "crc32": "28c73479",
+    "declaration": "TestBool",
+    "declaration_lines": [
+     3,
+     34
+    ],
+    "publisher_marker_line": 9,
+    "standalone_comment": true,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4809",
+     "injected_contract_id": "test1",
+     "sample_id": "4809_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "4b9f32d7b7046370bd1f1f1ae4d6cfb118d97a62903f4401a527411ff4c261e9",
+    "parent_group": "coimbra:sbwild:4809",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM015",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/4358/test1.sol",
+    "sha256": "e937d6629eae16d2a1a10bdc68aaae008391aef8440055c7626c1a6ff1cfe868",
+    "crc32": "e91308a5",
+    "declaration": "SPRING_BOARD_1_ETH",
+    "declaration_lines": [
+     3,
+     29
+    ],
+    "publisher_marker_line": 23,
+    "standalone_comment": true,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4358",
+     "injected_contract_id": "test1",
+     "sample_id": "4358_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "f688244cbaca4a0ab2c7749fed3bb74765654209cb8b33b36eb3f48a048442c1",
+    "parent_group": "coimbra:sbwild:4358",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM016",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/4488/test1.sol",
+    "sha256": "784743368bfa24a4daa0fa8f0b469c139a8afd46854bf2fff59c40765e7f800f",
+    "crc32": "e4d45503",
+    "declaration": "Free_Ether_A_Day_Funds_Return",
+    "declaration_lines": [
+     3,
+     33
+    ],
+    "publisher_marker_line": 17,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4488",
+     "injected_contract_id": "test1",
+     "sample_id": "4488_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "e3d980c8f45b90a097b96b28fe755bf3d5e4faf0049335d8b5e660b1796c6d7b",
+    "parent_group": "coimbra:sbwild:4488",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM017",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/2893/test1.sol",
+    "sha256": "f8b72320ebc856067d43fa7ac0b7847abb3b3261a52a66ba84e6ca34f09a6573",
+    "crc32": "644ca6c4",
+    "declaration": "testBank",
+    "declaration_lines": [
+     3,
+     39
+    ],
+    "publisher_marker_line": 13,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2893",
+     "injected_contract_id": "test1",
+     "sample_id": "2893_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "6621e7c2fc9b3a32f40cd9271514c7cd35387445756e7e7f7610be00c65e5ce2",
+    "parent_group": "coimbra:sbwild:2893",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM018",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/1472/test1.sol",
+    "sha256": "4b0f8dddf8379a46a5c5460a0804787966a223323acf8fbf4c0d1dff075a5bdc",
+    "crc32": "907c69b1",
+    "declaration": "MyBank",
+    "declaration_lines": [
+     3,
+     19
+    ],
+    "publisher_marker_line": 16,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "1472",
+     "injected_contract_id": "test1",
+     "sample_id": "1472_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "0f6cdd1f01f3d4b38037980aec2ae7003150732c2fbfe19f5b108a5f8a38b012",
+    "parent_group": "coimbra:sbwild:1472",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM019",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/7039/test1.sol",
+    "sha256": "6c4ba375275a3b3073fe18e345018733fea1aa4c0753890b751b3e0688c3babb",
+    "crc32": "c65cf952",
+    "declaration": "Merchant",
+    "declaration_lines": [
+     3,
+     50
+    ],
+    "publisher_marker_line": 14,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "7039",
+     "injected_contract_id": "test1",
+     "sample_id": "7039_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "6664710f3eef4057b209b6a81dbbfb79468304dd04fd5d8ac4cd623bc90dadc4",
+    "parent_group": "coimbra:sbwild:7039",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM020",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/2854/test3.sol",
+    "sha256": "acd66de6cc403fe0d093d7581b2151000f8b00ca25f812873865355717e63a4d",
+    "crc32": "5f48d355",
+    "declaration": "SimpleLotto",
+    "declaration_lines": [
+     1,
+     43
+    ],
+    "publisher_marker_line": 36,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "2854",
+     "injected_contract_id": "test3",
+     "sample_id": "2854_3",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "4ca43b134a5995f1d620c0495ba613a096428cb02c4405c24ee0f82d35eacf3e",
+    "parent_group": "coimbra:sbwild:2854",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM021",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/6224/test1.sol",
+    "sha256": "22cd86c420aa78424277ad52ea1a9c12bd09a3f7ebd03045fe5d4a054475342b",
+    "crc32": "60e50915",
+    "declaration": "KillSwitch",
+    "declaration_lines": [
+     3,
+     39
+    ],
+    "publisher_marker_line": 8,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "6224",
+     "injected_contract_id": "test1",
+     "sample_id": "6224_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "fa60c14104430940629d79bc74fbd9506e3540b280dcfe2e997bb2aa5a5e5347",
+    "parent_group": "coimbra:sbwild:6224",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM022",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/4880/test1.sol",
+    "sha256": "620e0060f4f2d7d4b896d564d99f9a8ac8008141833e0df2833777319efcca98",
+    "crc32": "30901ac7",
+    "declaration": "StarRocket",
+    "declaration_lines": [
+     3,
+     65
+    ],
+    "publisher_marker_line": 28,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "4880",
+     "injected_contract_id": "test1",
+     "sample_id": "4880_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "276608bcd8825c11154f11bba4ddfe707ac7087b488fec6a2b09267534675800",
+    "parent_group": "coimbra:sbwild:4880",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM023",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/1667/test1.sol",
+    "sha256": "1d3ed9e05278881787cbfe65b12f1f4996c37cb06339b6229671d5b7cf8a01af",
+    "crc32": "8fda7ef0",
+    "declaration": "Charity_For_My_Friend",
+    "declaration_lines": [
+     13,
+     29
+    ],
+    "publisher_marker_line": 22,
+    "standalone_comment": true,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "1667",
+     "injected_contract_id": "test1",
+     "sample_id": "1667_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "6c8553aabffce04bf5f6fefa99cee7584a31e9f7e1cad5d276019e38931c1675",
+    "parent_group": "coimbra:sbwild:1667",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM024",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/330/test1.sol",
+    "sha256": "0ec8453b9413b86c6e4743890ad4e2e0954d08b891027548f1e6a4a3f7ec7825",
+    "crc32": "eb881630",
+    "declaration": "Migrations",
+    "declaration_lines": [
+     5,
+     25
+    ],
+    "publisher_marker_line": 10,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "330",
+     "injected_contract_id": "test1",
+     "sample_id": "330_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "a1d45c5397bf3f35f42901353e55d0a2cfa40bf3735b3b0207fa901e274bd73c",
+    "parent_group": "coimbra:sbwild:Migrations-shared",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM025",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/7820/test1.sol",
+    "sha256": "fb866c7bd5f120dcb0580befcba515978b549b9514e1f2130f5fee8007baeb5b",
+    "crc32": "4babab83",
+    "declaration": "Migrations",
+    "declaration_lines": [
+     3,
+     23
+    ],
+    "publisher_marker_line": 8,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "7820",
+     "injected_contract_id": "test1",
+     "sample_id": "7820_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "86526daae368aff0b6b24034b0f09f1b5edc03b8da7a6304b136118161f5d66a",
+    "parent_group": "coimbra:sbwild:Migrations-shared",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   },
+   {
+    "id": "ZM026",
+    "member": "2.phase-assessment/samples_for_analysis/Wrong_Caller_Identification_SWC-115/5330/test1.sol",
+    "sha256": "9718090e4aacc2c5a00ca6332ad47a6c50cbde8e1cf76f2514d64cf2168a2e22",
+    "crc32": "d09fa8de",
+    "declaration": "Migrations",
+    "declaration_lines": [
+     3,
+     23
+    ],
+    "publisher_marker_line": 12,
+    "standalone_comment": false,
+    "published_positive_CSV": "2.phase-assessment/results/vulnerability_assessment_results/Wrong_Caller_Identification_SWC-115/D1_manual_positive.csv",
+    "binding": {
+     "target_id": "5330",
+     "injected_contract_id": "test1",
+     "sample_id": "5330_1",
+     "category": "Wrong_Caller_Identification_SWC-115"
+    },
+    "parent_source_sha256": "e42effde53ad381f426c86320f04d7c7825cda5a84e76cd9f40ab212c1ba9cd7",
+    "parent_group": "coimbra:sbwild:Migrations-shared",
+    "template_group": "coimbra:openscv:Wrong_Caller_Identification_SWC-115",
+    "family": "access_control"
+   }
+  ]
+ },
+ "secondary_source_screen": [
+  {
+   "source": "DG-VDT",
+   "url": "https://www.mdpi.com/2076-3417/16/19/9698",
+   "disposition": "Author availability statement excludes dataset. All 6 release asset lists only contain auto-generated tar/ZIP sources. No .sol, data table or archive in any Git commit. Summary claims are not public samples."
+  },
+  {
+   "source": "SARMF-Bench",
+   "url": "https://www.cambridge.org/engage/coe/article-details/69bbb18e4770e67d921afece",
+   "disposition": "Five author examples cover other native categories; the three previously accepted SARMF named contracts already appear in the existing 37-fixture education panel. No new short address or time positive."
+  },
+  {
+   "source": "Salzano et al. (EMSE 2026)",
+   "url": "https://link.springer.com/article/10.1007/s10664-026-10867-7",
+   "disposition": "The paper mentions one short-address example, but its cited package HEAD da079440bf2cf4fd803c864ef29aeea8a3da50c3 already dates to 2025-08-25 and includes the SmartBugs Curated short-address example. Not a new 2026 source case."
+  },
+  {
+   "source": "Ellen Clarke MSc",
+   "url": "https://github.com/EllenClarke101/msc-dissertation-smart-contract-evaluation",
+   "disposition": "Its short address subject is a Solidity 0.8 adaptation of the prior Gigahorse example by the author’s README. No independent new mechanism or source case claimed."
+  },
+  {
+   "source": "CDU55",
+   "url": "https://doi.org/10.5281/zenodo.20109866",
+   "disposition": "2026 report explicitly reuses its authors’ own Arusoaie and Susan 2024 test suite. Original and sanitized versions have the same provenance; old short-address case excluded."
+  },
+  {
+   "source": "DIVE",
+   "url": "https://www.nature.com/articles/s41597-026-07025-5",
+   "disposition": "2016–2024 deployed hosts; dataset is tool-labelled and the 2026 article date is insufficient for new source fixtures."
+  },
+  {
+   "source": "CAVEAT",
+   "url": "https://github.com/AliBakhshi-Codes/caveat-public",
+   "disposition": "Author describes non-public data pipeline, existing DIVE transfer, and short_addresses excluded from training. Source tree contains no .sol files."
+  },
+  {
+   "source": "SoliBenched",
+   "url": "https://github.com/kauntiaakash2/SoliBenched",
+   "disposition": "Recorded experiments on existing SmartBugs Curated and SolidiFI. New benchmarking repository dates do not date their fixtures."
+  },
+  {
+   "source": "soli-forge",
+   "url": "https://github.com/FFLY-tt/soli-forge",
+   "disposition": "No .sol files in pinned Git tree; no published positive source dataset established."
+  },
+  {
+   "source": "Huang et al. HF",
+   "url": "https://huggingface.co/datasets/web3se/smart-contract-intent-vul-dataset",
+   "disposition": "2026 upload with earlier 2022 and 2025 corpora referenced on its own card. No verified new source case or independent source-label historical date; not admitted."
+  }
+ ],
+ "inspected_additional_git_trees": {
+  "nguyenlab/sc-hca-sgnn": {
+   "head": "03b18f611efc442f6de89f10d5f2f7aabcb92e27",
+   "last_commit": "2026-05-12",
+   "total_files": 97,
+   "sol_files": 0,
+   "data_dirs": [],
+   "short_entries": [],
+   "readme_sources": [
+    "For the full vulnerability injection system please check out this repository: [nguyenlab/sc-ast-injector](https://github.com/nguyenlab/sc-ast-injector)",
+    "- **Comprehensive evaluation** — benchmarking, ablation studies, grid search, and cross-dataset testing (synthetic → real-world)",
+    "| Synthetic | Real-World (SmartBugs) |",
+    "| Unchecked Send | Short Addresses |",
+    "--input data/synthetic/contracts \\",
+    "--output data/synthetic/ast_dataset \\",
+    "--clean data/synthetic/clean_contracts",
+    "--data data/synthetic/ast_dataset \\",
+    "--data data/synthetic/ast_dataset \\",
+    "--synthetic-data data/synthetic/ast_dataset \\",
+    "--synthetic-data data/synthetic/function_level_dataset \\",
+    "--data data/synthetic/ast_dataset \\",
+    "│   ├── synthetic/              # Synthetic vulnerability datasets"
+   ],
+   "github": "https://github.com/nguyenlab/sc-hca-sgnn/tree/03b18f611efc442f6de89f10d5f2f7aabcb92e27"
+  },
+  "EllenClarke101/msc-dissertation-smart-contract-evaluation": {
+   "head": "5909e4d924b34c1576fd2d669189a1fdb9f904a5",
+   "last_commit": "2026-04-13",
+   "total_files": 367,
+   "sol_files": 61,
+   "data_dirs": [
+    "gigahorse-examples",
+    "makerdao-vat"
+   ],
+   "short_entries": [
+    "gigahorse-examples/short-address/short_address/Makefile",
+    "gigahorse-examples/short-address/short_address/scripts/library_linker.sh",
+    "gigahorse-examples/short-address/short_address/scripts/process_abi.py",
+    "gigahorse-examples/short-address/short_address/scripts/process_yult_functions.sh",
+    "gigahorse-examples/short-address/short_address/scripts/process_yult_objects.awk",
+    "gigahorse-examples/short-address/short_address/scripts/remove_checked_arith.awk",
+    "gigahorse-examples/short-address/short_address/scripts/run_awk_inplace.sh",
+    "gigahorse-examples/short-address/short_address/scripts/transform_solidity_040_to_080.py",
+    "gigahorse-examples/short-address/short_address/scripts/update_explore_abi_names.sh",
+    "gigahorse-examples/short-address/short_address/src/Attacker.sol",
+    "gigahorse-examples/short-address/short_address/src/Deployer.sol",
+    "gigahorse-examples/short-address/short_address/src/MyToken.sol",
+    "gigahorse-examples/short-address/short_address/yul/Attacker.yul",
+    "gigahorse-examples/short-address/short_address/yul/Deployer.json"
+   ],
+   "readme_sources": [
+    "● **short-address**"
+   ],
+   "github": "https://github.com/EllenClarke101/msc-dissertation-smart-contract-evaluation/tree/5909e4d924b34c1576fd2d669189a1fdb9f904a5"
+  },
+  "NickMJohnson/SolidGuard": {
+   "head": "6630a403b5c301d55a34696c81bb8bf4683ac739",
+   "last_commit": "2026-03-31",
+   "total_files": 144,
+   "sol_files": 0,
+   "data_dirs": [
+    "knowledge_store.jsonl"
+   ],
+   "short_entries": [],
+   "readme_sources": [
+    "Static analyzers detect deterministic patterns but don't explain them in human language. LLMs offer contextual reasoning, generalized pattern recognition, interpretable explanations, and fle",
+    "- Generate synthetic contracts across ten vulnerability categories for learning",
+    "Results include detected attack types, severity ratings, line-number highlights, and plain-language explanations. A **contract generator** can produce synthetic vulnerable and safe contracts",
+    "| `contract_classifier.py` | RAW and RAG pipelines, line-number injection, malformed-response repair |",
+    "Reentrancy, access control, integer overflow/underflow, unchecked external calls, front-running, denial of service, bad randomness, short address attack, timestamp dependence, and uninitiali"
+   ],
+   "github": "https://github.com/NickMJohnson/SolidGuard/tree/6630a403b5c301d55a34696c81bb8bf4683ac739"
+  },
+  "CDU55/LLM-Smart-Contract-Analysis-Benchmark": {
+   "head": "a12a2361bfe9dbc44147e8a814546f491d460bf1",
+   "last_commit": "2026-05-10",
+   "total_files": 1400,
+   "sol_files": 352,
+   "data_dirs": [
+    "Embeddings",
+    "EvaluationResults",
+    "TestSuite"
+   ],
+   "short_entries": [
+    "Embeddings/bge-large/Short Address.txt",
+    "Embeddings/bge-m3/Short Address.txt",
+    "Embeddings/granite-embedding/Short Address.txt",
+    "Embeddings/nomic-embed-text/Short Address.txt",
+    "Embeddings/paraphrase-multilingual/Short Address.txt",
+    "Embeddings/qwen3-embedding/Level1/Short Address.txt",
+    "Embeddings/qwen3-embedding/Level2/Short Address.txt",
+    "Embeddings/snowflake-arctic-embed2/Short Address.txt",
+    "Embeddings/text-embedding-3-large/Short Address.txt",
+    "TestSuite/Original/9_Environment_Configuration_Issues/9A_ShortAddress/ShortAddress.sol",
+    "TestSuite/Original/9_Environment_Configuration_Issues/9A_ShortAddress/ShortAddressFixed.sol",
+    "TestSuite/Sanitized/9_Environment_Configuration_Issues/9A_ShortAddress/ShortAddressFixed_EverythingRenamed.sol",
+    "TestSuite/Sanitized/9_Environment_Configuration_Issues/9A_ShortAddress/ShortAddress_EverythingRenamed.sol"
+   ],
+   "readme_sources": [
+    "**Task:** Conduct a deep-dive security analysis of the provided contract(s).",
+    "**Task:** Conduct a deep-dive security analysis of the provided contract(s).",
+    "| Short Address                                  | 50.00                                          |"
+   ],
+   "github": "https://github.com/CDU55/LLM-Smart-Contract-Analysis-Benchmark/tree/a12a2361bfe9dbc44147e8a814546f491d460bf1"
+  },
+  "bigear88/defi-llm-vulnerability-detection": {
+   "head": "5497596809204d9019cd708ed5a90b624092c4ed",
+   "last_commit": "2026-04-03",
+   "total_files": 1093,
+   "sol_files": 92,
+   "data_dirs": [
+    "data",
+    "experiments",
+    "supplementary_results"
+   ],
+   "short_entries": [],
+   "readme_sources": [
+    "- **Real Experiments**: All results are from actual tool execution on SmartBugs dataset",
+    "│   ├── 01_prepare_dataset.py             # Dataset preparation (SmartBugs)",
+    "# Step 1: Prepare dataset (download SmartBugs)",
+    "| SmartBugs Curated | 143 contracts | Labeled vulnerability dataset with known vulnerabilities |",
+    "| SmartBugs Wild | 100 contracts (sampled) | Safe contracts from 47,398 real-world deployed contracts |",
+    "### Vulnerability Categories (SmartBugs Curated, 143 contracts)",
+    "| Short Addresses | 1 |",
+    "4. **Demonstration**: SmartBugs (243 contracts) + EVMbench (10 projects/39 vulns) + GPT-4.1-mini vs GPT-5.x comparison",
+    "| SmartBugs Curated | 143 vulnerable + 100 safe = 243 contracts | Baseline evaluation (SWC categories) |",
+    "All experiments were conducted on 2025-02-20 using the SmartBugs dataset (243 contracts). Results are from **real tool execution**, not simulated.",
+    "An interesting phenomenon was observed in the `secondswap` audit: **LLM+RAG detected 1/3 vulnerabilities, but Hybrid detected 0/3** despite the Hybrid model finding more candidate vulnerabil",
+    "| **Red Team** | Adversary | Transforms FN cases via variable renaming, code reordering, dead code injection |",
+    "2. **Dataset Representativeness**: SmartBugs Curated primarily contains Solidity 0.4.x–0.5.x contracts, which may not fully represent current DeFi patterns."
+   ],
+   "github": "https://github.com/bigear88/defi-llm-vulnerability-detection/tree/5497596809204d9019cd708ed5a90b624092c4ed"
+  },
+  "bigear88/DmAVID-thesis": {
+   "head": "ec3a6eb996577227fb84bb3a258e03a1fd49a69f",
+   "last_commit": "2026-09-28",
+   "total_files": 1854,
+   "sol_files": 92,
+   "data_dirs": [
+    "data",
+    "experiments",
+    "supplementary_results"
+   ],
+   "short_entries": [
+    "experiments/bytecode_ml/bytecodes/curated_short_addresses_short_address_example.sol.hex",
+    "experiments/bytecode_ml/opcodes/curated_short_addresses_short_address_example.sol.txt"
+   ],
+   "readme_sources": [
+    "**SmartBugs 243 合約（Curated 143 漏洞 + Wild 100 安全）**",
+    "│   ├── smartbugs_curated_repo/       # SmartBugs Curated 漏洞合約",
+    "│   ├── smartbugs_wild_repo/          # SmartBugs Wild 安全合約",
+    "| SmartBugs Curated | 143 漏洞合約 (10 類) | 主測試集 |",
+    "| SmartBugs Wild | 100 安全合約 (隨機抽樣) | 主測試集 |",
+    "| Short Addresses | 1 | 地址長度未驗證 |",
+    "4. **展示驗證**：SmartBugs 243 + EVMbench 39",
+    "| 表 3-2（傳統 ML SmartBugs） | RF/LR/GB/SVM test F1，leakage-fixed 70/30 split | `experiments/traditional_ml/ml_baseline_results_fixed.json` |",
+    "| 漏洞類型分布（143 合約） | 依 SmartBugs GitHub 原始標籤統計 | `data/dataset_1000.json（category 欄位）` |",
+    "> **漏洞類別計數差異**：本研究 `data/dataset_1000.json` 所記載之 access_control=18、arithmetic=15、unchecked_low_level_calls=52，依 SmartBugs Curated GitHub 實際原始碼標籤統計。SmartBugs Durieux 2020 論文所列數字（access_contro"
+   ],
+   "github": "https://github.com/bigear88/DmAVID-thesis/tree/ec3a6eb996577227fb84bb3a258e03a1fd49a69f"
+  },
+  "SharfShiplo/aegis": {
+   "head": "ea47acb4d2c0057a57609d44e5824db8a4d0c528",
+   "last_commit": "2026-01-30",
+   "total_files": 38,
+   "sol_files": 4,
+   "data_dirs": [
+    "examples"
+   ],
+   "short_entries": [],
+   "readme_sources": [],
+   "github": "https://github.com/SharfShiplo/aegis/tree/ea47acb4d2c0057a57609d44e5824db8a4d0c528"
+  },
+  "Echo-wxy/DG-VDT": {
+   "head": "27bbf175693754512114cda0fbf5996d0c3f40ca",
+   "last_commit": "2026-08-15",
+   "total_files": 10,
+   "sol_files": 0,
+   "data_dirs": [],
+   "short_entries": [],
+   "readme_sources": [
+    "The framework is scoped to three structurally distinct vulnerability categories: **reentrancy**, **short-address**, and **timestamp-dependence**.",
+    "| **EthVulBench** | 4,500 transactions | Curated evaluation set across three vulnerability categories (reentrancy 1,800; short-address 1,350; timestamp-dependence 1,350) | Upon acceptance (o",
+    "| **SolidiFI-Bench** | Injected-bug Solidity benchmark for detector evaluation | <https://github.com/DependableSystemsLab/SolidiFI-benchmark> | `.sol` + JSON (bug reports) | MIT |",
+    "| **SmartBugs Curated** | 143 hand-curated vulnerable Solidity contracts across 10 DASP categories | <https://github.com/smartbugs/smartbugs-curated> | `.sol` + YAML metadata | MIT |",
+    "| **SmartBugs Wild** | ~47k real-world Solidity contracts scraped from Etherscan | <https://github.com/smartbugs/smartbugs-wild> | `.sol` | MIT |",
+    "| DeFiHackLabs | Reproduced real-world exploits used as ground truth for `ScamTrace-2024` | <https://github.com/SunWeb3Sec/DeFiHackLabs> | `.sol` + Markdown |",
+    "It targets three structurally distinct vulnerability classes: **reentrancy**, **short-address**, and **timestamp-dependence**.",
+    "- **Short-address $G^*_\\text{SA}$ (5 nodes / 5 edges)**: an attacker EOA, a victim ERC-20 contract, a short recipient address, plus ABI-decoder state nodes. The discriminating core is a CALL",
+    "- `TYPE` in { `reentrancy`, `short_address`, `timestamp`, `none` }",
+    "- **Third-party datasets** (SolidiFI-Bench, SmartBugs Curated, SmartBugs Wild): governed by their original licenses; not redistributed here"
+   ],
+   "github": "https://github.com/Echo-wxy/DG-VDT/tree/27bbf175693754512114cda0fbf5996d0c3f40ca"
+  },
+  "AliBakhshi-Codes/caveat-public": {
+   "head": "8d8ce61e2eedc40f217cb0113c43c046d2c00f68",
+   "last_commit": "2026-09-20",
+   "total_files": 18,
+   "sol_files": 0,
+   "data_dirs": [],
+   "short_entries": [],
+   "readme_sources": [
+    "front_running, short_addresses) were excluded from training from the start.",
+    "- Cross-corpus transfer: macro-F1 drops from 0.762 (within DIVE) to 0.333 on"
+   ],
+   "github": "https://github.com/AliBakhshi-Codes/caveat-public/tree/8d8ce61e2eedc40f217cb0113c43c046d2c00f68"
+  },
+  "FFLY-tt/soli-forge": {
+   "head": "af3ef833c61b8f51261c4efb55132f47bc83115a",
+   "last_commit": "2026-05-13",
+   "total_files": 30,
+   "sol_files": 0,
+   "data_dirs": [],
+   "short_entries": [],
+   "readme_sources": [],
+   "github": "https://github.com/FFLY-tt/soli-forge/tree/af3ef833c61b8f51261c4efb55132f47bc83115a"
+  },
+  "kauntiaakash2/SoliBenched": {
+   "head": "d7fd3c05465bfe85fc540688c8fddacc09729183",
+   "last_commit": "2026-09-01",
+   "total_files": 5309,
+   "sol_files": 1843,
+   "data_dirs": [
+    "datasets",
+    "results"
+   ],
+   "short_entries": [
+    "datasets/smartbugs-curated/dataset/short_addresses/README.md",
+    "datasets/smartbugs-curated/dataset/short_addresses/short_address_example.sol"
+   ],
+   "readme_sources": [
+    "| SmartBugs contracts per model | 143 |",
+    "- **Rating accuracy:** successful responses whose `SAFE`/`VULNERABLE` rating matches the ground truth.",
+    "> Every SmartBugs contract in this run is labeled `VULNERABLE`. Rating accuracy is therefore not a balanced safe-versus-vulnerable classification score. Category accuracy is the more discrim",
+    "The recorded seven-model benchmark uses the 143-contract [SmartBugs Curated](datasets/smartbugs-curated/README.md) dataset, organized into ten ground-truth categories.",
+    "| Short addresses | 1 | 7 |",
+    "The repository also contains the [SolidiFI benchmark](datasets/SolidiFI-benchmark/README.md), a separate bug-injection corpus with analysis artifacts. The metrics reported above come from Sm",
+    "│   ├── smartbugs-curated/       # 143-contract evaluation dataset",
+    "│   └── SolidiFI-benchmark/      # Supporting injected-bug corpus"
+   ],
+   "github": "https://github.com/kauntiaakash2/SoliBenched/tree/d7fd3c05465bfe85fc540688c8fddacc09729183"
+  },
+  "ShadowGuard-AI/crypto-smart-contract-static-analyzer": {
+   "head": "6ca3dc397506ebb4a787a9578cd30c48b3e27149",
+   "last_commit": "2026-11-02",
+   "total_files": 56,
+   "sol_files": 0,
+   "data_dirs": [],
+   "short_entries": [],
+   "readme_sources": [],
+   "github": "https://github.com/ShadowGuard-AI/crypto-smart-contract-static-analyzer/tree/6ca3dc397506ebb4a787a9578cd30c48b3e27149"
+  },
+  "Aisha8665/smartbugs-curated-clean-upgraded-1CpC": {
+   "head": "fd202a1032a4e5e3629f70460446683958b2670e",
+   "last_commit": "2026-04-21",
+   "total_files": 25,
+   "sol_files": 18,
+   "data_dirs": [
+    "dataset",
+    "versions.csv"
+   ],
+   "short_entries": [
+    "dataset/short_addresses/sss_address_example.sol"
+   ],
+   "readme_sources": [
+    "SB Curated is a dataset for research in automated reasoning and testing of smart contracts written in Solidity, the primary language used in Ethereum. It was developed as part of the [execut",
+    "SmartBugs Curated provides a collection of vulnerable Solidity smart contracts organized according to the [DASP taxonomy](https://dasp.co):",
+    "| [Reentrancy](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/reentrancy) | Reentrant function calls make a contract to behave in an unexpected way | Solidity |",
+    "| [Access Control](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/access_control) | Failure to use function modifiers or use of tx.origin | Solidity |",
+    "| [Arithmetic](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/arithmetic) | Integer over/underflows | Solidity |",
+    "| [Unchecked Low Level Calls](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/unchecked_low_level_calls) | call(), callcode(), delegatecall() or send() fails and it is not c",
+    "| [Denial Of Service](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/denial_of_service) | The contract is overwhelmed with time-consuming computations | Solidity |",
+    "| [Bad Randomness](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/bad_randomness) | Malicious miner biases the outcome | Blockchain |",
+    "| [Front Running](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/front_running) | Two dependent transactions that invoke the same contract are included in one block | Block",
+    "| [Time Manipulation](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/time_manipulation) | The timestamp of the block is manipulated by the miner | Blockchain |",
+    "| [Short Addresses](https://github.com/smartbugs/smartbugs-curated/tree/main/dataset/short_addresses) | EVM itself accepts incorrectly padded arguments | EVM |",
+    "## Work that uses SmartBugs Curated",
+    "- [A previous version of SmartBugs Curated was used to compare 9 analysis tools](https://joaoff.com/publication/2020/icse) (work published at ICSE 2020). The contracts used in this study are"
+   ],
+   "github": "https://github.com/Aisha8665/smartbugs-curated-clean-upgraded-1CpC/tree/fd202a1032a4e5e3629f70460446683958b2670e"
+  }
+ },
+ "DG_VDT_release_assets": [
+  {
+   "tag": "v1.0.0",
+   "http": 200,
+   "links": [
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v1.0.0.zip",
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v1.0.0.tar.gz"
+   ],
+   "endpoint": "https://github.com/Echo-wxy/DG-VDT/releases/expanded_assets/v1.0.0"
+  },
+  {
+   "tag": "v1.0.1",
+   "http": 200,
+   "links": [
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v1.0.1.zip",
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v1.0.1.tar.gz"
+   ],
+   "endpoint": "https://github.com/Echo-wxy/DG-VDT/releases/expanded_assets/v1.0.1"
+  },
+  {
+   "tag": "v1.0.2",
+   "http": 200,
+   "links": [
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v1.0.2.zip",
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v1.0.2.tar.gz"
+   ],
+   "endpoint": "https://github.com/Echo-wxy/DG-VDT/releases/expanded_assets/v1.0.2"
+  },
+  {
+   "tag": "v2.0.0",
+   "http": 200,
+   "links": [
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v2.0.0.zip",
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v2.0.0.tar.gz"
+   ],
+   "endpoint": "https://github.com/Echo-wxy/DG-VDT/releases/expanded_assets/v2.0.0"
+  },
+  {
+   "tag": "v2.0.1",
+   "http": 200,
+   "links": [
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v2.0.1.zip",
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v2.0.1.tar.gz"
+   ],
+   "endpoint": "https://github.com/Echo-wxy/DG-VDT/releases/expanded_assets/v2.0.1"
+  },
+  {
+   "tag": "v2.0.2",
+   "http": 200,
+   "links": [
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v2.0.2.zip",
+    "/Echo-wxy/DG-VDT/archive/refs/tags/v2.0.2.tar.gz"
+   ],
+   "endpoint": "https://github.com/Echo-wxy/DG-VDT/releases/expanded_assets/v2.0.2"
+  }
+ ]
+}

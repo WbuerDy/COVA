@@ -1,0 +1,15 @@
+# Selective evidence rechecks
+
+Protocol 7 rows with `supplement_policy=changed_candidate_view_v1` recheck only candidates whose complete isolated `select_packet` view differs from their preceding accepted group round. This comparison includes citation permissions, deferred context, dependency closure, symbol types, compiler and coverage metadata. Requests and outcome attribution alone do not determine the scope. Old rows without this policy retain full-group replay.
+
+Each supplement event records `review_from_version` and `rechecked_candidate_ids`. The runtime, source boundary and accepted-response replay all derive the subset from evidence versions. Unchanged accepted checks stay byte-identical; group previews are recomputed from the merged checks. Final principal selection still requires all initial candidate groups. Corrections retain the exact partial scope and token accounting includes every actual call.
+
+Principal selection now asks for the missing loss relationship behind common false positives: SWC-105 requires a violated entitlement, SWC-114 compares two transaction orders and their adverse difference, and SWC-116 relates feasible timestamp variation to an adversarial benefit or denied right. Public participation payouts, intended unlocks and ordinary state changes alone do not establish these claims. The candidate verification questions remain unchanged from the baseline. These selection criteria guide the model; they are not native proofs or deterministic verdict gates.
+
+Principal selection receives all conditional causal traces of supported candidates, including callback timing, with the referenced evidence closure. Trace preconditions remain conditional. Unknown/refuted candidates cannot inject a supported causal trace; assessments remain model claims and there is no fixed category priority.
+
+For an aligned candidate with reported operations, `risk_status=met` must cite at least one of those exact operations in `risk_evidence`; a supported finding must also include one in its final `evidence`. Related state or caller facts can accompany the operation in either order, but cannot replace it. This prevents a finding about one exit from using only another function's state relations. It is a necessary citation constraint, not proof of a vulnerability. Genuine unknown risk and unlocated reports retain their existing alternatives. The schema, parser and compact grammar enforce the same scope and preserve the semantic-first final-witness requirement inside each grammar alternative.
+
+An intermediate potential-authorization gate and longer verification questions were rejected after bounded model validation regressed previously accepted authority/callback cases. Those snapshots and results are retained under the work directory; they are not the final implementation.
+
+The bounded acceptance set for this change consists of the previous 26 controls and the 13 SmartBugs contracts whose correctness changed in the preceding rerun. Its results measure those selected cases only and must not be presented as full143 precision, recall or F1.

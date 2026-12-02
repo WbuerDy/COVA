@@ -1,0 +1,1445 @@
+{
+  "c087": {
+    "packet": {
+      "schema_version": 1,
+      "source_policy": "strict_no_source",
+      "candidates": [
+        {
+          "id": "C1",
+          "category": "SWC-105",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "F2",
+            "F3",
+            "G1",
+            "G2",
+            "O1",
+            "O2",
+            "O3",
+            "R2"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R2"
+              ]
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            }
+          ],
+          "deferred_evidence_ids": []
+        },
+        {
+          "id": "C2",
+          "category": "SWC-114",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "F2",
+            "F3",
+            "G1",
+            "G2",
+            "O1",
+            "O2",
+            "O3",
+            "R1"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R1"
+              ]
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            }
+          ],
+          "deferred_evidence_ids": []
+        }
+      ],
+      "compiler": {
+        "status": "known",
+        "version": [
+          0,
+          4,
+          24
+        ]
+      },
+      "evidence": [
+        {
+          "id": "D1",
+          "kind": "state_relation",
+          "state_id": "V1",
+          "resolution": "conservative_lexical",
+          "status": "possible_dependency",
+          "readers": [
+            {
+              "function_id": "F3",
+              "orders": [
+                2
+              ],
+              "accesses": [
+                {
+                  "order": 2,
+                  "binding_basis": "compiler_ast",
+                  "access_basis": "direct_syntax",
+                  "control_path": []
+                }
+              ]
+            },
+            {
+              "function_id": "F1",
+              "orders": [
+                2
+              ],
+              "accesses": [
+                {
+                  "order": 2,
+                  "binding_basis": "compiler_ast",
+                  "access_basis": "direct_syntax",
+                  "control_path": []
+                }
+              ]
+            }
+          ],
+          "writers": [
+            {
+              "function_id": "F2",
+              "orders": [
+                0
+              ],
+              "accesses": [
+                {
+                  "order": 0,
+                  "binding_basis": "compiler_ast",
+                  "access_basis": "direct_syntax",
+                  "control_path": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "kind": "call_relation",
+          "function_id": "F3",
+          "order": 2,
+          "target_function_ids": [],
+          "resolution": "external_boundary",
+          "control_path": [],
+          "binding_basis": "compiler_ast",
+          "alternatives": [],
+          "external_boundary": {
+            "operation": "transfer",
+            "receiver_basis": "address_state_declaration",
+            "outcome": "unknown",
+            "failure_reporting": "revert_on_failure",
+            "execution_context": "callee_context"
+          }
+        },
+        {
+          "id": "F1",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "modifier",
+          "visibility": "unknown"
+        },
+        {
+          "id": "F2",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "public"
+        },
+        {
+          "id": "F3",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "public"
+        },
+        {
+          "id": "G1",
+          "kind": "guard",
+          "guard_kind": "require",
+          "function_id": "F1",
+          "order": 1,
+          "applicability": "not_proven",
+          "control_path": [],
+          "condition": {
+            "kind": "binary",
+            "operator": "==",
+            "operands": [
+              {
+                "kind": "builtin",
+                "role": "message_sender"
+              },
+              {
+                "kind": "symbol",
+                "id": "V1",
+                "role": "state"
+              }
+            ],
+            "type_family": "boolean"
+          },
+          "operation_relations": [],
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "control_ids": []
+        },
+        {
+          "id": "G2",
+          "kind": "guard",
+          "guard_kind": "modifier_application",
+          "function_id": "F3",
+          "order": 0,
+          "applicability": "not_proven",
+          "control_path": [],
+          "application_order": 0,
+          "resolution": "resolved",
+          "alternatives": [
+            {
+              "target_function_id": "F1",
+              "binding_status": "bound_syntax",
+              "argument_bindings": [],
+              "placeholder_count": 1,
+              "placeholders": [
+                {
+                  "order": 5,
+                  "control_path": []
+                }
+              ],
+              "segments": [
+                {
+                  "phase": "before_placeholder",
+                  "start_order": 0,
+                  "end_order": 5,
+                  "operation_ids": [
+                    "O1"
+                  ]
+                },
+                {
+                  "phase": "after_placeholder",
+                  "start_order": 6,
+                  "end_order": 7,
+                  "operation_ids": []
+                }
+              ]
+            }
+          ],
+          "binding_basis": "compiler_ast",
+          "arguments": [],
+          "continuation_function_id": "F3"
+        },
+        {
+          "id": "O1",
+          "kind": "operation",
+          "operation": "call",
+          "function_id": "F1",
+          "order": 1,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "call",
+            "callee": {
+              "kind": "builtin",
+              "role": "require"
+            },
+            "arguments": [
+              {
+                "kind": "binary",
+                "operator": "==",
+                "operands": [
+                  {
+                    "kind": "builtin",
+                    "role": "message_sender"
+                  },
+                  {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "state"
+                  }
+                ],
+                "type_family": "boolean"
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O2",
+          "kind": "operation",
+          "operation": "state_write",
+          "function_id": "F2",
+          "order": 0,
+          "block_ids": [
+            "B1",
+            "B3"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "assignment",
+            "operator": "=",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V1",
+                "role": "state"
+              },
+              {
+                "kind": "builtin",
+                "role": "message_sender"
+              }
+            ],
+            "type_family": "address"
+          },
+          "control_path": [],
+          "operation_relations": []
+        },
+        {
+          "id": "O3",
+          "kind": "operation",
+          "operation": "external_call",
+          "function_id": "F3",
+          "order": 2,
+          "block_ids": [
+            "B1",
+            "B4"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "call",
+            "callee": {
+              "kind": "member",
+              "base": {
+                "kind": "symbol",
+                "id": "V1",
+                "role": "state"
+              },
+              "role": "transfer"
+            },
+            "arguments": [
+              {
+                "kind": "member",
+                "base": {
+                  "kind": "symbol",
+                  "id": "V2",
+                  "role": "referenced_symbol"
+                },
+                "role": "balance"
+              }
+            ]
+          },
+          "result_binding": {
+            "status": "discarded",
+            "symbol_ids": []
+          },
+          "control_path": []
+        },
+        {
+          "id": "R1",
+          "kind": "report",
+          "run_id": "T2",
+          "category": "SWC-114",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O3"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        },
+        {
+          "id": "R2",
+          "kind": "report",
+          "run_id": "T2",
+          "category": "SWC-105",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O3"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        }
+      ],
+      "tool_runs": [
+        {
+          "id": "T1",
+          "tool": "slither",
+          "status": "ok",
+          "supports": null,
+          "scope": "covered",
+          "target_report_count": 0,
+          "unmapped_report_count": 3
+        },
+        {
+          "id": "T2",
+          "tool": "mythril",
+          "status": "ok",
+          "supports": null,
+          "scope": "covered",
+          "target_report_count": 2,
+          "unmapped_report_count": 0
+        },
+        {
+          "id": "T3",
+          "tool": "smartcheck",
+          "status": "ok",
+          "supports": null,
+          "scope": "covered",
+          "target_report_count": 0,
+          "unmapped_report_count": 3
+        }
+      ],
+      "coverage": {
+        "status": "candidate_evidence_available",
+        "scope_kind": "target_candidate_context",
+        "target_candidate_count": 2,
+        "target_report_count": 2,
+        "excluded_unmapped_reports": 6,
+        "selected_function_count": 3,
+        "total_function_count": 4,
+        "unreported_categories": [
+          "SWC-101",
+          "SWC-104",
+          "SWC-107",
+          "SWC-116",
+          "SWC-120",
+          "SWC-128",
+          "benchmark_other"
+        ],
+        "omitted_context_function_count": 0,
+        "omitted_context_operation_count": 0
+      },
+      "semantics": [
+        "reports_are_hypotheses_not_verdicts",
+        "unknown_capability_or_tool_silence_is_not_negative_evidence",
+        "syntactic_order_is_not_execution_or_dominance_proof",
+        "guards_apply_only_within_their_recorded_scope",
+        "library_checks_do_not_protect_unrelated_operations",
+        "conditional_library_effects_require_reachable_execution",
+        "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+        "omitted_and_unmapped_evidence_cannot_establish_safety",
+        "no_source_or_unrestricted_text_is_available_in_this_packet",
+        "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+      ],
+      "symbol_types": [
+        {
+          "id": "V1",
+          "type_family": "address",
+          "type_basis": "compiler_ast"
+        },
+        {
+          "id": "V2",
+          "type_family": "unknown",
+          "type_basis": "compiler_ast"
+        }
+      ]
+    },
+    "assessments": {
+      "C1": {
+        "risk_observation": "The reported operation O3 (external_call) attempts to transfer funds from V1 (state) to V2 (referenced_symbol).",
+        "risk_status": "met",
+        "risk_evidence": [
+          "D2"
+        ],
+        "protection_observation": "The guard G1 (require) checks if the message sender is equal to V1 (state).",
+        "protection_status": "unknown",
+        "protection_evidence": [
+          "D1",
+          "G1"
+        ],
+        "verdict": "insufficient",
+        "evidence": [
+          "D1",
+          "D2",
+          "G1"
+        ],
+        "reason": "The state relation D1 shows V1 is written to by F2 and read by F1 and F3, but does not provide enough information to determine V",
+        "missing": [
+          {
+            "kind": "state_binding",
+            "evidence_id": "D1",
+            "affects": "protection"
+          }
+        ]
+      },
+      "C2": {
+        "risk_observation": "The reported operation O3 (external_call) attempts to transfer funds from V1 (state) to V2 (referenced_symbol).",
+        "risk_status": "met",
+        "risk_evidence": [
+          "D2"
+        ],
+        "protection_observation": "The guard G1 (require) checks if the message sender is equal to V1 (state).",
+        "protection_status": "unknown",
+        "protection_evidence": [
+          "D1",
+          "G1"
+        ],
+        "verdict": "insufficient",
+        "evidence": [
+          "D1",
+          "D2",
+          "G1"
+        ],
+        "reason": "The state relation D1 shows V1 is written to by F2 and read by F1 and F3, but does not provide enough information to determine V",
+        "missing": [
+          {
+            "kind": "state_binding",
+            "evidence_id": "D1",
+            "affects": "protection"
+          }
+        ]
+      }
+    },
+    "origin": "experiment_results/smartbugs143-reentry-claims-14b96k-20261101-160217/runs/SmartBugs-curated/evidence_only/000086.json",
+    "sha256": "378b5860fdbe1b7aac4b7b2f4acdaca70df7b94804e3c989eb44c825d0ad2843"
+  },
+  "c125": {
+    "packet": {
+      "schema_version": 1,
+      "source_policy": "strict_no_source",
+      "candidates": [
+        {
+          "id": "C1",
+          "category": "SWC-114",
+          "alignment": "ambiguous",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "G1",
+            "O1",
+            "O2",
+            "O3",
+            "O4",
+            "O5",
+            "R2"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R2"
+              ]
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            }
+          ],
+          "deferred_evidence_ids": []
+        },
+        {
+          "id": "C2",
+          "category": "SWC-107",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "G1",
+            "O1",
+            "O2",
+            "O3",
+            "O4",
+            "O5",
+            "R4"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R4"
+              ]
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            }
+          ],
+          "deferred_evidence_ids": []
+        },
+        {
+          "id": "C3",
+          "category": "SWC-107",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "G1",
+            "O1",
+            "O2",
+            "O3",
+            "O4",
+            "O5",
+            "R1"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R1"
+              ]
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            }
+          ],
+          "deferred_evidence_ids": []
+        },
+        {
+          "id": "C4",
+          "category": "SWC-107",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "G1",
+            "O1",
+            "O2",
+            "O3",
+            "O4",
+            "O5",
+            "R3"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R3"
+              ]
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            }
+          ],
+          "deferred_evidence_ids": []
+        },
+        {
+          "id": "C5",
+          "category": "SWC-104",
+          "alignment": "aligned",
+          "evidence_ids": [
+            "D1",
+            "D2",
+            "F1",
+            "G1",
+            "O1",
+            "O2",
+            "O3",
+            "O4",
+            "O5",
+            "R5"
+          ],
+          "tool_observations": [
+            {
+              "run_id": "T1",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T2",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "unknown",
+              "polarity": "neutral",
+              "report_ids": []
+            },
+            {
+              "run_id": "T3",
+              "status": "ok",
+              "support": "unknown",
+              "scope": "covered",
+              "observation": "reported",
+              "polarity": "support",
+              "report_ids": [
+                "R5"
+              ]
+            }
+          ],
+          "deferred_evidence_ids": []
+        }
+      ],
+      "compiler": {
+        "status": "known",
+        "version": [
+          0,
+          5,
+          16
+        ]
+      },
+      "evidence": [
+        {
+          "id": "D1",
+          "kind": "state_relation",
+          "state_id": "V1",
+          "resolution": "conservative_lexical",
+          "status": "possible_dependency",
+          "readers": [
+            {
+              "function_id": "F1",
+              "orders": [
+                1
+              ],
+              "accesses": [
+                {
+                  "order": 1,
+                  "binding_basis": "compiler_ast",
+                  "access_basis": "direct_syntax",
+                  "control_path": []
+                }
+              ]
+            }
+          ],
+          "writers": [
+            {
+              "function_id": "F1",
+              "orders": [
+                8
+              ],
+              "accesses": [
+                {
+                  "order": 8,
+                  "binding_basis": "compiler_ast",
+                  "access_basis": "direct_syntax",
+                  "control_path": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "kind": "call_relation",
+          "function_id": "F1",
+          "order": 4,
+          "target_function_ids": [],
+          "resolution": "external_boundary",
+          "control_path": [],
+          "binding_basis": "compiler_ast",
+          "alternatives": [],
+          "external_boundary": {
+            "operation": "call",
+            "receiver_basis": "builtin_address",
+            "outcome": "unknown",
+            "failure_reporting": "success_flag",
+            "execution_context": "callee_context"
+          }
+        },
+        {
+          "id": "F1",
+          "kind": "function",
+          "file_id": "P1",
+          "function_kind": "function",
+          "visibility": "public"
+        },
+        {
+          "id": "G1",
+          "kind": "guard",
+          "guard_kind": "require",
+          "function_id": "F1",
+          "order": 6,
+          "applicability": "not_proven",
+          "control_path": [],
+          "condition": {
+            "kind": "symbol",
+            "id": "V3",
+            "role": "referenced_symbol"
+          },
+          "operation_relations": [
+            {
+              "operation_id": "O2",
+              "source_order": "after",
+              "scope_relation": "encloses_risk_syntax"
+            },
+            {
+              "operation_id": "O3",
+              "source_order": "after",
+              "scope_relation": "encloses_risk_syntax",
+              "result_symbol_ids": [
+                "V3"
+              ],
+              "value_relation": "symbol_identity_only",
+              "intervening_write_ids": []
+            }
+          ],
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "control_ids": []
+        },
+        {
+          "id": "O1",
+          "kind": "operation",
+          "operation": "write",
+          "function_id": "F1",
+          "order": 0,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "assignment",
+            "operator": "=",
+            "operands": [
+              {
+                "kind": "symbol",
+                "id": "V2",
+                "role": "local"
+              },
+              {
+                "kind": "index",
+                "base": {
+                  "kind": "symbol",
+                  "id": "V1",
+                  "role": "state"
+                },
+                "index": {
+                  "kind": "builtin",
+                  "role": "message_sender"
+                },
+                "type_family": "unsigned_integer",
+                "bits": 256
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O2",
+          "kind": "operation",
+          "operation": "write",
+          "function_id": "F1",
+          "order": 3,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "assignment",
+            "operator": "=",
+            "operands": [
+              {
+                "kind": "tuple",
+                "operands": [
+                  {
+                    "kind": "symbol",
+                    "id": "V3",
+                    "role": "local"
+                  },
+                  {
+                    "kind": "omitted"
+                  }
+                ]
+              },
+              {
+                "kind": "call",
+                "callee": {
+                  "kind": "call",
+                  "callee": {
+                    "kind": "member",
+                    "base": {
+                      "kind": "member",
+                      "base": {
+                        "kind": "builtin",
+                        "role": "message_sender"
+                      },
+                      "role": "call"
+                    },
+                    "role": "call_value"
+                  },
+                  "arguments": [
+                    {
+                      "kind": "symbol",
+                      "id": "V2",
+                      "role": "referenced_symbol"
+                    }
+                  ]
+                },
+                "arguments": [
+                  {
+                    "kind": "literal",
+                    "literal_kind": "string_literal"
+                  }
+                ]
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O3",
+          "kind": "operation",
+          "operation": "external_call",
+          "function_id": "F1",
+          "order": 4,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "call",
+            "callee": {
+              "kind": "call",
+              "callee": {
+                "kind": "member",
+                "base": {
+                  "kind": "member",
+                  "base": {
+                    "kind": "builtin",
+                    "role": "message_sender"
+                  },
+                  "role": "call"
+                },
+                "role": "call_value"
+              },
+              "arguments": [
+                {
+                  "kind": "symbol",
+                  "id": "V2",
+                  "role": "referenced_symbol"
+                }
+              ]
+            },
+            "arguments": [
+              {
+                "kind": "literal",
+                "literal_kind": "string_literal"
+              }
+            ]
+          },
+          "result_binding": {
+            "status": "assigned",
+            "symbol_ids": [
+              "V3"
+            ],
+            "slots": [
+              {
+                "index": 0,
+                "symbol_id": "V3"
+              }
+            ]
+          },
+          "control_path": [],
+          "failure_check": {
+            "backend": "slither",
+            "version": [
+              0,
+              11,
+              5
+            ],
+            "status": "all_failure_paths_revert",
+            "scope": "local_failure_continuation",
+            "predicate_values": [
+              {
+                "guard_id": "G1",
+                "condition_values": [
+                  false
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "O4",
+          "kind": "operation",
+          "operation": "call",
+          "function_id": "F1",
+          "order": 6,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "call",
+            "callee": {
+              "kind": "builtin",
+              "role": "require"
+            },
+            "arguments": [
+              {
+                "kind": "symbol",
+                "id": "V3",
+                "role": "referenced_symbol"
+              }
+            ]
+          },
+          "control_path": []
+        },
+        {
+          "id": "O5",
+          "kind": "operation",
+          "operation": "state_write",
+          "function_id": "F1",
+          "order": 8,
+          "block_ids": [
+            "B1",
+            "B2"
+          ],
+          "indexing_mode": "ast",
+          "expression": {
+            "kind": "assignment",
+            "operator": "=",
+            "operands": [
+              {
+                "kind": "index",
+                "base": {
+                  "kind": "symbol",
+                  "id": "V1",
+                  "role": "state"
+                },
+                "index": {
+                  "kind": "builtin",
+                  "role": "message_sender"
+                },
+                "type_family": "unsigned_integer",
+                "bits": 256
+              },
+              {
+                "kind": "literal",
+                "literal_kind": "integer",
+                "value": 0
+              }
+            ],
+            "type_family": "unsigned_integer",
+            "bits": 256
+          },
+          "control_path": [],
+          "operation_relations": [
+            {
+              "operation_id": "O3",
+              "source_order": "after",
+              "scope_relation": "same_function"
+            }
+          ]
+        },
+        {
+          "id": "R1",
+          "kind": "report",
+          "run_id": "T2",
+          "category": "SWC-107",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O3"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        },
+        {
+          "id": "R2",
+          "kind": "report",
+          "run_id": "T2",
+          "category": "SWC-114",
+          "polarity": "support",
+          "alignment": "ambiguous",
+          "operation_ids": [
+            "O3",
+            "O2"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        },
+        {
+          "id": "R3",
+          "kind": "report",
+          "run_id": "T2",
+          "category": "SWC-107",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O3"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        },
+        {
+          "id": "R4",
+          "kind": "report",
+          "run_id": "T1",
+          "category": "SWC-107",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O3"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs"
+        },
+        {
+          "id": "R5",
+          "kind": "report",
+          "run_id": "T3",
+          "category": "SWC-104",
+          "polarity": "support",
+          "alignment": "aligned",
+          "operation_ids": [
+            "O3"
+          ],
+          "parent_report_ids": [],
+          "provenance_status": "no_parent_refs",
+          "direct_operation_ids": [
+            "O3"
+          ]
+        }
+      ],
+      "tool_runs": [
+        {
+          "id": "T1",
+          "tool": "slither",
+          "status": "ok",
+          "supports": null,
+          "scope": "covered",
+          "target_report_count": 1,
+          "unmapped_report_count": 4
+        },
+        {
+          "id": "T2",
+          "tool": "mythril",
+          "status": "ok",
+          "supports": null,
+          "scope": "covered",
+          "target_report_count": 3,
+          "unmapped_report_count": 0
+        },
+        {
+          "id": "T3",
+          "tool": "smartcheck",
+          "status": "ok",
+          "supports": null,
+          "scope": "covered",
+          "target_report_count": 1,
+          "unmapped_report_count": 3
+        }
+      ],
+      "coverage": {
+        "status": "candidate_evidence_available",
+        "scope_kind": "target_candidate_context",
+        "target_candidate_count": 5,
+        "target_report_count": 5,
+        "excluded_unmapped_reports": 7,
+        "selected_function_count": 1,
+        "total_function_count": 1,
+        "unreported_categories": [
+          "SWC-101",
+          "SWC-105",
+          "SWC-116",
+          "SWC-120",
+          "SWC-128",
+          "benchmark_other"
+        ],
+        "omitted_context_function_count": 0,
+        "omitted_context_operation_count": 0
+      },
+      "semantics": [
+        "reports_are_hypotheses_not_verdicts",
+        "unknown_capability_or_tool_silence_is_not_negative_evidence",
+        "syntactic_order_is_not_execution_or_dominance_proof",
+        "guards_apply_only_within_their_recorded_scope",
+        "library_checks_do_not_protect_unrelated_operations",
+        "conditional_library_effects_require_reachable_execution",
+        "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+        "omitted_and_unmapped_evidence_cannot_establish_safety",
+        "no_source_or_unrestricted_text_is_available_in_this_packet",
+        "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+      ],
+      "symbol_types": [
+        {
+          "id": "V1",
+          "type_family": "mapping",
+          "type_basis": "compiler_ast"
+        },
+        {
+          "id": "V2",
+          "type_family": "unsigned_integer",
+          "bits": 256,
+          "type_basis": "compiler_ast"
+        },
+        {
+          "id": "V3",
+          "type_family": "boolean",
+          "type_basis": "compiler_ast"
+        }
+      ]
+    },
+    "assessments": {
+      "C1": {
+        "risk_observation": "The candidate reports a transaction order dependence (SWC-114) based on the assumption that the order of two relevant calls can,",
+        "risk_status": "unknown",
+        "risk_evidence": [
+          "D1",
+          "D2",
+          "O2"
+        ],
+        "protection_observation": "The protection is based on the require guard (G1) that checks the value of V3, which is set by the external call (O3). However,",
+        "protection_status": "not_applicable",
+        "protection_evidence": [
+          "G1",
+          "O3",
+          "O4"
+        ],
+        "verdict": "insufficient",
+        "evidence": [
+          "D1",
+          "D2",
+          "F1"
+        ],
+        "reason": "There is no concrete evidence provided to determine if the order of transactions changes a security-relevant outcome. The guard,",
+        "missing": [
+          {
+            "kind": "state_binding",
+            "evidence_id": "D1",
+            "affects": "risk"
+          },
+          {
+            "kind": "call_target",
+            "evidence_id": "D2",
+            "affects": "risk"
+          }
+        ]
+      },
+      "C2": {
+        "risk_observation": "The candidate reports a reentrancy vulnerability (SWC-107) based on the assumption that a callback can occur during the external",
+        "risk_status": "met",
+        "risk_evidence": [
+          "D1",
+          "D2",
+          "O3"
+        ],
+        "protection_observation": "The require guard (G1) checks the value of V3, which is set by the external call (O3). After the external call, V3 is set to 0,",
+        "protection_status": "blocks",
+        "protection_evidence": [
+          "G1",
+          "O3",
+          "O4"
+        ],
+        "verdict": "refuted",
+        "evidence": [
+          "D1",
+          "D2",
+          "F1"
+        ],
+        "reason": "The require guard (G1) ensures that the state V3 is set to 0 after the external call (O3), preventing harmful recursive entry.",
+        "missing": []
+      },
+      "C3": {
+        "risk_observation": "The candidate reports a reentrancy vulnerability (SWC-107) based on the assumption that a callback can occur during the external",
+        "risk_status": "met",
+        "risk_evidence": [
+          "D1",
+          "D2",
+          "O3"
+        ],
+        "protection_observation": "The require guard (G1) checks the value of V3, which is set by the external call (O3). After the external call, V3 is set to 0,",
+        "protection_status": "blocks",
+        "protection_evidence": [
+          "G1",
+          "O3",
+          "O4"
+        ],
+        "verdict": "refuted",
+        "evidence": [
+          "D1",
+          "D2",
+          "F1"
+        ],
+        "reason": "The require guard (G1) ensures that the state V3 is set to 0 after the external call (O3), preventing harmful recursive entry.",
+        "missing": []
+      },
+      "C4": {
+        "risk_observation": "The candidate reports a reentrancy vulnerability (SWC-107) based on the assumption that a callback can occur during the external",
+        "risk_status": "met",
+        "risk_evidence": [
+          "D1",
+          "D2",
+          "O3"
+        ],
+        "protection_observation": "The require guard (G1) checks the value of V3, which is set by the external call (O3). After the external call, V3 is set to 0,",
+        "protection_status": "blocks",
+        "protection_evidence": [
+          "G1",
+          "O3",
+          "O4"
+        ],
+        "verdict": "refuted",
+        "evidence": [
+          "D1",
+          "D2",
+          "F1"
+        ],
+        "reason": "The require guard (G1) ensures that the state V3 is set to 0 after the external call (O3), preventing harmful recursive entry.",
+        "missing": []
+      },
+      "C5": {
+        "risk_observation": "The operation O3 is an external call that returns a success flag. The call is made after the value of V3 is set by the call to `",
+        "risk_status": "met",
+        "risk_evidence": [
+          "O3",
+          "D2"
+        ],
+        "protection_observation": "Substituting FALSE into V3, the guard O4 (require(V3)) will fail, causing the function to revert.",
+        "protection_status": "blocks",
+        "protection_evidence": [
+          "G1",
+          "O4",
+          "O3"
+        ],
+        "verdict": "refuted",
+        "evidence": [
+          "D1",
+          "D2",
+          "F1"
+        ],
+        "reason": "The call operation O3 returns a boolean value that is assigned to V3. If this call returns FALSE, the require guard O4 will fail",
+        "missing": []
+      }
+    },
+    "origin": "experiment_results/smartbugs143-reentry-claims-14b96k-20261101-160217/runs/SmartBugs-curated/evidence_only/000124.json",
+    "sha256": "1fea4a666ddf90252c30a2ca41423e35bb3bd581c4eae23f2a91b2eeff68d46c"
+  }
+}

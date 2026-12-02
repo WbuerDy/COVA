@@ -1,0 +1,51 @@
+{
+  "accepted": 4,
+  "families": {
+    "bad_randomness": 4,
+    "time_manipulation": 0
+  },
+  "publisher_groups": 3,
+  "subjects_with_publisher_specified_challenge_payable_outcome": 1,
+  "other_observed_outcomes": [
+    "stored winner address",
+    "ledger increment, not an ETH transfer (two related compiler fixtures)"
+  ],
+  "date_and_source_check": "Parent source first-commit history and current blob, upstream raw bytes, exact source and normalized declaration across prior V2 and all five supplied extension panels. Solc 0.8.24 compiled four with nonempty bytecode.",
+  "excluded": [
+    {
+      "source": "AstraeusZhao: Randomness",
+      "why": "Already in V2 educational as E024."
+    },
+    {
+      "source": "Rey-LLM: fg35_timestamp_equality",
+      "why": "Immutable default-zero saleStart has no initialize/set path; every historical positive timestamp rejects buy, independently of any narrow window."
+    },
+    {
+      "source": "bugsyhewitt/oracle: timestamp-dependence-vuln.sol",
+      "why": "Author describes parity-based payout as timestamp-as-randomness. Also the same oracle winnings-branch template as the two existing new samples. Excluded from the pure timing and main pools."
+    },
+    {
+      "source": "SmartKontrakt: TimedCrowdsale, GuessTheRandomNumber and BadRandomnessLottery",
+      "why": "Documentation labels these three as mechanical ports of existing SmartBugs benchmark sources."
+    },
+    {
+      "source": "Vultbase timing tutorial",
+      "url": "https://www.vultbase.com/articles/block-timestamp-manipulation-attacks",
+      "why": "Article provides partial code snippets only; no source-bound complete Solidity subject extracted."
+    },
+    {
+      "source": "CSS CTF 2026: Lottery",
+      "why": "No organizer-published copy and affirmative semantically bound author label verified in this search window."
+    },
+    {
+      "source": "wangbar0133/Asuka: randomness.sol",
+      "why": "Contains deadline detector controls and conditional assignments without a claimed award or redemption. No new time sample."
+    },
+    {
+      "source": "OWASP SCWE-153: Lottery",
+      "url": "https://scs.owasp.org/SCWE/SCSVS-BLOCK/SCWE-153/",
+      "why": "Example never populates participants; pickWinner encounters zero divisor. No outcome attainable in the standalone source."
+    }
+  ],
+  "limits": "Non-exhaustive public educational sample. The two oracle subjects are related examples. Timestamp as selection entropy belongs to bad_randomness here, without assuming discretionary post-Merge timestamps."
+}

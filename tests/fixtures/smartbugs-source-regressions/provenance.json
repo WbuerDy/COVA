@@ -1,0 +1,92 @@
+{
+  "author_ast_records": {
+    "count": 143,
+    "historical_hash_source": "work/three-way-20261103/elsa-audit/audit.json#/inputs/sha256",
+    "historical_path": "/data/d2026dy/Workspaces/ELSA/experiment_results/smartbugs143-ordering-repair-14b96k-20261103/inputs/SmartBugs-curated/original-records.json",
+    "kind": "verified_exact_original_records_copy",
+    "path": "datasets/prepared-full-20261030/smartbugs_curated/records.json",
+    "returned_fields": [
+      "id",
+      "compiler_ast"
+    ],
+    "sha256": "72a6b97a86d4f1889e04f3e2ec0e52127057f701c2616f72b31daf9ed5147660"
+  },
+  "files": {
+    "c022-verifier-input.json": {
+      "canonical_sha256": "4e78cc85f88c3ea2bc6af1640934f342df16e02709d83281db4f159208edb866",
+      "historical_wrapper_path": "experiment_results/small-model-ablation143-14b-t1-20261112-v1/results/tuned3b/c022.json",
+      "historical_wrapper_restored": false,
+      "historical_wrapper_sha256": "0a502f3fe52cf2bc10e19aac7aaf727be0714618cf2ba7d338afad9f830bebaa",
+      "kind": "exact_frozen_source_only_verifier_input",
+      "sha256": "609df32b2db384577ce327e6fcaec45bb9af2f7f91d776e46991fe4fa3831d40",
+      "source_manifest": "work/failure-completion-20261114/pipeline-validation/input-freeze.json",
+      "source_manifest_sha256": "a4e310bba118b5e868c40c7fcfd455d9f5c63bea5a9a6cbaa1e4afde4fa503d2",
+      "source_path": "work/failure-completion-20261114/pipeline-validation/inputs/c022.json",
+      "source_sha256": "7a1768eb52029f178f66000d8d52e4e66480ac3b8cccb78cba766cc9c26b936b"
+    },
+    "c027-verifier-input.json": {
+      "canonical_sha256": "5b339cb6b0757f76fe37e728dc51f694f66bb4de4ddf57a3f10e5313e2b54c34",
+      "historical_wrapper_path": "experiment_results/small-model-ablation143-14b-t1-20261112-v1/results/tuned3b/c027.json",
+      "historical_wrapper_restored": false,
+      "historical_wrapper_sha256": "65021925fae3e1ee57804e5630918fbd13980b65e36a879a6341f08f65d893a4",
+      "kind": "exact_frozen_source_only_verifier_input",
+      "sha256": "18d8e8c41c6635122812a3b324f724d37e0413cfa2c961de8b00ab0f601039ab",
+      "source_manifest": "work/failure-completion-20261114/pipeline-validation/input-freeze.json",
+      "source_manifest_sha256": "a4e310bba118b5e868c40c7fcfd455d9f5c63bea5a9a6cbaa1e4afde4fa503d2",
+      "source_path": "work/failure-completion-20261114/pipeline-validation/inputs/c027.json",
+      "source_sha256": "61757a1204c8fd5ccb877597a839845ecf4ffd705b2b734abe03693ab316e8e7"
+    },
+    "c059-verifier-input.json": {
+      "canonical_sha256": "ce97980cf40f25f07a227da1fe228de0d2dd9014844bacc75c3e93e93309c4ae",
+      "historical_wrapper_path": "experiment_results/small-model-ablation143-14b-t1-20261112-v1/results/tuned3b/c059.json",
+      "historical_wrapper_restored": false,
+      "historical_wrapper_sha256": "44df4befb975ae820068a69e94edcd52e4a5d35e752609daa7b2b232922cc5a5",
+      "kind": "exact_frozen_source_only_verifier_input",
+      "sha256": "4e8c752380e6f41f6b247644d36019cbccfd77c28855098a7637cff2c756da6c",
+      "source_manifest": "work/failure-completion-20261114/pipeline-validation/input-freeze.json",
+      "source_manifest_sha256": "a4e310bba118b5e868c40c7fcfd455d9f5c63bea5a9a6cbaa1e4afde4fa503d2",
+      "source_path": "work/failure-completion-20261114/pipeline-validation/inputs/c059.json",
+      "source_sha256": "de87f5b73c22d64cf37a0e80a4da89c88c5928572f5cf70d2f51570aba35b5df"
+    },
+    "c103-legacy-argument-source.json": {
+      "canonical_sha256": "259af5c33e5f4e72b89e5bdde723e9f39a99f8a1c585ad579d4a31a38a244ddf",
+      "compiler_ast_canonical_sha256": "356642a2bb7eae98e77ec38471e648785bb0be2c18c7fbf1c0f122709dbf4ed0",
+      "copied_fields": [
+        "id",
+        "source",
+        "snapshot_id",
+        "filename",
+        "compiler_ast",
+        "evidence",
+        "tool_runs",
+        "upstream_cost",
+        "static_collection"
+      ],
+      "historical_verifier_input_recovered": false,
+      "kind": "explicit_source_fixture_extracted_from_prepared_corpus",
+      "record_id": "c103",
+      "scope": "The source matches the historical offline audit. This prepared-corpus AST preserves the payOut call missing referencedDeclaration. This is not claimed to be the historical full verifier input.",
+      "sha256": "1294f8794c00d3598921857dac9a738e2b5c0e47af56ee772cd97df3b20adaa6",
+      "source_file_sha256": "72a6b97a86d4f1889e04f3e2ec0e52127057f701c2616f72b31daf9ed5147660",
+      "source_identity_audit": "work/error95-evidence-20261114/current-audit/samples/c103.json",
+      "source_identity_audit_sha256": "c7b23fdfc5e972c2c2d2f251dba14fdfee5fba993876c5afe39909d9b1316d87",
+      "source_path": "datasets/prepared-full-20261030/smartbugs_curated/records.json",
+      "source_sha256": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018"
+    },
+    "label-configuration.json": {
+      "fields": [
+        "evaluation_labels",
+        "family_policy"
+      ],
+      "historical_config_path": "experiment_results/small-model-ablation143-14b-t1-20261112-v1/aggregate-config.json",
+      "historical_config_restored": false,
+      "historical_config_sha256": "e6eaff921ab1c2289af00470346c8a7a85e310e7789c97511a681409f2001515",
+      "kind": "two_exact_preserved_configuration_fields",
+      "sha256": "74a1e9ba9f94b4708ce604398f82d1a2ad6672f73a503631cceafb7aabe8badb",
+      "source_path": "work/failure-completion-20261114/pipeline-validation/input-freeze.json",
+      "source_sha256": "a4e310bba118b5e868c40c7fcfd455d9f5c63bea5a9a6cbaa1e4afde4fa503d2"
+    }
+  },
+  "purpose": "Source/AST regression inputs, not restored historical experiment records. Model response and identity-map fixtures remain at their existing explicitly named work paths.",
+  "schema": "smartbugs-source-regression-fixtures-v1"
+}

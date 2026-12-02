@@ -1,0 +1,37 @@
+# Candidate evidence staged reasoning
+
+The user requests an inference-time reasoning method inspired by ELSA to address false insufficiency in the SmartBugs run. Prior authorization permits implementation without another confirmation. The user's stopped143-case study remains stopped; only bounded positive/negative/unknown controls are authorized by this development task. Keep Qwen2.5-14B-Instruct,98304 context,4096 output,temperature0. No new detector, model switch, raw source, truth, sample-ID heuristics or benchmark labels in full-method requests.
+
+## Reference and adaptation
+
+Local `research_assets/Appendix.pdf`,pages2–3,Figure1 describes ELSA's heuristic semantic priors, integration with analyzer output, and semantic execution verification. Its prompts include Solidity source. The official paper listing is https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/131/Augmenting-Multi-Technique-Static-Analysis-with-Large-Language-Models-A-Neuro-Symbol . We borrow the staged separation, not its source input or analyzer-voting design. Our choices below are implementation decisions within the user's existing evidence-only scope, not claims that ELSA implements them.
+
+## Observed failures
+
+The stopped run finalized22 contracts:11 incomplete;52/78 candidate checks insufficient. c003 discards a low-level result in its sole complete function but asks for the external callee. c001 omits supplied post-interaction state write O8 in its observation. c013 asks for expression structure of fully structured O8 while an unsupported conversion is elsewhere. Gap requests validate type/scope but not necessity. Local supplements expand operations using the same projection, so many relationship-resolution requests receive no new information.
+
+## Method
+
+Introduce opt-in `reasoning_method="staged_evidence_v1"`, protocol6. Existing v3/v4/v5 routes remain byte-compatible for history replay and current defaults; no silent change to an already frozen experiment.
+
+1. **Local factual preparation.** For each retained candidate, deterministically generate a small reasoning card from its allowed facts and dependencies. Identify report-linked risk operations, actual guards/modifiers, state writes, result bindings and known gaps. Render typed expressions as bounded readable statements using opaque IDs, builtin roles, normalized numeric/boolean constants and fixed vocabulary; never source names or strings. Original typed facts remain available. Cards carry no verdict or truth. Source order stays source order; compiler/lexical/alias uncertainty stays explicit. Include category-specific trigger and questions for SmartBugs/SWC101,104,105,107,114,116,120,128 and benchmark_other; generic scoped questions cover other configured categories.
+2. **Risk and protection review.** Model answers separately whether the candidate's risk condition is met/not_met/unknown and whether an actual protection blocks/does_not_block/not_applicable/unknown. Before each status, record a bounded risk_observation/protection_observation with actual facts or evaluated conditions; then cite own evidence for each resolved judgment. Observations are model assessments, never new facts. For107, the supplied state writes must appear in the factual review inventory; inventory presence does not assert relevance or dominance. Verdict combinations are explicit: met+blocks→refuted; met+does_not_block/not_applicable→supported; not_met→refuted; decisive unresolved risk/protection→insufficient. This is a candidate judgment, not whole-contract safety. A bounded factual summary replaces open-ended hidden reasoning demands.
+3. **Decision and gap verification.** Program checks schema, exact observation inventory, own-ID witnesses, state/verdict consistency and gap relevance. Each missing request identifies whether risk or protection depends on it. Under SWC104's assumed false return, the reported external call's callee implementation is not a decisive caller-result-handling gap. A fully represented expression cannot be requested as missing expression structure. Aligned report locations are not missing locations. Control-flow requests need an explicit relevant control gap or omitted context; otherwise they cannot be used as an unspecified escape. All remaining legitimate unknowns stay available, including protocol6-only compiler_semantics/type_semantics at arithmetic operations when compiler behavior or expression operand types are unavailable. The current local provider reports unavailable rather than fabricating metadata. A rejected answer gets the existing one bounded corrective call; verdicts are never rewritten by code.
+
+Cards and gap availability are regenerated for each supplemented packet. Existing local append-only supplements remain available for legitimate requests; no_new_facts and unavailable retain their real meanings. This iteration does not pretend body expansion proves aliases or resolves unsupported expressions. Unknowns requiring absent capabilities remain insufficient, identified precisely. No redundant model call is mandated when the first answer passes the checks. These are three logical stages, not a claim to reproduce ELSA's exact call sequence.
+
+## Boundaries and accounting
+
+Cards are generated from a validated packet; exact envelope reconstruction at the runner checks them before transport. No arbitrary prior model text or source can enter. The original packet and identity maps stay unchanged. Response rationale is bounded, and raw responses retain all review fields; normalized checks feed existing supplementation/selection. Reuse same-category witness and supported-ID selection. Protocol6 histories replay the new schema/rendering and causal supplements; protocol5 keeps existing behavior.
+
+Request planning must use the actual new renderer and a conservative response reserve. Every initial, corrective, supplement and selection call is charged. Unknown usage stops. Code/input/config snapshots precede real controls; failed variants and all costs remain. Do not restart the stopped dataset study, including via an existing supervisor.
+
+## Acceptance
+
+Program tests cover source/truth canaries, source-free cards and candidate scope, meaningful rejection of old c003/c001/c013 error shapes, legitimate ambiguous helper/modifier/control gaps, supported/refuted/insufficient states, native grammar, corrections and all-call costs, unchanged old replay and no-candidate behavior.
+
+First real controls use the original three failures plus checked/ignored/overwritten returns, conditional checks, true/false/unknown helpers, actual and wrong-state reentry locks, vulnerable/safe reentry, checked/unchecked arithmetic and unknown authorization. Fixed existing expectations are reused. Success requires the targeted false unknowns to improve without making safe or genuinely unknown controls positive. Report per-case outcomes and costs; no F1 claim from these controls. If controls still fail, retain that limitation and keep batch experiments stopped; do not force labels or tune expected outcomes.
+
+## Delivery
+
+Runnable opt-in method, runner integration and validation, small control harness, Chinese method documentation, focused/full test evidence and real-control outcomes. Historical results remain immutable. No Git repository is present: use before snapshot, diff and ledger rather than commits/worktrees. A fresh builder review checks this design, followed by inline TDD implementation and a final independent code review.

@@ -1,0 +1,20 @@
+{
+  "id": "T101",
+  "result": "partial",
+  "publisher_archive": "https://codeload.github.com/chainarq/contracts-evm/legacy.tar.gz/95e4ecaff85eb76b0ea9a251764baf2a42ef0fe5",
+  "git_revision": "95e4ecaff85eb76b0ea9a251764baf2a42ef0fe5",
+  "git_tree_files": 105,
+  "source_count": 20,
+  "unresolved_edges": 23,
+  "distinct_missing_paths": 8,
+  "packages": [
+    "@openzeppelin/contracts",
+    "@openzeppelin/contracts-upgradeable"
+  ],
+  "locked_packages": [],
+  "config_artifacts": {
+    "README.md": "c9c56f0c5df2c2fcd08f893462500a123222c41f86be99a82fb2242c177abc62"
+  },
+  "gitlinks": 0,
+  "note": "Audited revision contains no dependency manifest, lockfile, package archive, gitlink, or versioned dependency in its import paths. Publisher README only identifies the Git repository. No dependency version inferred."
+}

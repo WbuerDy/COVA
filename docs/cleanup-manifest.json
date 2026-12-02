@@ -1,0 +1,1818 @@
+{
+  "schema": "elsa-repository-cleanup-v2",
+  "date": "2026-11-15",
+  "completed_at": "2026-11-15T07:09:32.634821+00:00",
+  "status": "completed",
+  "authorization": "Parent explicitly authorized base16 + audited25 + audited36 + audited21, deduplicated; user requested deletion.",
+  "prior_cleanup_manifest": {
+    "path": "/tmp/elsa-cleanup-source-backup-20261115/docs/cleanup-manifest.json",
+    "bytes": 3749,
+    "sha256": "c3dfc2aec049beba51cd1baf0400ea71222c0c1af310c70a873298f4eba1fefe"
+  },
+  "data_cleanup": {
+    "plan_path": "work/repository-cleanup-20261115/final-data-cleanup-plan.json",
+    "plan_sha256": "194e4635887b1cbf786c06029f5cbea6b1be821248e29b0242499ec07971e5f0",
+    "execution_path": "work/repository-cleanup-20261115/data-cleanup-execution.json",
+    "execution_sha256": "44f7174c5f6779ea26634a50921c520c8ee0d8fcc2490f12c4e786278cd6fe82",
+    "inventory": {
+      "path": "work/repository-cleanup-20261115/deleted-file-inventory.jsonl",
+      "sha256": "fff59fc7e75411f5fe51ff40d7661f5366421ef6407d3ca1e95f2ee87b6309fe"
+    },
+    "entries": [
+      {
+        "path": ".pytest_cache",
+        "reason": "Regenerable Python cache",
+        "files": 5,
+        "regular_files": 5,
+        "symlinks": 0,
+        "regular_file_bytes": 10749,
+        "symlink_text_bytes": 0,
+        "bytes": 10749,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.450708+00:00"
+      },
+      {
+        "path": "contract_evidence/__pycache__",
+        "reason": "Regenerable Python cache",
+        "files": 154,
+        "regular_files": 154,
+        "symlinks": 0,
+        "regular_file_bytes": 4070449,
+        "symlink_text_bytes": 0,
+        "bytes": 4070449,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.456735+00:00"
+      },
+      {
+        "path": "experiment_results/elsa-original143-27b-20261111-v1",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 4842,
+        "regular_files": 4842,
+        "symlinks": 0,
+        "regular_file_bytes": 182897284,
+        "symlink_text_bytes": 0,
+        "bytes": 182897284,
+        "directories": 186,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.577824+00:00"
+      },
+      {
+        "path": "experiment_results/elsa-paper-cot-os143-27b-20261111-v1",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 8224,
+        "regular_files": 8224,
+        "symlinks": 0,
+        "regular_file_bytes": 1903716438,
+        "symlink_text_bytes": 0,
+        "bytes": 1903716438,
+        "directories": 847,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.946893+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-143-20261029",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 70,
+        "regular_files": 70,
+        "symlinks": 0,
+        "regular_file_bytes": 14417148,
+        "symlink_text_bytes": 0,
+        "bytes": 14417148,
+        "directories": 6,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.962763+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-143-elsa3-20261029-133235",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 370,
+        "regular_files": 370,
+        "symlinks": 0,
+        "regular_file_bytes": 144640723,
+        "symlink_text_bytes": 0,
+        "bytes": 144640723,
+        "directories": 11,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.983214+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-143-fixed-20261029-123456",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 46,
+        "regular_files": 46,
+        "symlinks": 0,
+        "regular_file_bytes": 8764857,
+        "symlink_text_bytes": 0,
+        "bytes": 8764857,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.988130+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-143-v5-20261030-042116",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 93,
+        "regular_files": 93,
+        "symlinks": 0,
+        "regular_file_bytes": 32203637,
+        "symlink_text_bytes": 0,
+        "bytes": 32203637,
+        "directories": 9,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.995411+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-143-wide-20261029-130333",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 42,
+        "regular_files": 42,
+        "symlinks": 0,
+        "regular_file_bytes": 8131765,
+        "symlink_text_bytes": 0,
+        "bytes": 8131765,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:29.999204+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-protocol-smoke-20261029",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 31,
+        "regular_files": 31,
+        "symlinks": 0,
+        "regular_file_bytes": 325035,
+        "symlink_text_bytes": 0,
+        "bytes": 325035,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.002326+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-protocol-smoke-v2-20261029",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 26,
+        "regular_files": 26,
+        "symlinks": 0,
+        "regular_file_bytes": 276328,
+        "symlink_text_bytes": 0,
+        "bytes": 276328,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.004931+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-protocol-smoke-v3-20261029",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 28,
+        "regular_files": 28,
+        "symlinks": 0,
+        "regular_file_bytes": 301493,
+        "symlink_text_bytes": 0,
+        "bytes": 301493,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.007434+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-protocol-smoke-v4-20261029",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 25,
+        "regular_files": 25,
+        "symlinks": 0,
+        "regular_file_bytes": 277428,
+        "symlink_text_bytes": 0,
+        "bytes": 277428,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.010010+00:00"
+      },
+      {
+        "path": "experiment_results/joint-7b-protocol-smoke-v5-20261029",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 26,
+        "regular_files": 26,
+        "symlinks": 0,
+        "regular_file_bytes": 284014,
+        "symlink_text_bytes": 0,
+        "bytes": 284014,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.013043+00:00"
+      },
+      {
+        "path": "experiment_results/ours-accuracy143-27b-20261109-v2",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 450,
+        "regular_files": 450,
+        "symlinks": 0,
+        "regular_file_bytes": 14756063,
+        "symlink_text_bytes": 0,
+        "bytes": 14756063,
+        "directories": 32,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.024588+00:00"
+      },
+      {
+        "path": "experiment_results/ours-accuracy143-27b-20261109-v3",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 450,
+        "regular_files": 450,
+        "symlinks": 0,
+        "regular_file_bytes": 14759048,
+        "symlink_text_bytes": 0,
+        "bytes": 14759048,
+        "directories": 32,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.037806+00:00"
+      },
+      {
+        "path": "experiment_results/ours-accuracy143-27b-20261109-v4/runs",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 286,
+        "regular_files": 286,
+        "symlinks": 0,
+        "regular_file_bytes": 320152312,
+        "symlink_text_bytes": 0,
+        "bytes": 320152312,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.101349+00:00"
+      },
+      {
+        "path": "experiment_results/ours-compound-provenance-temp1-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 288,
+        "regular_files": 146,
+        "symlinks": 142,
+        "regular_file_bytes": 28756522,
+        "symlink_text_bytes": 18926,
+        "bytes": 28775448,
+        "directories": 15,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.115145+00:00"
+      },
+      {
+        "path": "experiment_results/ours-context-repair2-27b-20261108-v1",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 452,
+        "regular_files": 452,
+        "symlinks": 0,
+        "regular_file_bytes": 14724051,
+        "symlink_text_bytes": 0,
+        "bytes": 14724051,
+        "directories": 32,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.128823+00:00"
+      },
+      {
+        "path": "experiment_results/ours-current143-temp1-20261106",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 342,
+        "regular_files": 342,
+        "symlinks": 0,
+        "regular_file_bytes": 13210265,
+        "symlink_text_bytes": 0,
+        "bytes": 13210265,
+        "directories": 16,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.139852+00:00"
+      },
+      {
+        "path": "experiment_results/ours-current143-temp1-20261106-v2/runs",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 286,
+        "regular_files": 286,
+        "symlinks": 0,
+        "regular_file_bytes": 315783013,
+        "symlink_text_bytes": 0,
+        "bytes": 315783013,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.206547+00:00"
+      },
+      {
+        "path": "experiment_results/ours-development-temp1-20261104",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 183,
+        "regular_files": 183,
+        "symlinks": 0,
+        "regular_file_bytes": 50071264,
+        "symlink_text_bytes": 0,
+        "bytes": 50071264,
+        "directories": 10,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.220781+00:00"
+      },
+      {
+        "path": "experiment_results/ours-development-temp1-20261104-continuation",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 117,
+        "regular_files": 117,
+        "symlinks": 0,
+        "regular_file_bytes": 19869951,
+        "symlink_text_bytes": 0,
+        "bytes": 19869951,
+        "directories": 7,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.227779+00:00"
+      },
+      {
+        "path": "experiment_results/ours-development-temp1-20261104-followup",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 101,
+        "regular_files": 101,
+        "symlinks": 0,
+        "regular_file_bytes": 6855030,
+        "symlink_text_bytes": 0,
+        "bytes": 6855030,
+        "directories": 7,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.233295+00:00"
+      },
+      {
+        "path": "experiment_results/zkp-direct-27b-20261111-v1",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 97,
+        "regular_files": 97,
+        "symlinks": 0,
+        "regular_file_bytes": 7384000,
+        "symlink_text_bytes": 0,
+        "bytes": 7384000,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.238207+00:00"
+      },
+      {
+        "path": "scripts/__pycache__",
+        "reason": "Regenerable Python cache",
+        "files": 24,
+        "regular_files": 24,
+        "symlinks": 0,
+        "regular_file_bytes": 807082,
+        "symlink_text_bytes": 0,
+        "bytes": 807082,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.241178+00:00"
+      },
+      {
+        "path": "tests/__pycache__",
+        "reason": "Regenerable Python cache",
+        "files": 171,
+        "regular_files": 171,
+        "symlinks": 0,
+        "regular_file_bytes": 3517292,
+        "symlink_text_bytes": 0,
+        "bytes": 3517292,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.248012+00:00"
+      },
+      {
+        "path": "work/accuracy130-20261109",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 1088,
+        "regular_files": 1084,
+        "symlinks": 4,
+        "regular_file_bytes": 26691619,
+        "symlink_text_bytes": 292,
+        "bytes": 26691911,
+        "directories": 71,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.277484+00:00"
+      },
+      {
+        "path": "work/accuracy130-results-20261110",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 24,
+        "regular_files": 24,
+        "symlinks": 0,
+        "regular_file_bytes": 1015138,
+        "symlink_text_bytes": 0,
+        "bytes": 1015138,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.282894+00:00"
+      },
+      {
+        "path": "work/context-capacity-20261108",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 329,
+        "regular_files": 329,
+        "symlinks": 0,
+        "regular_file_bytes": 73005011,
+        "symlink_text_bytes": 0,
+        "bytes": 73005011,
+        "directories": 13,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.296035+00:00"
+      },
+      {
+        "path": "work/elsa-method-comparison-after-20261111",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 10,
+        "regular_files": 10,
+        "symlinks": 0,
+        "regular_file_bytes": 27505,
+        "symlink_text_bytes": 0,
+        "bytes": 27505,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.299341+00:00"
+      },
+      {
+        "path": "work/elsa-original-20261111",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 4799,
+        "regular_files": 4799,
+        "symlinks": 0,
+        "regular_file_bytes": 116644859,
+        "symlink_text_bytes": 0,
+        "bytes": 116644859,
+        "directories": 188,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.415516+00:00"
+      },
+      {
+        "path": "work/elsa-paper-cot-20261111",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 1603,
+        "regular_files": 1603,
+        "symlinks": 0,
+        "regular_file_bytes": 849006,
+        "symlink_text_bytes": 0,
+        "bytes": 849006,
+        "directories": 22,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.451101+00:00"
+      },
+      {
+        "path": "work/elsa-static143-20261112",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 13,
+        "regular_files": 13,
+        "symlinks": 0,
+        "regular_file_bytes": 3327519,
+        "symlink_text_bytes": 0,
+        "bytes": 3327519,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.456151+00:00"
+      },
+      {
+        "path": "work/error-analysis-20261103",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 961,
+        "regular_files": 961,
+        "symlinks": 0,
+        "regular_file_bytes": 88607295,
+        "symlink_text_bytes": 0,
+        "bytes": 88607295,
+        "directories": 36,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.482659+00:00"
+      },
+      {
+        "path": "work/failure-continuation-20261114/final-audit",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 321,
+        "regular_files": 321,
+        "symlinks": 0,
+        "regular_file_bytes": 103550178,
+        "symlink_text_bytes": 0,
+        "bytes": 103550178,
+        "directories": 6,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.500375+00:00"
+      },
+      {
+        "path": "work/failure-continuation-20261114/pre-review-v1-audit",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 314,
+        "regular_files": 314,
+        "symlinks": 0,
+        "regular_file_bytes": 90104144,
+        "symlink_text_bytes": 0,
+        "bytes": 90104144,
+        "directories": 6,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.515069+00:00"
+      },
+      {
+        "path": "work/fast-shared-analysis-20261109",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 5,
+        "regular_files": 5,
+        "symlinks": 0,
+        "regular_file_bytes": 278316,
+        "symlink_text_bytes": 0,
+        "bytes": 278316,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.518199+00:00"
+      },
+      {
+        "path": "work/fast-shared-analysis-final-20261109",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 61,
+        "regular_files": 61,
+        "symlinks": 0,
+        "regular_file_bytes": 2827700,
+        "symlink_text_bytes": 0,
+        "bytes": 2827700,
+        "directories": 15,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.522479+00:00"
+      },
+      {
+        "path": "work/fast-shared-full-20261108",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 10,
+        "regular_files": 10,
+        "symlinks": 0,
+        "regular_file_bytes": 31814,
+        "symlink_text_bytes": 0,
+        "bytes": 31814,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.525420+00:00"
+      },
+      {
+        "path": "work/final-analysis-20261103",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 14,
+        "regular_files": 14,
+        "symlinks": 0,
+        "regular_file_bytes": 9895332,
+        "symlink_text_bytes": 0,
+        "bytes": 9895332,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.528856+00:00"
+      },
+      {
+        "path": "work/fixed-state-risk-20261106",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 195,
+        "regular_files": 195,
+        "symlinks": 0,
+        "regular_file_bytes": 2877568,
+        "symlink_text_bytes": 0,
+        "bytes": 2877568,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.535252+00:00"
+      },
+      {
+        "path": "work/full-readiness-20261106",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 26,
+        "regular_files": 26,
+        "symlinks": 0,
+        "regular_file_bytes": 749806,
+        "symlink_text_bytes": 0,
+        "bytes": 749806,
+        "directories": 6,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.539038+00:00"
+      },
+      {
+        "path": "work/full-readiness-20261106-v2",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 42,
+        "regular_files": 42,
+        "symlinks": 0,
+        "regular_file_bytes": 4203123,
+        "symlink_text_bytes": 0,
+        "bytes": 4203123,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.543396+00:00"
+      },
+      {
+        "path": "work/grounded-evidence-v2-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 141,
+        "regular_files": 141,
+        "symlinks": 0,
+        "regular_file_bytes": 1965050,
+        "symlink_text_bytes": 0,
+        "bytes": 1965050,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.549125+00:00"
+      },
+      {
+        "path": "work/guard-bypass-gap-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 46,
+        "regular_files": 46,
+        "symlinks": 0,
+        "regular_file_bytes": 404280,
+        "symlink_text_bytes": 0,
+        "bytes": 404280,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.553047+00:00"
+      },
+      {
+        "path": "work/merge-effect-validation-20261031-130422",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 16,
+        "regular_files": 16,
+        "symlinks": 0,
+        "regular_file_bytes": 548461,
+        "symlink_text_bytes": 0,
+        "bytes": 548461,
+        "directories": 2,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.556396+00:00"
+      },
+      {
+        "path": "work/method-diagnosis-20261112",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 2,
+        "regular_files": 2,
+        "symlinks": 0,
+        "regular_file_bytes": 146938,
+        "symlink_text_bytes": 0,
+        "bytes": 146938,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.559420+00:00"
+      },
+      {
+        "path": "work/method-repair-20261112",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 709,
+        "regular_files": 709,
+        "symlinks": 0,
+        "regular_file_bytes": 12159413,
+        "symlink_text_bytes": 0,
+        "bytes": 12159413,
+        "directories": 40,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.578143+00:00"
+      },
+      {
+        "path": "work/operation-protection-binding-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 40,
+        "regular_files": 40,
+        "symlinks": 0,
+        "regular_file_bytes": 204272,
+        "symlink_text_bytes": 0,
+        "bytes": 204272,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.583196+00:00"
+      },
+      {
+        "path": "work/ordering-repair-20261103",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 749,
+        "regular_files": 746,
+        "symlinks": 3,
+        "regular_file_bytes": 43740207,
+        "symlink_text_bytes": 235,
+        "bytes": 43740442,
+        "directories": 37,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.606122+00:00"
+      },
+      {
+        "path": "work/ours-development-followup-20261104",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 20,
+        "regular_files": 20,
+        "symlinks": 0,
+        "regular_file_bytes": 1216756,
+        "symlink_text_bytes": 0,
+        "bytes": 1216756,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.611548+00:00"
+      },
+      {
+        "path": "work/ours-diagnosis-20261104",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 11,
+        "regular_files": 11,
+        "symlinks": 0,
+        "regular_file_bytes": 295540,
+        "symlink_text_bytes": 0,
+        "bytes": 295540,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.623201+00:00"
+      },
+      {
+        "path": "work/ours-fixes-20261104",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 170,
+        "regular_files": 170,
+        "symlinks": 0,
+        "regular_file_bytes": 2870873,
+        "symlink_text_bytes": 0,
+        "bytes": 2870873,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.629366+00:00"
+      },
+      {
+        "path": "work/ours-innovation143-20261104",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 17,
+        "regular_files": 17,
+        "symlinks": 0,
+        "regular_file_bytes": 428138,
+        "symlink_text_bytes": 0,
+        "bytes": 428138,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.632804+00:00"
+      },
+      {
+        "path": "work/ours-native-authority-20261104",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 38,
+        "regular_files": 38,
+        "symlinks": 0,
+        "regular_file_bytes": 1425563,
+        "symlink_text_bytes": 0,
+        "bytes": 1425563,
+        "directories": 2,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.652611+00:00"
+      },
+      {
+        "path": "work/path-condition-proof-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 42,
+        "regular_files": 42,
+        "symlinks": 0,
+        "regular_file_bytes": 302957,
+        "symlink_text_bytes": 0,
+        "bytes": 302957,
+        "directories": 3,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.656671+00:00"
+      },
+      {
+        "path": "work/precision-fix-27b-20261106",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 310,
+        "regular_files": 310,
+        "symlinks": 0,
+        "regular_file_bytes": 8644006,
+        "symlink_text_bytes": 0,
+        "bytes": 8644006,
+        "directories": 16,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.666396+00:00"
+      },
+      {
+        "path": "work/precision-result-analysis-20261107",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 8,
+        "regular_files": 8,
+        "symlinks": 0,
+        "regular_file_bytes": 136805,
+        "symlink_text_bytes": 0,
+        "bytes": 136805,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.669909+00:00"
+      },
+      {
+        "path": "work/real-coverage-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 45,
+        "regular_files": 45,
+        "symlinks": 0,
+        "regular_file_bytes": 3634386,
+        "symlink_text_bytes": 0,
+        "bytes": 3634386,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.673939+00:00"
+      },
+      {
+        "path": "work/recovery-27b-20261107",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 403,
+        "regular_files": 403,
+        "symlinks": 0,
+        "regular_file_bytes": 7740226,
+        "symlink_text_bytes": 0,
+        "bytes": 7740226,
+        "directories": 35,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.686363+00:00"
+      },
+      {
+        "path": "work/recovery-results-analysis-20261108",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 31,
+        "regular_files": 31,
+        "symlinks": 0,
+        "regular_file_bytes": 1325930,
+        "symlink_text_bytes": 0,
+        "bytes": 1325930,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.720622+00:00"
+      },
+      {
+        "path": "work/report-precision-20261103",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 1120,
+        "regular_files": 1120,
+        "symlinks": 0,
+        "regular_file_bytes": 123590618,
+        "symlink_text_bytes": 0,
+        "bytes": 123590618,
+        "directories": 58,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.762076+00:00"
+      },
+      {
+        "path": "work/return-path-binding-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 33,
+        "regular_files": 33,
+        "symlinks": 0,
+        "regular_file_bytes": 285532,
+        "symlink_text_bytes": 0,
+        "bytes": 285532,
+        "directories": 4,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.768298+00:00"
+      },
+      {
+        "path": "work/small-model-candidates-20261112/train-qwen3b-v2-r1/checkpoint-100",
+        "reason": "Finished training resume checkpoint; deployed adapter retained",
+        "files": 11,
+        "regular_files": 11,
+        "symlinks": 0,
+        "regular_file_bytes": 371165956,
+        "symlink_text_bytes": 0,
+        "bytes": 371165956,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.802889+00:00"
+      },
+      {
+        "path": "work/small-model-candidates-20261112/train-qwen3b-v2-r1/checkpoint-150",
+        "reason": "Finished training resume checkpoint; deployed adapter retained",
+        "files": 11,
+        "regular_files": 11,
+        "symlinks": 0,
+        "regular_file_bytes": 371174966,
+        "symlink_text_bytes": 0,
+        "bytes": 371174966,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.840569+00:00"
+      },
+      {
+        "path": "work/small-model-candidates-20261112/train-qwen3b-v2-r1/checkpoint-189",
+        "reason": "Finished training resume checkpoint; deployed adapter retained",
+        "files": 11,
+        "regular_files": 11,
+        "symlinks": 0,
+        "regular_file_bytes": 371181803,
+        "symlink_text_bytes": 0,
+        "bytes": 371181803,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.877313+00:00"
+      },
+      {
+        "path": "work/smartbugs-arithmetic-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 324,
+        "regular_files": 324,
+        "symlinks": 0,
+        "regular_file_bytes": 10162890,
+        "symlink_text_bytes": 0,
+        "bytes": 10162890,
+        "directories": 15,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.890117+00:00"
+      },
+      {
+        "path": "work/smartbugs-causal-20261102",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 433,
+        "regular_files": 433,
+        "symlinks": 0,
+        "regular_file_bytes": 17605666,
+        "symlink_text_bytes": 0,
+        "bytes": 17605666,
+        "directories": 35,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.908173+00:00"
+      },
+      {
+        "path": "work/smartbugs-decisive-gaps-20261102",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 1159,
+        "regular_files": 1159,
+        "symlinks": 0,
+        "regular_file_bytes": 284440210,
+        "symlink_text_bytes": 0,
+        "bytes": 284440210,
+        "directories": 57,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:30.993111+00:00"
+      },
+      {
+        "path": "work/smartbugs-helpers-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 798,
+        "regular_files": 798,
+        "symlinks": 0,
+        "regular_file_bytes": 24863489,
+        "symlink_text_bytes": 0,
+        "bytes": 24863489,
+        "directories": 54,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.017905+00:00"
+      },
+      {
+        "path": "work/smartbugs-loss-witness-20261102",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 1257,
+        "regular_files": 1257,
+        "symlinks": 0,
+        "regular_file_bytes": 205038014,
+        "symlink_text_bytes": 0,
+        "bytes": 205038014,
+        "directories": 64,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.073553+00:00"
+      },
+      {
+        "path": "work/smartbugs-mechanism-supplements-20261102",
+        "reason": "Retired historical experimental output; active dependencies retained",
+        "files": 903,
+        "regular_files": 903,
+        "symlinks": 0,
+        "regular_file_bytes": 193159824,
+        "symlink_text_bytes": 0,
+        "bytes": 193159824,
+        "directories": 41,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.131051+00:00"
+      },
+      {
+        "path": "work/smartbugs-precision-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 324,
+        "regular_files": 324,
+        "symlinks": 0,
+        "regular_file_bytes": 13689957,
+        "symlink_text_bytes": 0,
+        "bytes": 13689957,
+        "directories": 30,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.152438+00:00"
+      },
+      {
+        "path": "work/smartbugs-protocol-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 277,
+        "regular_files": 277,
+        "symlinks": 0,
+        "regular_file_bytes": 9773680,
+        "symlink_text_bytes": 0,
+        "bytes": 9773680,
+        "directories": 14,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.162434+00:00"
+      },
+      {
+        "path": "work/smartbugs-reentry-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 328,
+        "regular_files": 328,
+        "symlinks": 0,
+        "regular_file_bytes": 10190487,
+        "symlink_text_bytes": 0,
+        "bytes": 10190487,
+        "directories": 15,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.173521+00:00"
+      },
+      {
+        "path": "work/smartbugs-reentry-claims-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 303,
+        "regular_files": 303,
+        "symlinks": 0,
+        "regular_file_bytes": 9883475,
+        "symlink_text_bytes": 0,
+        "bytes": 9883475,
+        "directories": 14,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.185069+00:00"
+      },
+      {
+        "path": "work/smartbugs62-audit-20261103",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 631,
+        "regular_files": 627,
+        "symlinks": 4,
+        "regular_file_bytes": 34171446,
+        "symlink_text_bytes": 155,
+        "bytes": 34171601,
+        "directories": 25,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.202849+00:00"
+      },
+      {
+        "path": "work/source-comparison-20261108T060127Z",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 1,
+        "regular_files": 1,
+        "symlinks": 0,
+        "regular_file_bytes": 1191554,
+        "symlink_text_bytes": 0,
+        "bytes": 1191554,
+        "directories": 1,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.207119+00:00"
+      },
+      {
+        "path": "work/speedup-27b-20261108",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 280,
+        "regular_files": 280,
+        "symlinks": 0,
+        "regular_file_bytes": 18981982,
+        "symlink_text_bytes": 0,
+        "bytes": 18981982,
+        "directories": 24,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.219246+00:00"
+      },
+      {
+        "path": "work/stage1-tool-evidence-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 91,
+        "regular_files": 91,
+        "symlinks": 0,
+        "regular_file_bytes": 26907827,
+        "symlink_text_bytes": 0,
+        "bytes": 26907827,
+        "directories": 21,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.226110+00:00"
+      },
+      {
+        "path": "work/stage2-program-facts-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 87,
+        "regular_files": 87,
+        "symlinks": 0,
+        "regular_file_bytes": 6109945,
+        "symlink_text_bytes": 0,
+        "bytes": 6109945,
+        "directories": 22,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.232796+00:00"
+      },
+      {
+        "path": "work/stage3-candidate-alignment-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 60,
+        "regular_files": 60,
+        "symlinks": 0,
+        "regular_file_bytes": 1160145,
+        "symlink_text_bytes": 0,
+        "bytes": 1160145,
+        "directories": 13,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.237995+00:00"
+      },
+      {
+        "path": "work/stage4-guard-scope-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 552,
+        "regular_files": 552,
+        "symlinks": 0,
+        "regular_file_bytes": 7531631,
+        "symlink_text_bytes": 0,
+        "bytes": 7531631,
+        "directories": 62,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.253289+00:00"
+      },
+      {
+        "path": "work/stage5-library-state-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 455,
+        "regular_files": 455,
+        "symlinks": 0,
+        "regular_file_bytes": 39999603,
+        "symlink_text_bytes": 0,
+        "bytes": 39999603,
+        "directories": 55,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.268486+00:00"
+      },
+      {
+        "path": "work/stage6-evidence-groups-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 105,
+        "regular_files": 105,
+        "symlinks": 0,
+        "regular_file_bytes": 24589241,
+        "symlink_text_bytes": 0,
+        "bytes": 24589241,
+        "directories": 18,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.276857+00:00"
+      },
+      {
+        "path": "work/stage7-decision-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 957,
+        "regular_files": 957,
+        "symlinks": 0,
+        "regular_file_bytes": 55662982,
+        "symlink_text_bytes": 0,
+        "bytes": 55662982,
+        "directories": 194,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.307969+00:00"
+      },
+      {
+        "path": "work/stage7-evidence-loop-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 113,
+        "regular_files": 113,
+        "symlinks": 0,
+        "regular_file_bytes": 5363013,
+        "symlink_text_bytes": 0,
+        "bytes": 5363013,
+        "directories": 22,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.317621+00:00"
+      },
+      {
+        "path": "work/stage7-result-fixes-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 723,
+        "regular_files": 723,
+        "symlinks": 0,
+        "regular_file_bytes": 30079755,
+        "symlink_text_bytes": 0,
+        "bytes": 30079755,
+        "directories": 44,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.339383+00:00"
+      },
+      {
+        "path": "work/stage7-semantics-20261031",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 69,
+        "regular_files": 69,
+        "symlinks": 0,
+        "regular_file_bytes": 866222,
+        "symlink_text_bytes": 0,
+        "bytes": 866222,
+        "directories": 21,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.361939+00:00"
+      },
+      {
+        "path": "work/stage7-staged-reasoning-20261101",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 511,
+        "regular_files": 511,
+        "symlinks": 0,
+        "regular_file_bytes": 27304440,
+        "symlink_text_bytes": 0,
+        "bytes": 27304440,
+        "directories": 23,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.377197+00:00"
+      },
+      {
+        "path": "work/state-guard-counterexamples-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 62,
+        "regular_files": 62,
+        "symlinks": 0,
+        "regular_file_bytes": 1266619,
+        "symlink_text_bytes": 0,
+        "bytes": 1266619,
+        "directories": 6,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.383583+00:00"
+      },
+      {
+        "path": "work/state-guard-versions-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 45,
+        "regular_files": 45,
+        "symlinks": 0,
+        "regular_file_bytes": 688216,
+        "symlink_text_bytes": 0,
+        "bytes": 688216,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.388542+00:00"
+      },
+      {
+        "path": "work/state-initialization-20261106",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 201,
+        "regular_files": 201,
+        "symlinks": 0,
+        "regular_file_bytes": 2998797,
+        "symlink_text_bytes": 0,
+        "bytes": 2998797,
+        "directories": 6,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.396057+00:00"
+      },
+      {
+        "path": "work/top1-continuation-20261108",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 222,
+        "regular_files": 222,
+        "symlinks": 0,
+        "regular_file_bytes": 3631246,
+        "symlink_text_bytes": 0,
+        "bytes": 3631246,
+        "directories": 9,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.404247+00:00"
+      },
+      {
+        "path": "work/validation-cache-20261105",
+        "reason": "Retired historical development/result batch; current dependency audit found no retained use",
+        "files": 43,
+        "regular_files": 43,
+        "symlinks": 0,
+        "regular_file_bytes": 842486,
+        "symlink_text_bytes": 0,
+        "bytes": 842486,
+        "directories": 5,
+        "retirement": "retired_not_replayable",
+        "deleted_at": "2026-11-15T07:09:31.416967+00:00"
+      }
+    ],
+    "deleted_paths": 96,
+    "deleted_files": 42342,
+    "deleted_bytes": 6028412300
+  },
+  "byte_accounting": "Regular file logical lengths plus symlink text lengths; symlink targets are not followed, read, archived or deleted.",
+  "deleted_regular_files": 42189,
+  "deleted_symlinks": 153,
+  "source_code_cleanup": {
+    "record": {
+      "path": "work/repository-cleanup-20261115/code-cleanup.json",
+      "sha256": "c3c96cb3683c7085146aeb5a8cd328561bfda9afa849fccc5c3cf9e5d2109ee4"
+    },
+    "details": {
+      "authorization": "Parent delegated exact user-authorized cleanup scope; no additional deletion scope inferred.",
+      "backup_bytes": 88700,
+      "backup_files": 9,
+      "backup_manifest_path": "/tmp/elsa-cleanup-source-backup-20261115/code-cleanup-source-manifest.json",
+      "backup_manifest_sha256": "344cb8f0b69fbbaf3d835a8f7cd6c505cdd872a3a30aa8b246b1d29e372b18b0",
+      "backup_root": "/tmp/elsa-cleanup-source-backup-20261115",
+      "boundaries": {
+        "README_edited": false,
+        "model_calls": 0,
+        "other_tests_edited": false,
+        "runtime_edited": false,
+        "services_changed": false
+      },
+      "created_at_utc": "2026-11-15T06:50:58.283135+00:00",
+      "deleted_files": [
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/scripts/extend_small_model_ablation.py",
+          "bytes": 21519,
+          "path": "scripts/extend_small_model_ablation.py",
+          "sha256": "a518be3f94df4ba0cd6b4bbbf18e00aef425425fc73d7e1b0cec7d46d51e8fd6"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/superpowers/plans/2026-11-12-small-model-ablation143.md",
+          "bytes": 3007,
+          "path": "docs/superpowers/plans/2026-11-12-small-model-ablation143.md",
+          "sha256": "7d4b21a0941c070b028688058cf0048cfdd7526b2aa1b1fc747c86f134e54bda"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/VERIFICATION.md",
+          "bytes": 5889,
+          "path": "docs/VERIFICATION.md",
+          "sha256": "07c6c25e1b0b9fc4c4707e4df04d3ad07532de33bb4a3d7d382ff4c860f1e453"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/143合约_无成功分类诊断与修复.md",
+          "bytes": 9993,
+          "path": "docs/143合约_无成功分类诊断与修复.md",
+          "sha256": "7edcef2e33f0c63d622503f5372ec28a4768bb7e539c50cae8877afe8aa7439b"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/143-budget-preflight-after-fix.json",
+          "bytes": 23993,
+          "path": "docs/143-budget-preflight-after-fix.json",
+          "sha256": "d6834526c48d3ba6109dc600a5b453407bf002444f763feedf4a9197319c91b2"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/protocol-fix-validation.json",
+          "bytes": 5366,
+          "path": "docs/protocol-fix-validation.json",
+          "sha256": "73d6b755d956b476c2ac43f6796fa603ac74e8df6977d9a3844a5d20d0498403"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/20261030-v5-first17-diagnosis.md",
+          "bytes": 4373,
+          "path": "docs/20261030-v5-first17-diagnosis.md",
+          "sha256": "abd08db4f150e2236bb80aacebb5c3c3ea08967cf5b88678d78be6f9c5c4137a"
+        },
+        {
+          "action": "delete",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/docs/superpowers/plans/2026-10-30-native-context-rerun.md",
+          "bytes": 6727,
+          "path": "docs/superpowers/plans/2026-10-30-native-context-rerun.md",
+          "sha256": "429e380ef90af0ebc928a7f6d405e9ccb8ed21c959cdb4be35512b385a25e30b"
+        }
+      ],
+      "edited_files": [
+        {
+          "action": "remove_continuation_tests_preserve_full_selection",
+          "after_sha256": "21fcaac7abdd08d8120e23c5f018a088c05a846e992816072cb18a95e68c0864",
+          "backup_path": "/tmp/elsa-cleanup-source-backup-20261115/tests/test_small_model_ablation_full.py",
+          "bytes": 7833,
+          "path": "tests/test_small_model_ablation_full.py",
+          "sha256": "acd7638ddd7e090fcba5773c3882ae2f0ac772ce58c1020e149a72af4593a95e"
+        }
+      ],
+      "notes": [
+        "The original FullSelectionTests class and assertions are byte-for-byte preserved.",
+        "Only continuation-specific imports and the FullContinuationTests class were removed from the retained test file.",
+        "README references are owned by the parent cleanup task.",
+        "Backup contains source/docs only, not historical raw experiment results."
+      ],
+      "preserved_full_selection_class_byte_identical": true,
+      "preserved_full_selection_source_sha256": "a5348f73cd42f46a7f63389742d936856fdb125a7a4b0a7aca0d781ceb80d4a1",
+      "remaining_active_extension_references": [],
+      "removed_continuation_test_methods": 7,
+      "schema": "elsa-obsolete-code-cleanup-v1",
+      "status": "completed",
+      "validation": {
+        "backup_hashes_and_deletion_postconditions_verified": true,
+        "command": ".venv-train/bin/python -B -m unittest discover -s tests -p 'test_small_model_ablation*.py' -v",
+        "errors": 0,
+        "exit_code": 0,
+        "failures": 0,
+        "reported_test_duration_seconds": 0.099,
+        "result": "OK",
+        "tests_run": 10
+      }
+    }
+  },
+  "combined_deleted_files": 42350,
+  "combined_deleted_bytes": 6028493167,
+  "historical_summaries": {
+    "path": "work/repository-cleanup-20261115/historical-summary-index.json",
+    "sha256": "ee8f7c8694a5636e86221f15ad3f814a1fd13c01e012adadc4503a8888f5ddec",
+    "count": 330,
+    "bytes": 18386102
+  },
+  "retirement_policy": "Deleted raw results and old freezes are explicitly retired and no longer replayable. Summaries are historical-only. Training checkpoint removal retires resumption; deployed final adapter remains unchanged.",
+  "raw_archive_created": false,
+  "old_freezes_retired_not_replayable": true,
+  "protection_verification": {
+    "before": "work/repository-cleanup-20261115/preservation-before.json",
+    "after": "work/repository-cleanup-20261115/preservation-after.json",
+    "pilot_check_frozen": true,
+    "adapter_hashes_unchanged": true,
+    "previously_present_protected_paths_preserved": true,
+    "optional_preexisting_absent": [
+      "experiment_results/smartbugs143-ordering-repair-14b96k-20261103"
+    ],
+    "protected_hash_inventory_bindings": {
+      "preservation-before.json": {
+        "path": "work/repository-cleanup-20261115/preservation-before.json",
+        "sha256": "de7e971823f31ed5efa98474cbcf590d2474a386143d57abb45bebed117d9f19"
+      },
+      "preservation-after.json": {
+        "path": "work/repository-cleanup-20261115/preservation-after.json",
+        "sha256": "ff15d0dc4bd5a2e544f40ccdfaa1514a1f93c88d1aa27d0b17e3120f3dcb16d7"
+      }
+    },
+    "data_cleanup_verification": {
+      "path": "work/repository-cleanup-20261115/data-cleanup-verification.json",
+      "sha256": "637a91423480c79c688ad8ad2f71b59eed83413f4bd0f6441b4b5f28d957cdfd"
+    },
+    "scope": "Presence preservation for paths observed before cleanup; exact content identity checks apply to the pilot frozen/prepared files and final adapter as bound by preservation-before/after.json. No blanket assertion that optional historical archives exist."
+  },
+  "protected": [
+    "datasets",
+    "tests/fixtures",
+    "ELSA-main",
+    "research_assets",
+    ".models",
+    ".local-runtime",
+    "work/smartbugs-pilot20-20261115",
+    "work/smartbugs-readiness-20261115",
+    "work/error95-evidence-20261114",
+    "work/decidability-reference-20261115",
+    "work/repository-cleanup-20261115",
+    "work/candidate-gap-handling-20261112",
+    "work/small-model-ablation-20261112",
+    "work/small-model-ablation143-20261112",
+    "work/model-switch-14b-20261112",
+    "work/model-switch-27b-20261106",
+    "work/precision-diagnostic-20261106",
+    "work/elsa-rare-20261110",
+    "work/elsa-paper-evaluation-20261103",
+    "work/three-way-20261103",
+    "work/smartbugs-taxonomy-20261031",
+    "work/small-model-candidates-20261112/train-qwen3b-v2-r1/adapter",
+    "experiment_results/joint-7b-143-v6-20261030-084806",
+    "experiment_results/smartbugs143-ordering-repair-14b96k-20261103",
+    "experiment_results/ours-accuracy143-27b-20261109-v4/inputs",
+    "experiment_results/ours-current143-temp1-20261106-v2/inputs"
+  ],
+  "model_calls": 0,
+  "service_changes": 0,
+  "data_cleanup_source_or_test_edits": false,
+  "validation_scope": "All deletion postconditions and summary hashes verified; pilot check_frozen and final adapter identity passed before and after. Root owns full regression suite and independent review.",
+  "metadata_correction_addendum": "work/repository-cleanup-20261115/optional-archive-verification-addendum.json",
+  "code_cleanup_20261116": {
+    "status": "completed",
+    "record_path": "work/code-cleanup-20261116/after.json",
+    "record_sha256": "69f89bcc0c08dfb1c1472ca9653b20c7db65d1656933be4edb4ac3007574c945",
+    "counts": {
+      "modified_source_files": 9,
+      "removed_items": 12,
+      "unused_import_bindings": 9,
+      "unused_computations": 2,
+      "unused_constants": 1,
+      "deleted_whole_files": 0,
+      "source_bytes_removed_net": 234,
+      "source_lines_removed_net": 5
+    },
+    "backup_archive": "work/code-cleanup-20261116/original-files.tar.gz",
+    "backup_sha256": "b9ab80f064f948d0509d64a4507af68de0b8850ce31bb4b23683d72aefa72921",
+    "full_suite_tests": 2011,
+    "full_suite_failures": 0,
+    "full_suite_existing_skips": 3,
+    "historical_cleanup_metadata_preserved": true
+  },
+  "modular_code_cleanup_20261116": {
+    "status": "completed",
+    "completed_at": "2026-11-16T07:17:38.479551+00:00",
+    "authorization": "冗余的都删掉，整理代码，不要一推代码都推到一个文件夹，保持模块化分类",
+    "scope": "Active Python source, grouped command scripts, regression tests, current documentation and regenerable bytecode only. Historical frozen runs, datasets, models and upstream code retained.",
+    "layout": {
+      "mapping": "work/modular-code-20261116/layout.json",
+      "sha256": "65880d972e040128aa29b4e60ce0407eb0d02a99521730a4209e8e2148417315",
+      "production_modules_moved": 100,
+      "production_leaf_groups": 17,
+      "python_scripts_moved": 32,
+      "shell_launchers_moved": 1,
+      "script_groups": 7,
+      "test_support_modules_moved": 178,
+      "test_leaf_groups": 19,
+      "all_old_physical_implementation_paths_removed": true,
+      "moves_are_not_counted_as_deleted_implementations": true,
+      "package_root_python_files": [
+        "__init__.py",
+        "__main__.py",
+        "_compat.py"
+      ]
+    },
+    "deduplication": {
+      "receipt": "work/modular-code-20261116/dedup-receipt.json",
+      "report": "work/modular-code-20261116/dedup-report.md",
+      "shared_modules": [
+        "contract_evidence/common/hashing.py",
+        "contract_evidence/common/trees.py",
+        "contract_evidence/confirmations/_worker.py",
+        "contract_evidence/evidence/protocol/_execution_steps.py",
+        "contract_evidence/runtime/accounting.py"
+      ],
+      "archived_redundant_body_lines": 263,
+      "archived_redundant_body_bytes": 18004,
+      "dead_private_shim": {
+        "name": "_support_ids",
+        "lines": 3,
+        "bytes": 160,
+        "reference_audit": {
+          "files_enumerated": 10691,
+          "remaining_frozen_definitions": [
+            {
+              "path": "work/public-evidence-rl-20261116/terminal-correction-pair/code/contract_evidence/evidence_completion.py",
+              "line": 403
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 375
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 291
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 375
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r9/code/contract_evidence/evidence_completion.py",
+              "line": 403
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r3/code/contract_evidence/evidence_completion.py",
+              "line": 256
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 283
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 291
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 375
+            }
+          ],
+          "parse_errors": [],
+          "active_ast_references": [],
+          "frozen_historical_ast_references": [
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 620
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 625
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 386
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 549
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 554
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r6/code/contract_evidence/evidence_completion.py",
+              "line": 397
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 534
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 539
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 302
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 463
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 468
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r5/code/contract_evidence/evidence_completion.py",
+              "line": 313
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 620
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 625
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 386
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 549
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 554
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r7/code/contract_evidence/evidence_completion.py",
+              "line": 397
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r3/code/contract_evidence/evidence_completion.py",
+              "line": 267
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r3/code/contract_evidence/evidence_completion.py",
+              "line": 426
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r3/code/contract_evidence/evidence_completion.py",
+              "line": 431
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r3/code/contract_evidence/evidence_completion.py",
+              "line": 278
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 526
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 531
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 294
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 455
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 460
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/code/contract_evidence/evidence_completion.py",
+              "line": 305
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 534
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 539
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 302
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 463
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 468
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r4/reviewed-evaluation-v7/code/contract_evidence/evidence_completion.py",
+              "line": 313
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 620
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 625
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 386
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 549
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 554
+            },
+            {
+              "path": "work/public-evidence-rl-20261115/completion-pilot-r8/code/contract_evidence/evidence_completion.py",
+              "line": 397
+            }
+          ],
+          "scope_note": "Frozen historical code definitions/callers remain untouched; active package/scripts/tests/non-frozen work has zero references."
+        }
+      },
+      "net_lines_from_relocated_baseline": -208,
+      "net_bytes_from_relocated_baseline": -14567,
+      "duplicate_script_alias_entries_derived_from_single_mapping": 32,
+      "whole_modularization_source_line_delta": 104,
+      "whole_modularization_source_byte_delta": 19800,
+      "whole_delta_includes_canonical_imports_lazy_compatibility_paths_and_provenance": "Counted separately from actual deduplication; no claim of whole-change net deletion."
+    },
+    "bytecode_cleanup": {
+      "removed_files": 1047,
+      "removed_bytes": 20627178,
+      "removed_directories": 50,
+      "remaining_active_pyc": [],
+      "scope": [
+        "contract_evidence",
+        "scripts",
+        "tests"
+      ]
+    },
+    "compatibility": "Exact lazy module aliases preserve canonical identity, metadata and monkeypatches; current physical script commands use grouped directories. Historical snapshots remain unchanged.",
+    "verification": {
+      "full_suite": {
+        "command": "CUDA_VISIBLE_DEVICES='' HIP_VISIBLE_DEVICES='' PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 .venv-train/bin/python -B -m unittest discover -s tests -t . -q",
+        "tests": 2040,
+        "failures": 0,
+        "errors": 0,
+        "skips": 3,
+        "seconds": 368.352,
+        "exit_code": 0,
+        "log": "work/modular-code-20261116/full-suite.log",
+        "sha256": "098b0a03fd278c2dd3b2eb7d9606d7886891a18d77e2990722097ef3b4685d75"
+      },
+      "original_test_cases_preserved": 2011,
+      "new_test_cases": 29,
+      "cli_help_commands": 29,
+      "shell_syntax_check": "passed",
+      "archived_protocol_comparison_pairs": 16,
+      "fixtures_unchanged": 16,
+      "protected_receipts_unchanged": 9,
+      "frozen_code_files_unchanged": 313,
+      "archive_verified_files": 449,
+      "source_test_tree_sha256": "3fb71b486c8e9b6a41be7dfba8d69fea49c62cab852a71cc43ab3412d738115b",
+      "source_unchanged_during_final_suite_and_review": true,
+      "unused_import_candidates": "Only the existing grpo_loss compatibility re-export; all newly unused bindings removed.",
+      "remaining_exact_function_body_groups_at_least_6_lines": 0
+    },
+    "independent_reviews": {
+      "core": "work/modular-code-20261116/core-review.md",
+      "scripts_tests": "work/modular-code-20261116/scripts-tests-review-final.md",
+      "integrated": "work/modular-code-20261116/integrated-review.md",
+      "result": "PASS; no unresolved Critical or Important findings"
+    },
+    "backup": {
+      "path": "work/modular-code-20261116/original-layout.tar.gz",
+      "sha256": "1a876aeb57d09f0e96b66a4bcb52d480adbb980dcc2b029976fbf4babb434e49",
+      "recoverable_files": 449
+    },
+    "model_experiments_started": 0,
+    "gpu_training_started": 0,
+    "service_changes": 0
+  },
+  "category_shortlist_cleanup_20261118": {
+    "release": "category-shortlist-v1",
+    "archive": "releases/category-shortlist-v1.tar.gz",
+    "archive_sha256": "92e2b29be0d8f248a3bbd2d601b71ef0464c5ffd24e93ad8480620b7397c153a",
+    "results_dir": "work/candidate-positive-recall-20261118/category-shortlist-final",
+    "candidate_sha256": "6d67138303095fe4867fd866faea79fedd7e16d25343373f4ae32dc9c994a7db",
+    "source_python_sha256_before": "0c5f97f9d1107e9bb2f9c291c17c3a1c25f61b94c044217bd3a04a5483c8f09e",
+    "source_python_sha256_after": "0198147b82ec7021b0215b4829a632d3ebfa790515d121fe09bbe16b9f9ff394",
+    "changed_python_files": {
+      "contract_evidence": 23,
+      "scripts": 2,
+      "tests": 45
+    },
+    "net_python_lines": -100,
+    "removed_caches": {
+      "bytecode_files": 597,
+      "bytecode_directories": 42,
+      "pytest_cache_files": 5,
+      "bytes": 11136742
+    },
+    "verification": {
+      "archived_replay_metrics_equal": true,
+      "candidate_bytes_equal": true,
+      "inspect_contracts_matched": 143,
+      "known_labels_covered": 143,
+      "contract_family_pairs": 429,
+      "mean_families": 3.0,
+      "tests_run": 2663,
+      "tests_skipped": 3,
+      "tests_failed": 0
+    }
+  }
+}

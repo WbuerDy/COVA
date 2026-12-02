@@ -1,0 +1,110 @@
+{
+  "additional_title_search": {
+    "both_patterns": [
+      "\\b(?:recipients?|receivers?|beneficiary|addresses|address|calldata|misalignment)\\b",
+      "truncat|padd|decode|length|malform|misalign|packed|short(er)?\\b"
+    ],
+    "case_insensitive": true,
+    "finding_uids": [
+      "finding:d1dcd4196c4e022991499ff7a22fde5458a4dc6d06e8f0c8ba814fee1616d7e8",
+      "finding:06509052fc5aeb1228c874a0ae2fbbc8fc06de734dbb7b37947a790b8188b091",
+      "finding:53cb91d5707d3f9bc92900f5eb153d2d500b01aa71c93f15baed3c2467eab5c4",
+      "finding:68315cc52a7d092f4406fb88712d53ff1d70de74f963fd359ed3d49e5a7986a9"
+    ],
+    "hit_records": 4
+  },
+  "authorities_for_positive": "publisher-evidence.json",
+  "body_search": {
+    "hit_records": 44,
+    "program": "query.py"
+  },
+  "eligible_classic_abi_short_address_cases": 0,
+  "eligible_extended_real_fixed_groups": 1,
+  "eligible_window": [
+    "2026-01-01",
+    "2026-11-21"
+  ],
+  "extended_positive": "EXT-TRON-RECIPIENT-01",
+  "input": {
+    "file": "/tmp/elsa200root/resolved.jsonl",
+    "qualification": "Third-party structured index was used for discovery only. Closed/fixed metadata and dates are not positive ground truth.",
+    "records": 8536,
+    "sha256": "a70b649acb4e80636ac39361fded716e1f25c797724aaa93c46a6f8928c23353"
+  },
+  "non_exhaustive": true,
+  "selected_near_misses": [
+    {
+      "affected_source": "Named ParaswapSwap Solidity contract, private source reference.",
+      "date": [
+        "2026-07-01",
+        "2026-07-31"
+      ],
+      "date_basis": "July 2026 final v3.0 publisher PDF cover, finding PDF p.64 (printed p.63).",
+      "finding": "ParaswapSwap Calldata Length Validation Insuﬃcient",
+      "finding_id": "BRV4-38",
+      "pdf_sha256": "d464d8e36078caf8ef8bec19920f6adbba1c83f417f72d8249236faff4a49ded",
+      "publisher": "Sigma Prime",
+      "reason": "Short data can result in a different intermediate address. Report expressly says the registry / declared output-token matching rejects the transaction; only the error diagnosis is affected. The authors report the length check was fixed at commit 2aac471.",
+      "source_url": "https://github.com/sigp/public-audits/blob/7d9046e092e1e93623164e39df8c552a16f2fe5d/reports/brava/core-auth/Sigma_Prime_Brava_Core_Auth_Changes_Security_Assessment_Report_v3_0.pdf#page=64"
+    },
+    {
+      "affected_source": "VaultUpgradeable, Solidity.",
+      "date": "2026-03-02",
+      "date_basis": "Publisher BlogPosting datePublished.",
+      "finding": "ERC-2771 Context Not Properly Propagated Through UUPS Upgrade Delegatecalls",
+      "finding_id": null,
+      "publisher": "OpenZeppelin",
+      "reason": "Forwarder suffix omission; with the actual setup method, explicit parameters determine roles. The report describes a hypothetical future initializer relying on an unintended identity.",
+      "source_url": "https://www.openzeppelin.com/news/cubewire-audit"
+    },
+    {
+      "affected_source": "CalldataDecoder library and router.",
+      "date": "2026-10-08",
+      "date_basis": "Publisher BlogPosting datePublished.",
+      "finding": "Incorrect Bounds Check in toLengthOffset May Disable Per-Hop Slippage Protection",
+      "finding_id": null,
+      "publisher": "OpenZeppelin",
+      "reason": "A dynamic array of standalone numerical slippage bounds is underfilled. The audited case does not have an under-width recipient or a neighboring amount shifted by its encoding.",
+      "source_url": "https://www.openzeppelin.com/news/uniswap-universal-router-swapproxy-and-periphery-audit"
+    },
+    {
+      "affected_source": "CrossCurveCore.sol and GUID helper.",
+      "date": [
+        "2026-04-08",
+        "2026-04-08"
+      ],
+      "date_basis": "Archive report issue date; immutable issuer PDF identifies XCRV1-3.",
+      "finding": "GUID Collision for Non-EVM Senders",
+      "finding_id": "XCRV1-3",
+      "publisher": "Hexens",
+      "reason": "An intact 32-byte non-EVM identifier loses its high bytes during conversion. This is an over-width conversion fed by a full valid identifier.",
+      "source_url": "https://github.com/Hexens/Smart-Contract-Review-Public-Reports/blob/84e78849628ca0d9114b66bf886ae11d9e0f8a50/hexens-crosscurve-mar-26%28Final%29.pdf"
+    },
+    {
+      "affected_source": "Relayer TypeScript utility.",
+      "date": [
+        "2026-03-20",
+        "2026-03-20"
+      ],
+      "date_basis": "Archive report issue date and Halborn final remediation entry HAL-59.",
+      "finding": "Casper address/hash normalization lacks strict length validation (Relayer)",
+      "finding_id": "HAL-59",
+      "publisher": "Halborn",
+      "reason": "Missing validation affects off-chain database/API normalization; the reviewed item has no on-chain Solidity recipient decoding.",
+      "source_url": "https://www.halborn.com/audits/casper-association/cspr--evm-bridge-00390b"
+    },
+    {
+      "affected_source": "CrossChainReceiver Solidity.",
+      "date": [
+        "2026-01-01",
+        "2026-01-31"
+      ],
+      "date_basis": "Publisher archive lists issue month only.",
+      "finding": "Off-by-4 length coupling between _hashMultiCall and metaTx calldata forwarding",
+      "finding_id": "Issue_03",
+      "publisher": "BailSec",
+      "reason": "Publisher explicitly states argument content at the observable call is correct; the in-memory length bookkeeping does not alter an address or amount.",
+      "source_url": "https://github.com/bailsec/BailSec/blob/7c2a162e5452082f79f57904ba1c63c0114d25c6/Bailsec%20-%200x%20-%20CrossChainReceiver%20%28Update%29%20-%20Final%20Report.pdf"
+    }
+  ]
+}

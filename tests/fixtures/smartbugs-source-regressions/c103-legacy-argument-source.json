@@ -1,0 +1,1197 @@
+{
+  "compiler_ast": {
+    "ast": {
+      "children": [
+        {
+          "attributes": {
+            "literals": [
+              "solidity",
+              "^",
+              "0.4",
+              ".0"
+            ]
+          },
+          "id": 1,
+          "name": "PragmaDirective",
+          "src": "6:23:1"
+        },
+        {
+          "attributes": {
+            "fullyImplemented": true,
+            "isLibrary": false,
+            "linearizedBaseContracts": [
+              84
+            ],
+            "name": "lottopollo"
+          },
+          "children": [
+            {
+              "attributes": {
+                "name": "leader",
+                "type": "address"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "name": "address"
+                  },
+                  "id": 2,
+                  "name": "ElementaryTypeName",
+                  "src": "54:7:1"
+                }
+              ],
+              "id": 3,
+              "name": "VariableDeclaration",
+              "src": "54:14:1"
+            },
+            {
+              "attributes": {
+                "name": "timestamp",
+                "type": "uint256"
+              },
+              "children": [
+                {
+                  "attributes": {
+                    "name": "uint"
+                  },
+                  "id": 4,
+                  "name": "ElementaryTypeName",
+                  "src": "72:4:1"
+                }
+              ],
+              "id": 5,
+              "name": "VariableDeclaration",
+              "src": "72:17:1"
+            },
+            {
+              "attributes": {
+                "constant": false,
+                "name": "payOut",
+                "payable": false,
+                "visibility": "internal"
+              },
+              "children": [
+                {
+                  "children": [
+                    {
+                      "attributes": {
+                        "name": "rand",
+                        "type": "uint256"
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "name": "uint"
+                          },
+                          "id": 6,
+                          "name": "ElementaryTypeName",
+                          "src": "109:4:1"
+                        }
+                      ],
+                      "id": 7,
+                      "name": "VariableDeclaration",
+                      "src": "109:9:1"
+                    }
+                  ],
+                  "id": 8,
+                  "name": "ParameterList",
+                  "src": "108:11:1"
+                },
+                {
+                  "children": [],
+                  "id": 9,
+                  "name": "ParameterList",
+                  "src": "129:0:1"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "attributes": {
+                            "operator": "&&",
+                            "type": "bool"
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "operator": ">",
+                                "type": "bool"
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "type": "uint256",
+                                    "value": "rand"
+                                  },
+                                  "id": 10,
+                                  "name": "Identifier",
+                                  "src": "141:4:1"
+                                },
+                                {
+                                  "attributes": {
+                                    "hexvalue": "30",
+                                    "subdenomination": null,
+                                    "token": null,
+                                    "type": "int_const 0",
+                                    "value": "0"
+                                  },
+                                  "id": 11,
+                                  "name": "Literal",
+                                  "src": "147:1:1"
+                                }
+                              ],
+                              "id": 12,
+                              "name": "BinaryOperation",
+                              "src": "141:7:1"
+                            },
+                            {
+                              "attributes": {
+                                "operator": ">",
+                                "type": "bool"
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "operator": "-",
+                                    "type": "uint256"
+                                  },
+                                  "children": [
+                                    {
+                                      "attributes": {
+                                        "type": "uint256",
+                                        "value": "now"
+                                      },
+                                      "id": 13,
+                                      "name": "Identifier",
+                                      "src": "152:3:1"
+                                    },
+                                    {
+                                      "attributes": {
+                                        "type": "uint256",
+                                        "value": "rand"
+                                      },
+                                      "id": 14,
+                                      "name": "Identifier",
+                                      "src": "158:4:1"
+                                    }
+                                  ],
+                                  "id": 15,
+                                  "name": "BinaryOperation",
+                                  "src": "152:10:1"
+                                },
+                                {
+                                  "attributes": {
+                                    "hexvalue": "3234",
+                                    "subdenomination": "hours",
+                                    "token": null,
+                                    "type": "int_const 86400",
+                                    "value": "24"
+                                  },
+                                  "id": 16,
+                                  "name": "Literal",
+                                  "src": "165:8:1"
+                                }
+                              ],
+                              "id": 17,
+                              "name": "BinaryOperation",
+                              "src": "152:21:1"
+                            }
+                          ],
+                          "id": 18,
+                          "name": "BinaryOperation",
+                          "src": "141:32:1"
+                        },
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "type": "bool",
+                                    "type_conversion": false
+                                  },
+                                  "children": [
+                                    {
+                                      "attributes": {
+                                        "member_name": "send",
+                                        "type": "function (uint256) returns (bool)"
+                                      },
+                                      "children": [
+                                        {
+                                          "attributes": {
+                                            "member_name": "sender",
+                                            "type": "address"
+                                          },
+                                          "children": [
+                                            {
+                                              "attributes": {
+                                                "type": "msg",
+                                                "value": "msg"
+                                              },
+                                              "id": 19,
+                                              "name": "Identifier",
+                                              "src": "184:3:1"
+                                            }
+                                          ],
+                                          "id": 22,
+                                          "name": "MemberAccess",
+                                          "src": "184:10:1"
+                                        }
+                                      ],
+                                      "id": 23,
+                                      "name": "MemberAccess",
+                                      "src": "184:15:1"
+                                    },
+                                    {
+                                      "attributes": {
+                                        "member_name": "value",
+                                        "type": "uint256"
+                                      },
+                                      "children": [
+                                        {
+                                          "attributes": {
+                                            "type": "msg",
+                                            "value": "msg"
+                                          },
+                                          "id": 24,
+                                          "name": "Identifier",
+                                          "src": "201:3:1"
+                                        }
+                                      ],
+                                      "id": 25,
+                                      "name": "MemberAccess",
+                                      "src": "201:9:1"
+                                    }
+                                  ],
+                                  "id": 26,
+                                  "name": "FunctionCall",
+                                  "src": "184:28:1"
+                                }
+                              ],
+                              "id": 27,
+                              "name": "ExpressionStatement",
+                              "src": "184:28:1"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "operator": ">",
+                                    "type": "bool"
+                                  },
+                                  "children": [
+                                    {
+                                      "attributes": {
+                                        "member_name": "balance",
+                                        "type": "uint256"
+                                      },
+                                      "children": [
+                                        {
+                                          "attributes": {
+                                            "type": "contract lottopollo",
+                                            "value": "this"
+                                          },
+                                          "id": 28,
+                                          "name": "Identifier",
+                                          "src": "226:4:1"
+                                        }
+                                      ],
+                                      "id": 29,
+                                      "name": "MemberAccess",
+                                      "src": "226:12:1"
+                                    },
+                                    {
+                                      "attributes": {
+                                        "hexvalue": "30",
+                                        "subdenomination": null,
+                                        "token": null,
+                                        "type": "int_const 0",
+                                        "value": "0"
+                                      },
+                                      "id": 30,
+                                      "name": "Literal",
+                                      "src": "241:1:1"
+                                    }
+                                  ],
+                                  "id": 31,
+                                  "name": "BinaryOperation",
+                                  "src": "226:16:1"
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "children": [
+                                        {
+                                          "attributes": {
+                                            "type": "bool",
+                                            "type_conversion": false
+                                          },
+                                          "children": [
+                                            {
+                                              "attributes": {
+                                                "member_name": "send",
+                                                "type": "function (uint256) returns (bool)"
+                                              },
+                                              "children": [
+                                                {
+                                                  "attributes": {
+                                                    "type": "address",
+                                                    "value": "leader"
+                                                  },
+                                                  "id": 32,
+                                                  "name": "Identifier",
+                                                  "src": "255:6:1"
+                                                }
+                                              ],
+                                              "id": 34,
+                                              "name": "MemberAccess",
+                                              "src": "255:11:1"
+                                            },
+                                            {
+                                              "attributes": {
+                                                "member_name": "balance",
+                                                "type": "uint256"
+                                              },
+                                              "children": [
+                                                {
+                                                  "attributes": {
+                                                    "type": "contract lottopollo",
+                                                    "value": "this"
+                                                  },
+                                                  "id": 35,
+                                                  "name": "Identifier",
+                                                  "src": "268:4:1"
+                                                }
+                                              ],
+                                              "id": 36,
+                                              "name": "MemberAccess",
+                                              "src": "268:12:1"
+                                            }
+                                          ],
+                                          "id": 37,
+                                          "name": "FunctionCall",
+                                          "src": "255:27:1"
+                                        }
+                                      ],
+                                      "id": 38,
+                                      "name": "ExpressionStatement",
+                                      "src": "255:27:1"
+                                    }
+                                  ],
+                                  "id": 39,
+                                  "name": "Block",
+                                  "src": "245:46:1"
+                                }
+                              ],
+                              "id": 40,
+                              "name": "IfStatement",
+                              "src": "221:70:1"
+                            }
+                          ],
+                          "id": 41,
+                          "name": "Block",
+                          "src": "176:121:1"
+                        },
+                        {
+                          "children": [
+                            {
+                              "attributes": {
+                                "operator": ">=",
+                                "type": "bool"
+                              },
+                              "children": [
+                                {
+                                  "attributes": {
+                                    "member_name": "value",
+                                    "type": "uint256"
+                                  },
+                                  "children": [
+                                    {
+                                      "attributes": {
+                                        "type": "msg",
+                                        "value": "msg"
+                                      },
+                                      "id": 42,
+                                      "name": "Identifier",
+                                      "src": "312:3:1"
+                                    }
+                                  ],
+                                  "id": 43,
+                                  "name": "MemberAccess",
+                                  "src": "312:9:1"
+                                },
+                                {
+                                  "attributes": {
+                                    "hexvalue": "31",
+                                    "subdenomination": "ether",
+                                    "token": null,
+                                    "type": "int_const 1000000000000000000",
+                                    "value": "1"
+                                  },
+                                  "id": 44,
+                                  "name": "Literal",
+                                  "src": "325:7:1"
+                                }
+                              ],
+                              "id": 45,
+                              "name": "BinaryOperation",
+                              "src": "312:20:1"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "children": [
+                                    {
+                                      "attributes": {
+                                        "operator": "=",
+                                        "type": "address"
+                                      },
+                                      "children": [
+                                        {
+                                          "attributes": {
+                                            "type": "address",
+                                            "value": "leader"
+                                          },
+                                          "id": 46,
+                                          "name": "Identifier",
+                                          "src": "343:6:1"
+                                        },
+                                        {
+                                          "attributes": {
+                                            "member_name": "sender",
+                                            "type": "address"
+                                          },
+                                          "children": [
+                                            {
+                                              "attributes": {
+                                                "type": "msg",
+                                                "value": "msg"
+                                              },
+                                              "id": 47,
+                                              "name": "Identifier",
+                                              "src": "352:3:1"
+                                            }
+                                          ],
+                                          "id": 48,
+                                          "name": "MemberAccess",
+                                          "src": "352:10:1"
+                                        }
+                                      ],
+                                      "id": 49,
+                                      "name": "Assignment",
+                                      "src": "343:19:1"
+                                    }
+                                  ],
+                                  "id": 50,
+                                  "name": "ExpressionStatement",
+                                  "src": "343:19:1"
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "attributes": {
+                                        "operator": "=",
+                                        "type": "uint256"
+                                      },
+                                      "children": [
+                                        {
+                                          "attributes": {
+                                            "type": "uint256",
+                                            "value": "timestamp"
+                                          },
+                                          "id": 51,
+                                          "name": "Identifier",
+                                          "src": "370:9:1"
+                                        },
+                                        {
+                                          "attributes": {
+                                            "type": "uint256",
+                                            "value": "rand"
+                                          },
+                                          "id": 52,
+                                          "name": "Identifier",
+                                          "src": "382:4:1"
+                                        }
+                                      ],
+                                      "id": 53,
+                                      "name": "Assignment",
+                                      "src": "370:16:1"
+                                    }
+                                  ],
+                                  "id": 54,
+                                  "name": "ExpressionStatement",
+                                  "src": "370:16:1"
+                                }
+                              ],
+                              "id": 55,
+                              "name": "Block",
+                              "src": "335:58:1"
+                            }
+                          ],
+                          "id": 56,
+                          "name": "IfStatement",
+                          "src": "307:86:1"
+                        }
+                      ],
+                      "id": 57,
+                      "name": "IfStatement",
+                      "src": "136:257:1"
+                    }
+                  ],
+                  "id": 58,
+                  "name": "Block",
+                  "src": "129:268:1"
+                }
+              ],
+              "id": 59,
+              "name": "FunctionDefinition",
+              "src": "93:304:1"
+            },
+            {
+              "attributes": {
+                "constant": true,
+                "name": "randomGen",
+                "payable": false,
+                "visibility": "public"
+              },
+              "children": [
+                {
+                  "children": [],
+                  "id": 60,
+                  "name": "ParameterList",
+                  "src": "418:2:1"
+                },
+                {
+                  "children": [
+                    {
+                      "attributes": {
+                        "name": "randomNumber",
+                        "type": "uint256"
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "name": "uint"
+                          },
+                          "id": 61,
+                          "name": "ElementaryTypeName",
+                          "src": "439:4:1"
+                        }
+                      ],
+                      "id": 62,
+                      "name": "VariableDeclaration",
+                      "src": "439:17:1"
+                    }
+                  ],
+                  "id": 63,
+                  "name": "ParameterList",
+                  "src": "438:19:1"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "attributes": {
+                            "member_name": "timestamp",
+                            "type": "uint256"
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "type": "block",
+                                "value": "block"
+                              },
+                              "id": 64,
+                              "name": "Identifier",
+                              "src": "474:5:1"
+                            }
+                          ],
+                          "id": 65,
+                          "name": "MemberAccess",
+                          "src": "474:15:1"
+                        }
+                      ],
+                      "id": 66,
+                      "name": "Return",
+                      "src": "467:22:1"
+                    }
+                  ],
+                  "id": 67,
+                  "name": "Block",
+                  "src": "458:38:1"
+                }
+              ],
+              "id": 68,
+              "name": "FunctionDefinition",
+              "src": "400:96:1"
+            },
+            {
+              "attributes": {
+                "constant": false,
+                "name": "draw",
+                "payable": false,
+                "visibility": "public"
+              },
+              "children": [
+                {
+                  "children": [
+                    {
+                      "attributes": {
+                        "name": "seed",
+                        "type": "uint256"
+                      },
+                      "children": [
+                        {
+                          "attributes": {
+                            "name": "uint"
+                          },
+                          "id": 69,
+                          "name": "ElementaryTypeName",
+                          "src": "513:4:1"
+                        }
+                      ],
+                      "id": 70,
+                      "name": "VariableDeclaration",
+                      "src": "513:9:1"
+                    }
+                  ],
+                  "id": 71,
+                  "name": "ParameterList",
+                  "src": "512:11:1"
+                },
+                {
+                  "children": [],
+                  "id": 72,
+                  "name": "ParameterList",
+                  "src": "523:0:1"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "attributes": {
+                            "name": "randomNumber",
+                            "type": "uint256"
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "name": "uint"
+                              },
+                              "id": 73,
+                              "name": "ElementaryTypeName",
+                              "src": "529:4:1"
+                            }
+                          ],
+                          "id": 74,
+                          "name": "VariableDeclaration",
+                          "src": "529:17:1"
+                        },
+                        {
+                          "attributes": {
+                            "type": "uint256",
+                            "type_conversion": false
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "type": "function () constant returns (uint256)",
+                                "value": "randomGen"
+                              },
+                              "id": 75,
+                              "name": "Identifier",
+                              "src": "547:9:1"
+                            }
+                          ],
+                          "id": 76,
+                          "name": "FunctionCall",
+                          "src": "547:11:1"
+                        }
+                      ],
+                      "id": 77,
+                      "name": "VariableDeclarationStatement",
+                      "src": "529:29:1"
+                    },
+                    {
+                      "children": [
+                        {
+                          "attributes": {
+                            "type": "tuple()",
+                            "type_conversion": false
+                          },
+                          "children": [
+                            {
+                              "attributes": {
+                                "type": "function (uint256)",
+                                "value": "payOut"
+                              },
+                              "id": 78,
+                              "name": "Identifier",
+                              "src": "564:6:1"
+                            },
+                            {
+                              "attributes": {
+                                "type": "uint256",
+                                "value": "randomNumber"
+                              },
+                              "id": 79,
+                              "name": "Identifier",
+                              "src": "571:12:1"
+                            }
+                          ],
+                          "id": 80,
+                          "name": "FunctionCall",
+                          "src": "564:20:1"
+                        }
+                      ],
+                      "id": 81,
+                      "name": "ExpressionStatement",
+                      "src": "564:20:1"
+                    }
+                  ],
+                  "id": 82,
+                  "name": "Block",
+                  "src": "523:66:1"
+                }
+              ],
+              "id": 83,
+              "name": "FunctionDefinition",
+              "src": "499:90:1"
+            }
+          ],
+          "id": 84,
+          "name": "ContractDefinition",
+          "src": "30:561:1"
+        }
+      ],
+      "name": "SourceUnit"
+    },
+    "format": "full-solc-combined-json-ast",
+    "provenance": {
+      "collector_sha256": "0d3cc61e55f0305da6275d1d60138365d6ef37a99c642f0a21b99a7dd5571cfb",
+      "compiler": {
+        "bytes": 13832192,
+        "path": "/data/d2026dy/Workspaces/ELSA/.venv-elsa/.solc-select/artifacts/solc-0.4.9/solc-0.4.9",
+        "sha256": "71da154585e0c9048445b39b3662b421d20814cc68482b6b072aae2e541a4c74",
+        "version": "0.4.9"
+      },
+      "created_utc": "2026-10-25T06:21:01.552222+00:00",
+      "executed_collector": {
+        "bytes": 20263,
+        "path": "/data/d2026dy/Workspaces/ELSA/experiment_results/evidence-fusion-qwen27b-143-20261025/static/collector.executed.py",
+        "sha256": "0d3cc61e55f0305da6275d1d60138365d6ef37a99c642f0a21b99a7dd5571cfb"
+      },
+      "execution": {
+        "command": [
+          "/data/d2026dy/Workspaces/ELSA/.venv-elsa/.solc-select/artifacts/solc-0.4.9/solc-0.4.9",
+          "--combined-json",
+          "ast",
+          "c103.sol"
+        ],
+        "cwd": "/data/d2026dy/Workspaces/ELSA/experiment_results/evidence-fusion-qwen27b-143-20261025/static/c103",
+        "elapsed_seconds": 0.008,
+        "external_timeout": false,
+        "raw_files": [
+          {
+            "bytes": 8186,
+            "path": "/data/d2026dy/Workspaces/ELSA/experiment_results/evidence-fusion-qwen27b-143-20261025/static/c103/raw/ast.stdout",
+            "sha256": "01be0026ccc84567ea7de05254218a1791fb0f81cd3dca7afc4a7018217316be"
+          },
+          {
+            "bytes": 276,
+            "path": "/data/d2026dy/Workspaces/ELSA/experiment_results/evidence-fusion-qwen27b-143-20261025/static/c103/raw/ast.stderr",
+            "sha256": "973880636504eee907ad7b12f74811aa3778e26fc15ace2d4a5feeb1fe67b96f"
+          }
+        ],
+        "returncode": 0,
+        "wall_timeout_seconds": 20
+      },
+      "input_source": {
+        "bytes": 591,
+        "path": "/data/d2026dy/Workspaces/ELSA/experiment_results/evidence-fusion-qwen27b-143-20261025/static/c103/c103.sol",
+        "sha256": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018"
+      },
+      "original_source_sha256": "e8a01542ffe13c206f1514a8f0a70d80788f6f22399175ef2d975c5610dcc331",
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "tool_version": "0.4.9"
+    },
+    "sample_id": "c103",
+    "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+    "status": "ok"
+  },
+  "evidence": [
+    {
+      "category": "SWC-105",
+      "description": "lottopollo.payOut(uint256) (c103.sol#11-24) sends eth to arbitrary user\n\tDangerous calls:\n\t- leader.send(this.balance) (c103.sol#17)\n",
+      "detector": "arbitrary-send-eth",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:bd756de53f421daca837cdd929d98c8f7ee53308e70da2856bc837c99602e012",
+      "lines": [
+        17
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "SWC-104",
+      "description": "lottopollo.payOut(uint256) (c103.sol#11-24) ignores return value by msg.sender.send(msg.value) (c103.sol#14)\n",
+      "detector": "unchecked-send",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:1f48a94e8ed69b764709bca7bc03d6373dc7ced44c60fce9a358171090b75dd7",
+      "lines": [
+        14
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "SWC-104",
+      "description": "lottopollo.payOut(uint256) (c103.sol#11-24) ignores return value by leader.send(this.balance) (c103.sol#17)\n",
+      "detector": "unchecked-send",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:a6c218b331426cd7ca78ddae9ce0d2e68eb7333bc181253193981e92240ba2b9",
+      "lines": [
+        17
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "SWC-116",
+      "description": "lottopollo.payOut(uint256) (c103.sol#11-24) uses timestamp for comparisons\n\tDangerous comparisons:\n\t- rand > 0 && now - rand > 86400 (c103.sol#13)\n",
+      "detector": "timestamp",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:8b380661b426224fc068c871f92bf34c2e5c075fa269e156095ac64449c26c95",
+      "lines": [
+        13
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "unknown",
+      "description": "solc-0.4.26 is an outdated solc version. Use a more recent version (at least 0.8.0), if possible.\n",
+      "detector": "solc-version",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:c7d638b1e771d6abd47c965e1dc1d602dca6481f45f5718f0f579b9cf306ec28",
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "unknown",
+      "description": "Version constraint ^0.4.0 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)\n\t- DirtyBytesArrayToStorage\n\t- KeccakCaching\n\t- EmptyByteArrayCopy\n\t- DynamicArrayCleanup\n\t- TupleAssignmentMultiStackSlotComponents\n\t- MemoryArrayCreationOverflow\n\t- privateCanBeOverridden\n\t- IncorrectEventSignatureInLibraries_0.4.x\n\t- ExpExponentCleanup\n\t- NestedArrayFunctionCallDecoder\n\t- ZeroFunctionSelector\n\t- DelegateCallReturnValue\n\t- ECRecoverMalformedInput\n\t- SkipEmptyStringLiteral\n\t- ConstantOptimizerSubtraction\n\t- IdentityPrecompileReturnIgnored\n\t- HighOrderByteCleanStorage\n\t- OptimizerStaleKnowledgeAboutSHA3\n\t- LibrariesNotCallableFromPayableFunctions.\nIt is used by:\n\t- ^0.4.0 (c103.sol#7)\n",
+      "detector": "solc-version",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:efc69915d918ca506a63ddadf0515fa41fc5f162cfc80dc4c06b31861c77c9f9",
+      "lines": [
+        7
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "unknown",
+      "description": "Contract lottopollo (c103.sol#8-34) is not in CapWords\n",
+      "detector": "naming-convention",
+      "file": "c103.sol",
+      "id": "c103:rerun:slither:79234efe0af9f4ec5b7b011cc876aaa0e3160ca0bce275d97c893ec7536731c8",
+      "lines": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "slither",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:slither"
+    },
+    {
+      "category": "SWC-116",
+      "description": "A control flow decision is made based on The block.timestamp environment variable.\nThe block.timestamp environment variable is used to determine a control flow decision. Note that the values of variables like coinbase, gaslimit, block number and timestamp are predictable and can be manipulated by a malicious miner. Also keep in mind that attackers know hashes of earlier blocks. Don't use any of those environment variables as sources of randomness and be aware that use of these variables introduces a certain level of trust into miners.",
+      "file": "c103.sol",
+      "function": "draw(uint256)",
+      "id": "c103:rerun:mythril:1",
+      "lines": [
+        13
+      ],
+      "quotes": [
+        "rand> 0 && now - rand > 24 hours"
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "mythril",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:mythril"
+    },
+    {
+      "category": "SWC-116",
+      "description": "A control flow decision is made based on The block.timestamp environment variable.\nThe block.timestamp environment variable is used to determine a control flow decision. Note that the values of variables like coinbase, gaslimit, block number and timestamp are predictable and can be manipulated by a malicious miner. Also keep in mind that attackers know hashes of earlier blocks. Don't use any of those environment variables as sources of randomness and be aware that use of these variables introduces a certain level of trust into miners.",
+      "file": "c103.sol",
+      "function": "draw(uint256)",
+      "id": "c103:rerun:mythril:2",
+      "lines": [
+        13
+      ],
+      "quotes": [
+        "if ( rand> 0 && now - rand > 24 hours ) {\n      msg.sender.send( msg.value );\n\n      if ( this.balance > 0 ) {\n        leader.send( this.balance );\n      }\n    }\n    else if ( msg.value >= 1 ether ) {\n      leader = msg.sender;\n      timestamp = rand;\n    }"
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "mythril",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:mythril"
+    },
+    {
+      "category": "unknown",
+      "description": "functionrandomGen()constantreturns(uintrandomNumber){returnblock.timestamp;}",
+      "detector": "SOLIDITY_DEPRECATED_CONSTRUCTIONS",
+      "file": "c103.sol",
+      "id": "c103:rerun:smartcheck:1",
+      "lines": [
+        25
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "smartcheck",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:smartcheck"
+    },
+    {
+      "category": "unknown",
+      "description": "^",
+      "detector": "SOLIDITY_PRAGMAS_VERSION",
+      "file": "c103.sol",
+      "id": "c103:rerun:smartcheck:2",
+      "lines": [
+        7
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "smartcheck",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:smartcheck"
+    },
+    {
+      "category": "unknown",
+      "description": "functionrandomGen()constantreturns(uintrandomNumber){returnblock.timestamp;}",
+      "detector": "SOLIDITY_VISIBILITY",
+      "file": "c103.sol",
+      "id": "c103:rerun:smartcheck:3",
+      "lines": [
+        25
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "smartcheck",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:smartcheck"
+    },
+    {
+      "category": "unknown",
+      "description": "functiondraw(uintseed){uintrandomNumber=randomGen();payOut(randomNumber);}",
+      "detector": "SOLIDITY_VISIBILITY",
+      "file": "c103.sol",
+      "id": "c103:rerun:smartcheck:4",
+      "lines": [
+        29
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "smartcheck",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:smartcheck"
+    },
+    {
+      "category": "unknown",
+      "description": "addressleader;",
+      "detector": "SOLIDITY_VISIBILITY",
+      "file": "c103.sol",
+      "id": "c103:rerun:smartcheck:5",
+      "lines": [
+        9
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "smartcheck",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:smartcheck"
+    },
+    {
+      "category": "unknown",
+      "description": "uinttimestamp;",
+      "detector": "SOLIDITY_VISIBILITY",
+      "file": "c103.sol",
+      "id": "c103:rerun:smartcheck:6",
+      "lines": [
+        10
+      ],
+      "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+      "source": "smartcheck",
+      "status": "ok",
+      "tool_run_id": "c103:rerun:smartcheck"
+    }
+  ],
+  "filename": "c103.sol",
+  "id": "c103",
+  "snapshot_id": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018",
+  "source": "\n\n\n\n\n\npragma solidity ^0.4.0;\ncontract lottopollo {\n  address leader;\n  uint    timestamp;\n  function payOut(uint rand) internal {\n\n    if ( rand> 0 && now - rand > 24 hours ) {\n      msg.sender.send( msg.value );\n\n      if ( this.balance > 0 ) {\n        leader.send( this.balance );\n      }\n    }\n    else if ( msg.value >= 1 ether ) {\n      leader = msg.sender;\n      timestamp = rand;\n    }\n  }\n  function randomGen() constant returns (uint randomNumber) {\n\n      return block.timestamp;\n    }\n  function draw(uint seed){\n    uint randomNumber=randomGen();\n    payOut(randomNumber);\n  }\n}",
+  "static_collection": {
+    "compiler": "/data/d2026dy/Workspaces/ELSA/.local-runtime/solcx/solc-v0.4.26",
+    "historical_reports": "/data/d2026dy/Workspaces/ELSA/experiment_results/static143-elsa-20261029T132301Z/samples/c103/historical.json",
+    "schema": "elsa-three-analyzer-rerun-v1",
+    "source_sha256": "af4ae5daaab6c838170d7f972af69b25c1ba3fea0cb3363393a3f14e4ef58018"
+  },
+  "tool_runs": [
+    {
+      "archive": "/data/d2026dy/Workspaces/ELSA/experiment_results/static143-elsa-20261029T132301Z/samples/c103/slither",
+      "argv": [
+        "/data/d2026dy/Workspaces/ELSA/.venv-elsa/bin/slither",
+        "/tmp/elsa-analyzers-oxky88rh/c103.sol",
+        "--solc",
+        "/data/d2026dy/Workspaces/ELSA/.local-runtime/solcx/solc-v0.4.26",
+        "--json",
+        "-",
+        "--disable-color",
+        "--fail-none"
+      ],
+      "compiler": "/data/d2026dy/Workspaces/ELSA/.local-runtime/solcx/solc-v0.4.26",
+      "diagnostics": [],
+      "elapsed_seconds": 0.5152093649376184,
+      "executed": true,
+      "finished_at": "2026-10-29T13:52:43.833506+00:00",
+      "format": "slither",
+      "id": "c103:rerun:slither",
+      "returncode": 0,
+      "scope": {
+        "files": [
+          "c103.sol"
+        ]
+      },
+      "started_at": "2026-10-29T13:52:43.318304+00:00",
+      "status": "ok",
+      "supports": null,
+      "timeout_seconds": 120.0,
+      "tool": "slither",
+      "version": {
+        "stderr": "",
+        "stdout": "0.11.5\n"
+      }
+    },
+    {
+      "archive": "/data/d2026dy/Workspaces/ELSA/experiment_results/static143-elsa-20261029T132301Z/samples/c103/mythril",
+      "argv": [
+        "/data/d2026dy/Workspaces/ELSA/.venv-mythril/bin/myth",
+        "analyze",
+        "/tmp/elsa-analyzers-krqg2up4/c103.sol",
+        "--solv",
+        "0.4.26",
+        "-o",
+        "json",
+        "--no-onchain-data",
+        "--execution-timeout",
+        "60",
+        "--create-timeout",
+        "10"
+      ],
+      "compiler": "/data/d2026dy/Workspaces/ELSA/.local-runtime/solcx/solc-v0.4.26",
+      "diagnostics": [],
+      "elapsed_seconds": 6.2853123298846185,
+      "executed": true,
+      "finished_at": "2026-10-29T13:52:50.225326+00:00",
+      "format": "mythril",
+      "id": "c103:rerun:mythril",
+      "returncode": 1,
+      "scope": {
+        "files": [
+          "c103.sol"
+        ]
+      },
+      "started_at": "2026-10-29T13:52:43.940007+00:00",
+      "status": "ok",
+      "stderr": "/data/d2026dy/Workspaces/ELSA/.venv-mythril/lib/python3.10/site-packages/eth/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n",
+      "supports": null,
+      "timeout_seconds": 120.0,
+      "tool": "mythril",
+      "version": {
+        "stderr": "/data/d2026dy/Workspaces/ELSA/.venv-mythril/lib/python3.10/site-packages/eth/__init__.py:1: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.\n  import pkg_resources\n",
+        "stdout": "Mythril version v0.24.8\n"
+      }
+    },
+    {
+      "archive": "/data/d2026dy/Workspaces/ELSA/experiment_results/static143-elsa-20261029T132301Z/samples/c103/smartcheck",
+      "argv": [
+        "/data/d2026dy/Workspaces/ELSA/.local-runtime/java8/bin/java",
+        "-jar",
+        "/data/d2026dy/Workspaces/ELSA/.local-runtime/npm/lib/node_modules/@smartdec/smartcheck/jdeploy-bundle/smartcheck-2.0-jar-with-dependencies.jar",
+        "-p",
+        "/tmp/elsa-analyzers-uelxcaiv/c103.sol"
+      ],
+      "compiler": "/data/d2026dy/Workspaces/ELSA/.local-runtime/solcx/solc-v0.4.26",
+      "diagnostics": [],
+      "elapsed_seconds": 1.3674542859662324,
+      "executed": true,
+      "finished_at": "2026-10-29T13:52:51.691203+00:00",
+      "format": "smartcheck",
+      "id": "c103:rerun:smartcheck",
+      "returncode": 0,
+      "scope": {
+        "files": [
+          "c103.sol"
+        ]
+      },
+      "started_at": "2026-10-29T13:52:50.323759+00:00",
+      "status": "ok",
+      "supports": null,
+      "timeout_seconds": 120.0,
+      "tool": "smartcheck",
+      "version": {
+        "jar": "/data/d2026dy/Workspaces/ELSA/.local-runtime/npm/lib/node_modules/@smartdec/smartcheck/jdeploy-bundle/smartcheck-2.0-jar-with-dependencies.jar",
+        "jar_sha256": "ba057c3c522bc36414782623cf90ea8ab900ee0b4459efb82319646e768af8da",
+        "java": {
+          "stderr": "openjdk version \"1.8.0_504\"\nOpenJDK Runtime Environment (Temurin)(build 1.8.0_504-b01)\nOpenJDK 64-Bit Server VM (Temurin)(build 25.504-b01, mixed mode)\n",
+          "stdout": ""
+        },
+        "npm_version": "2.0.1"
+      }
+    }
+  ],
+  "upstream_cost": {
+    "calls": 0,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  }
+}

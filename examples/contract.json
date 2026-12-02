@@ -1,0 +1,38 @@
+{
+  "id": "demo",
+  "source": "contract Vault {\n uint balance;\n modifier locked() { require(balance > 0); _; }\n function withdraw(address to, address fee) public locked {\n  (bool ok,) = to.call(\"\");\n  require(ok);\n  balance = 0;\n  fee.call(\"\");\n }\n function unrelated() public pure returns(uint) { return 17; }\n}\n",
+  "snapshot_id": "569c1c293224f6a3bb06f43eaafa25610be0a34b3d8fd0db01ad3918fe653307",
+  "evidence": [
+    {
+      "id": "R1",
+      "source": "slither",
+      "snapshot_id": "569c1c293224f6a3bb06f43eaafa25610be0a34b3d8fd0db01ad3918fe653307",
+      "category": "SWC-107",
+      "function": "withdraw",
+      "lines": [
+        5
+      ],
+      "description": "Call before balance update"
+    },
+    {
+      "id": "R2",
+      "source": "reviewer",
+      "snapshot_id": "569c1c293224f6a3bb06f43eaafa25610be0a34b3d8fd0db01ad3918fe653307",
+      "category": "SWC-107",
+      "function": "withdraw",
+      "description": "Possible reentrancy",
+      "parents": [
+        "R1"
+      ]
+    }
+  ],
+  "truth": "SWC-107",
+  "upstream_cost": {
+    "calls": 0,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "note": "Handwritten teaching fixture, not measured analyzer/model evidence"
+  }
+}

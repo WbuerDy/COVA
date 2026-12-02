@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-11-22",
+  "eligible_count": 1,
+  "additional_independent_origin_count": 0,
+  "additional_in_second_pass": 0,
+  "authoritative_time": "Git file-add commit of the educational reimplementation. The original reference predates 2026.",
+  "accepted": {
+    "id": "NEW-SA-001",
+    "source": "https://github.com/jcltd303-hub/SmartKontrakt/blob/780a8ccccea0344280035423720d9f32729d2633/foundry/poc-fixtures/src/ShortAddressExample.sol",
+    "group": "smartbugs-curated/dataset/short_addresses/short_address_example.sol",
+    "evidence": [
+      {
+        "cited_location": "https://github.com/jcltd303-hub/SmartKontrakt/blob/780a8ccccea0344280035423720d9f32729d2633/foundry/poc-fixtures/src/ShortAddressExample.sol#L40-L41",
+        "lines": [
+          41,
+          41
+        ],
+        "location_basis": "publisher_line_marker",
+        "permalink": "https://github.com/jcltd303-hub/SmartKontrakt/blob/780a8ccccea0344280035423720d9f32729d2633/foundry/poc-fixtures/src/ShortAddressExample.sol#L41"
+      },
+      {
+        "cited_location": "https://github.com/jcltd303-hub/SmartKontrakt/blob/780a8ccccea0344280035423720d9f32729d2633/foundry/poc-fixtures/src/ShortAddressExample.sol#L18-L26",
+        "lines": [
+          46,
+          47
+        ],
+        "location_basis": "curator_located_operation",
+        "permalink": "https://github.com/jcltd303-hub/SmartKontrakt/blob/780a8ccccea0344280035423720d9f32729d2633/foundry/poc-fixtures/src/ShortAddressExample.sol#L46-L47"
+      }
+    ]
+  },
+  "family_class": "smartbugs short_addresses",
+  "screening": [
+    {
+      "candidate": "EllenClarke101 / MyTokenShortAddress",
+      "status": "instrumentation_only",
+      "evidence": "instrumented/receipt.json",
+      "reason": "Author-named short-address benchmark, but its final mandatory input-length assertion prevents the annotated transfer state from committing. Kept in the instrumented sibling folder only."
+    },
+    {
+      "candidate": "Aisha8665, Ayushrpatil, mollesskin (two paths)",
+      "status": "identical_original_tokens",
+      "evidence": "variant-receipts.jsonl",
+      "reason": "Four directly fetched fixed source files have the exact complete non-comment token sequence of the older c130."
+    },
+    {
+      "candidate": "CTF Wiki / Coin",
+      "evidence": "ctf-wiki-prior.json",
+      "reason": "Current Chinese document, including the complete Coin block, matches SHA-256 of the source present at the July 2022 repository commit."
+    },
+    {
+      "candidate": "March 2026 Chinese course / ShortAddressVulnerable",
+      "url": "https://0xmarch-food.github.io/2026/01/09/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80/",
+      "reason": "The author uses Solidity ^0.6 and ordinary typed external arguments. Insufficient fixed arguments revert at ordinary ABI decoding in this compiler generation.",
+      "compiler_reference": "https://docs.soliditylang.org/en/v0.5.0/050-breaking-changes.html"
+    },
+    {
+      "candidate": "DIVE, SARMF, Bastet, SlitherBench",
+      "reason": "DIVE lists eight other DASP families. SARMF lists five different families. Bastet authors traced their cases to 2021–2024. SlitherBench labels derive from a detector.",
+      "evidence": [
+        "doi.jsonl",
+        "https://data.mendeley.com/datasets/kd3vcpnn9v/2",
+        "https://arxiv.org/abs/2606.03387"
+      ]
+    },
+    {
+      "candidate": "Georgia Tech CS8803; denismp, bethanyuo, JiuZhou, SmartCheck",
+      "evidence": "courses.jsonl",
+      "reason": "Earlier course edition or repository at 2020 revision; no qualifying new source in inspected versions."
+    },
+    {
+      "candidate": "jamalxcode/smartcontract",
+      "evidence": "variant-receipts.jsonl",
+      "reason": "Author explicitly describes the onlyPayloadSize rejection as a fix."
+    },
+    {
+      "candidate": "lzixin353-collab/campus-credit-blockchain-dapp, slippage7/rail-bridge-arc",
+      "reason": "Readable abbreviated address display; no qualifying author source annotation."
+    },
+    {
+      "candidate": "Xwiuu/cryptosec-lab",
+      "evidence": "xwiuu.json",
+      "reason": "No qualifying author marker located in the inspected project subset."
+    }
+  ],
+  "coverage": {
+    "huggingface_catalogs": 41,
+    "huggingface_selected_repositories": 20,
+    "indexed_data_shards_read": 20,
+    "indexed_rows_read": 50355,
+    "initial_short_address_text_matches": 14,
+    "extra_search_terms_including_onlyPayloadSize_and_short_calldata_code_only_rows_in_single_matching_shard": 158,
+    "extra_same_shard_matched_fields": [
+      "code"
+    ],
+    "malformed_shards_with_zero_matching_raw_lines": 5,
+    "historical_repository_doi_query_matches": 57,
+    "limits": "Catalog and public search subset only. GitHub API rate limits, code-index coverage, file-size caps, and network search ranking prevent an exhaustive external count."
+  },
+  "screening_source_index": "short-search-receipts.json",
+  "scope": "Previously frozen traditional short ABI-address search; the distinct post-decode address-width repair is documented separately."
+}

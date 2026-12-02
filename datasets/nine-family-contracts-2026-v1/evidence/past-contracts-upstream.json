@@ -1,0 +1,1431 @@
+{
+  "checked_utc": "2026-11-22T07:11:43.503250+00:00",
+  "source_receipts": [
+    {
+      "id": "T001",
+      "sha256": "e33984d3ff1d2f3b894a9ab306e39f0ca3686fb48a6bd507b941b10f9d989855",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/treasuries/KeepWhatsRaised.sol",
+      "matched": true
+    },
+    {
+      "id": "T002",
+      "sha256": "f91a982991612b1c3e0ef6cfc3d24cc986082c5033544b3e14b54ff979b28b5a",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/ONCHAINID/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/modules/validators/ERC734Validator.sol",
+      "matched": true
+    },
+    {
+      "id": "T003",
+      "sha256": "770c4052ad351388d04fed4492db1de12a2fbfd41605778f551f30661b1b8d38",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/compliance/modular/ModularCompliance.sol",
+      "matched": true
+    },
+    {
+      "id": "T004",
+      "sha256": "b5621c423ee156f32fef78326a5f59390c73bdc4c84238a0221ec438143ea87e",
+      "url": "https://raw.githubusercontent.com/quiknode-labs/earn-smart-contracts/271f2c419d1d57466f4a5eec394d0197f58a5dc0/contracts/QuicknodeEarn.sol",
+      "matched": true
+    },
+    {
+      "id": "T005",
+      "sha256": "53e29c3de38b703069c80d9713a5164bd959c1a611530c1b907c4c7b0969f29a",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/treasuries/AllOrNothing.sol",
+      "matched": true
+    },
+    {
+      "id": "T006",
+      "sha256": "121bf983ee4d12fe630907cb689153d4c906dedd19f924407cbe457b9630088f",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/ONCHAINID/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/modules/executors/KeyApprovalModule.sol",
+      "matched": true
+    },
+    {
+      "id": "T007",
+      "sha256": "ba100634a41df0e2fa4dca25ff7a8b3e929f9f0b9c30107466c288c34d0e8bc3",
+      "url": "https://raw.githubusercontent.com/nashpoint/nashpoint-smart-contracts/6ed091ed827fd0458bd7fa862dcd1be5258bd1ca/src/adapters/TransferEventVerifier.sol",
+      "matched": true
+    },
+    {
+      "id": "T008",
+      "sha256": "13d5e8bbf30be723ad160abe4d6c77fa6b3682eef3d81a7cc5143514e59bacd2",
+      "url": "https://raw.githubusercontent.com/Stablegeneration/stablegen-token-contracts/22283f5cf75d75a76f38731e147782aaef388e18/contracts/StableGold.sol",
+      "matched": true
+    },
+    {
+      "id": "T009",
+      "sha256": "809995b0c63cff01251f08955aa187d48a280bf1e766a3f013b121b499ade1ae",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/ONCHAINID/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/factory/IdentityFactory.sol",
+      "matched": true
+    },
+    {
+      "id": "T010",
+      "sha256": "0dbbe7fc6f3ee2ce24d0d63b96db71ec5f1ee7ee07d2f40b0eec5d9965c74228",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/token/Token.sol",
+      "matched": true
+    },
+    {
+      "id": "T011",
+      "sha256": "7f473f32a4276ab3ae4cc67e462c7773a918f7b6d20551161b2a0645730f9eb9",
+      "url": "https://raw.githubusercontent.com/across-protocol/contracts/d3bc16ecaecb84b71c80b826be1b93d0cd973ddc/contracts/handlers/HyperliquidDepositHandler.sol",
+      "matched": true
+    },
+    {
+      "id": "T012",
+      "sha256": "32c0c5e284a1395bd0332b3db98c726da08673cf8e6678334ed8fc600921d294",
+      "url": "https://raw.githubusercontent.com/testinprod-io/privacy-boost-protocol/7b2a01864a706a6d440ada20a92e4ae75dcbfc0a/contracts/src/PrivacyBoost.sol",
+      "matched": true
+    },
+    {
+      "id": "T013",
+      "sha256": "d95525f7d9add7a110b1f4120bf4bcbf9b8eaca5bbbcc98ebe79df214ee79240",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/1b03f97fa84538c11d42bc4dceab577081cdd8e6/src/modules/PRICE/OlympusPrice.v2.sol",
+      "matched": true
+    },
+    {
+      "id": "T014",
+      "sha256": "26b5dd0ca2c1a3db5ad3fc5e742e330f3731d1b7a18fb4d170c226b5a9b61340",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/GlobalParams.sol",
+      "matched": true
+    },
+    {
+      "id": "T015",
+      "sha256": "4f88f3790f22ac338eca1f15e9e2f2027297bc1e8e37352cf0e27a2be36f87ba",
+      "url": "https://raw.githubusercontent.com/testinprod-io/privacy-boost-protocol/7b2a01864a706a6d440ada20a92e4ae75dcbfc0a/contracts/src/AuthRegistry.sol",
+      "matched": true
+    },
+    {
+      "id": "T016",
+      "sha256": "afd05f1de8cfaafd6f437b382596731e49e0bbf1c4e837f507bb2ace2d36cd21",
+      "url": "https://raw.githubusercontent.com/UMAprotocol/managed-oracle/13dabea4bc01d8a399f47e6dd29cb1e8ea12e01b/pm-v2-oo-reporter/src/OOReporter.sol",
+      "matched": true
+    },
+    {
+      "id": "T017",
+      "sha256": "8f1c099863379f35708925e4f22b9e3bfc55af56b9e4fc767c82560a6f8c4ebe",
+      "url": "https://raw.githubusercontent.com/CMTA/CMTAT-Confidential/463087cf99052235f56818617ac9548295be2f65/contracts/deployment/CMTATConfidentialRuleEngine.sol",
+      "matched": true
+    },
+    {
+      "id": "T018",
+      "sha256": "fe27d922ce9474984e44a69eaa6edd639dd3b34e7f96442ae9be937b93765ec3",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/1b03f97fa84538c11d42bc4dceab577081cdd8e6/src/modules/PRICE/submodules/feeds/UniswapV3Price.sol",
+      "matched": true
+    },
+    {
+      "id": "T019",
+      "sha256": "fbc93191d1acc732d190807b55eb1481a7b15a091a8740fc746ed0520ea8bd0f",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/1b03f97fa84538c11d42bc4dceab577081cdd8e6/src/modules/PRICE/submodules/strategies/SimplePriceFeedStrategy.sol",
+      "matched": true
+    },
+    {
+      "id": "T020",
+      "sha256": "77adcb3f6388e3c9a13cdfb6abf41012cdd7ac4ac92071819f69a0ac3aad7dd2",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/registry/implementation/IdentityRegistryStorage.sol",
+      "matched": true
+    },
+    {
+      "id": "T021",
+      "sha256": "6e7a5141164d0319284f728ab05c54e9caed590203e827b0c56f0f143e19cd39",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/CampaignInfo.sol",
+      "matched": true
+    },
+    {
+      "id": "T022",
+      "sha256": "85755d8e24bf6c7b6f4aae3c50135484dc48e2b87b6695f7a63a233be9ed5c35",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/ONCHAINID/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/modules/claims/EASClaimIssuer.sol",
+      "matched": true
+    },
+    {
+      "id": "T023",
+      "sha256": "0e1ad2fa86f9bbc0550352b9119aa4d15e4a6b27c7506ce9ae75325542f377e1",
+      "url": "https://raw.githubusercontent.com/morpho-org/bundles/4f7ea167ce30957ee677231cb73dae987fba7757/src/midnight/MidnightBundlesV2.sol",
+      "matched": true
+    },
+    {
+      "id": "T024",
+      "sha256": "a7c581893e852622b1e09bd5b1683bedb8f8ed401be3d51f8984e31002add1be",
+      "url": "https://raw.githubusercontent.com/morpho-org/midnight/3df4c22647a206a1d05f8784326d814a5eb6f50b/src/periphery/blue-fallback-rolling/BlueFallbackRolling.sol",
+      "matched": true
+    },
+    {
+      "id": "T025",
+      "sha256": "1dff895a1d545a85010198e56dbad1a1b697771acaef04ee9051f295805e65f2",
+      "url": "https://raw.githubusercontent.com/openintentsframework/broadcaster/e329d3a15d477bb795cf24c82c9da53ec4b693b7/src/contracts/block-hash-pusher/linea/LineaPusher.sol",
+      "matched": true
+    },
+    {
+      "id": "T026",
+      "sha256": "eb1819ce00bf098781105ee4c40290c2d0bfe53625a55f4d07e6820a14a54440",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/registry/implementation/TREXRegistry.sol",
+      "matched": true
+    },
+    {
+      "id": "T027",
+      "sha256": "d57d118358e1b41d7ae9bb2ad7b278f67fcecf8d620d690badbaae07f08f7b76",
+      "url": "https://raw.githubusercontent.com/morpho-org/bundles/713af6ddfa64270c4ac8689532f05306a8ac72ea/src/vault/VaultBundlesV1.sol",
+      "matched": true
+    },
+    {
+      "id": "T028",
+      "sha256": "2e90da5a664106f09ebd7f7bbdb1b0d059385b216db606f5190f899d74eb3c6d",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/1b03f97fa84538c11d42bc4dceab577081cdd8e6/src/modules/PRICE/submodules/feeds/PythPriceFeeds.sol",
+      "matched": true
+    },
+    {
+      "id": "T029",
+      "sha256": "54d1897da20f5a769e452f393f9276061caecc0b8c1b3fef4c95167bb489c3b9",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/aaae73e623307712c952179a38cfb66637c0ae21/src/policies/bridge/LZBridgeGateway.sol",
+      "matched": true
+    },
+    {
+      "id": "T030",
+      "sha256": "61d1379fd9515474bf47e9704c4bed91e1e82ee96370158b1a91f447f0291fb9",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/bfd7446bcb936fbf34c368d9664f09f5a33cf65a/src/proposals/MigrationProposal.sol",
+      "matched": true
+    },
+    {
+      "id": "T031",
+      "sha256": "d663015fd94e82979e08f6492e55102e221dcb36e9fe41ff19f6890b264f41de",
+      "url": "https://raw.githubusercontent.com/openintentsframework/oif-contracts/5323b1bf1d10ac3d65f439d985f53e2f66d791ee/src/integrations/oracles/hyperlane/HyperlaneOracle.sol",
+      "matched": true
+    },
+    {
+      "id": "T032",
+      "sha256": "f875357a3282160801767bb512e79bbd0e933fc575409cf4b691d0a315b735aa",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/ERC-3643/base/ERC3643IdentityRegistry.sol",
+      "matched": true
+    },
+    {
+      "id": "T033",
+      "sha256": "bf986cfb59d676e54d1b92bb6a8153167f3a5b14d263169c6916c5bcaf30f568",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/utils/BaseTreasury.sol",
+      "matched": true
+    },
+    {
+      "id": "T034",
+      "sha256": "900313f4aa58544e6d9db7ea7f2132687d480637b20c85c5e8325d05950d420e",
+      "url": "https://raw.githubusercontent.com/OpenZeppelin/openzeppelin-confidential-contracts/9ceb3f09ccfd809b76c4c649d95ec2d8e6ddb586/contracts/utils/BatcherConfidential.sol",
+      "matched": true
+    },
+    {
+      "id": "T035",
+      "sha256": "1f3c61699171df657185547552eda79fbfcd85a1b7d3310a1e4ca5b4af029c5a",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/utils/BasePaymentTreasury.sol",
+      "matched": true
+    },
+    {
+      "id": "T036",
+      "sha256": "f58013493f2b348b50a6bb2734f24d009be0d433b12a44dda5fdd50b134d380f",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/interop/TREXMessaging.sol",
+      "matched": true
+    },
+    {
+      "id": "T037",
+      "sha256": "1a2879f4740be1f636bed9ca1dd9184f6748637b3e59131c84f003d4c8de207d",
+      "url": "https://raw.githubusercontent.com/openintentsframework/oif-contracts/5323b1bf1d10ac3d65f439d985f53e2f66d791ee/src/output/OutputSettlerBase.sol",
+      "matched": true
+    },
+    {
+      "id": "T038",
+      "sha256": "7b105e6105884e9e3881967ee556b618abaebca51ae0d06657e09d0370e5c95f",
+      "url": "https://raw.githubusercontent.com/Gearbox-protocol/permissionless/d5f8d89b514b80009a4b1e4d021418252de017a3/contracts/helpers/SignatureDegenNFT.sol",
+      "matched": true
+    },
+    {
+      "id": "T039",
+      "sha256": "fc681439ac4d94e82c9e0617f2113e98c4156deb744bbe53ec4a8166c3feb9e6",
+      "url": "https://raw.githubusercontent.com/diadata-org/decentral-feeder/15e9049f57602bcb673fbcc8006ad6076470f8f4/contracts/DIAOracleV3.sol",
+      "matched": true
+    },
+    {
+      "id": "T040",
+      "sha256": "62f573bf04c4745e1fd17d7925c59a528bc68f9b89b3b4f9232bc3725faaeb60",
+      "url": "https://raw.githubusercontent.com/diadata-org/fair-value/00bf59d5bd7153a549cedb09712eacd1caf74a2a/contracts/metacontract/DIAOracleV3MetaFairValueField.sol",
+      "matched": true
+    },
+    {
+      "id": "T041",
+      "sha256": "0037db349b3c4b90b26fb981ce67271a2b2e904e05f1376b695bb5a2934b621a",
+      "url": "https://raw.githubusercontent.com/Gearbox-protocol/core-v3/b2d6a42874f73fa3d3c17402bfa230ea628f663b/contracts/core/DefaultAccountFactoryV3.sol",
+      "matched": true
+    },
+    {
+      "id": "T042",
+      "sha256": "787f219490f86d3c16a0b90e38e72bd8b4ad27a01564ff714ea9374fa2894d0b",
+      "url": "https://raw.githubusercontent.com/ShiftDeFi/shift-defi-platform/97902065282e09e938698b88b601d1c0a04914db/contracts/StrategyTemplate.sol",
+      "matched": true
+    },
+    {
+      "id": "T043",
+      "sha256": "0f09eb048f0a813267c8be78f3acdca0e172e73b548518bca98af883d6a46dde",
+      "url": "https://raw.githubusercontent.com/ShiftDeFi/shift-defi-platform/97902065282e09e938698b88b601d1c0a04914db/contracts/Vault.sol",
+      "matched": true
+    },
+    {
+      "id": "T044",
+      "sha256": "12b1bc7826a47995c84b04e78b2b86c8a61efc6300199e83d70ca9b94caf9417",
+      "url": "https://raw.githubusercontent.com/ShiftDeFi/shift-defi-swap-adapters/219071983405befbe221fe3f57e5c33ee29fc770/contracts/CustomPool.sol",
+      "matched": true
+    },
+    {
+      "id": "T045",
+      "sha256": "8e755bb79473d9112882794f4e638faa33d593a1186f5998d6dce2c9dc8bb67b",
+      "url": "https://raw.githubusercontent.com/ShiftDeFi/shift-defi-bridge-adapter-usdt0/a677f7ab272e6075530646d776778b525b484b94/contracts/USDT0BridgeAdapter.sol",
+      "matched": true
+    },
+    {
+      "id": "T046",
+      "sha256": "b2f732db132569d6b080a8ec79e1949f470df5d3bfbd2d68a338b2dbdde66050",
+      "url": "https://raw.githubusercontent.com/ShiftDeFi/shift-defi-strategies/2da1e5593b2231802b7cfc189fb5be585a1b47df/contracts/curve-gauge/CurveGauge.sol",
+      "matched": true
+    },
+    {
+      "id": "T047",
+      "sha256": "216ca7cf5837aea6b36394b192c17eecda3c052e743748e0f20669aab70094a0",
+      "url": "https://raw.githubusercontent.com/lidofinance/core/a744bd1eb7f661604a2f031d29e10bb69027b26c/contracts/upgrade/UpgradeTemplate.sol",
+      "matched": true
+    },
+    {
+      "id": "T048",
+      "sha256": "7488e78bed6bad9b2c3d1b7e170462043ce7f8acdf9b19e901202e1db431d03d",
+      "url": "https://raw.githubusercontent.com/p2p-org/p2p-eth2-depositor/192239e3512d6723bb7cdf96cf2aadfa664c4d27/src/P2pEth2Depositor.sol",
+      "matched": true
+    },
+    {
+      "id": "T049",
+      "sha256": "5d168879772adade7e9adc1fd7c0fdce702a47e4fc9aa5dcc0ab812f2f30bb4c",
+      "url": "https://raw.githubusercontent.com/mev-x-project/MEV-X-Homelander/3871d01a62a64aaf5ece68be29bde4044b56abdd/contracts/HomelanderUniV4Plugin.sol",
+      "matched": true
+    },
+    {
+      "id": "T050",
+      "sha256": "7da0aeb3cef516bb2371c032b4575843862ea6d3d3b1a9aae5bdd720a616200f",
+      "url": "https://raw.githubusercontent.com/reserve-protocol/reserve-governor/2c0467eecf69562a8e7e94bb7a2ac6a9d11b86ac/contracts/staking/UnstakingManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T051",
+      "sha256": "e5c74dbd11851b73400be30199f7c196794257550bdf6e082398f4d364f52e78",
+      "url": "https://raw.githubusercontent.com/reserve-protocol/reserve-governor/2c0467eecf69562a8e7e94bb7a2ac6a9d11b86ac/contracts/staking/StakingVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T052",
+      "sha256": "75fa7d011b72032247e313cdc6b9c66bd3381445bebc5256a242395c08b9f04a",
+      "url": "https://raw.githubusercontent.com/Telos-Consilium/ouroboros-contracts/db49243c22be12e1c0068192bd3417967fd28c8d/src/PSM.sol",
+      "matched": true
+    },
+    {
+      "id": "T053",
+      "sha256": "778608250e5893fe908c6ebf7255cb559094066157f4e70b88950c94e509ab5f",
+      "url": "https://raw.githubusercontent.com/firelight-protocol/firelight-core/42f9ea5e43d88b35197b901acc2a8c24b314fa62/contracts/core/FirelightVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T054",
+      "sha256": "812acf449d09f2aeef6e4455b7a8585315c51aa76b0505cc4a15d6681f4bf9da",
+      "url": "https://raw.githubusercontent.com/firelight-protocol/firelight-core/42f9ea5e43d88b35197b901acc2a8c24b314fa62/contracts/core/IncidentManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T055",
+      "sha256": "26a75706fc83140e23f4e040e54cd012ac1fb1e27bf1aa389f61fc28df81d754",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-governance/6ea160398200a7b1ca6bf916fc2cd91483bff707/contracts/multisigs/bridge_verifier/ProcessBridgedDataArbitrum.sol",
+      "matched": true
+    },
+    {
+      "id": "T056",
+      "sha256": "23e533a496408d0a2d141dbb80654f8f69e2d58152ceaec75eb0a40fbd7d686a",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-registries/be1057a5e37f17f26b13c41311fe0e8e40259484/contracts/ServiceManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T057",
+      "sha256": "9e47be5c2bd43063024110337d4085025ed69543349086ec94bf5f8edd16b880",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-registries/be1057a5e37f17f26b13c41311fe0e8e40259484/contracts/ServiceRegistry.sol",
+      "matched": true
+    },
+    {
+      "id": "T058",
+      "sha256": "1f7a52c36b5ff21de5cee43f2ff218112befd9acda7b216d7a9af4ddca87f89f",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-registries/be1057a5e37f17f26b13c41311fe0e8e40259484/contracts/staking/StakingBase.sol",
+      "matched": true
+    },
+    {
+      "id": "T059",
+      "sha256": "28f0b7f1e23a074d2a3c609dc35188f93b4fe1b415a2bc61eda5377d00172282",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-tokenomics/bbec5ac12721a62672fb7a5ffba5c40f5a46d8cb/contracts/oracles/BalancerPriceOracle.sol",
+      "matched": true
+    },
+    {
+      "id": "T060",
+      "sha256": "e1ef8e6b0d3ce452a1df84d16d757bc75e008061743a7a2251a00ef568b0b709",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-tokenomics/bbec5ac12721a62672fb7a5ffba5c40f5a46d8cb/contracts/oracles/UniswapPriceOracle.sol",
+      "matched": true
+    },
+    {
+      "id": "T061",
+      "sha256": "23c2c9517543af52a1e0c69e22efd290ac8fadb57b92bc59d1e7759ba0e64254",
+      "url": "https://raw.githubusercontent.com/valory-xyz/autonolas-tokenomics/bbec5ac12721a62672fb7a5ffba5c40f5a46d8cb/contracts/utils/BuyBackBurnerBalancer.sol",
+      "matched": true
+    },
+    {
+      "id": "T062",
+      "sha256": "64019f95ec636238fa0683fda2efecbf0aac3e1635b50fb0ed2d427a7fd1ac63",
+      "url": "https://raw.githubusercontent.com/Polymarket/ctf-exchange-v2/dafcfc0c47cf7c326c43660931ee91f71bdc71d9/src/adapters/CtfCollateralAdapter.sol",
+      "matched": true
+    },
+    {
+      "id": "T063",
+      "sha256": "163a1851feb5183bd60a11b1abad01d943f8724fcbe8e4ed7ca12330d77b8aa9",
+      "url": "https://raw.githubusercontent.com/TheOfficialSpringX/ContractAudits/83b86d28af5264e6046eed8552a4a8ea9f36dc8d/farm/SpringXPointFixedApyFarm.sol",
+      "matched": true
+    },
+    {
+      "id": "T064",
+      "sha256": "cdab5e35a58984105730a6b6d87c95fb34652a046c97614d21acbea0f68377ab",
+      "url": "https://raw.githubusercontent.com/TheOfficialSpringX/ContractAudits/83b86d28af5264e6046eed8552a4a8ea9f36dc8d/vaults/SpringXVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T065",
+      "sha256": "8cb398b0c2b3b858cedfc6595032d1cf7b26d3f182afbcd816f8c4a71549d25d",
+      "url": "https://raw.githubusercontent.com/Tulpea/Vault/64d394908900fe692e5a2036f1d8c00af6b326db/src/TulpeaYieldVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T066",
+      "sha256": "d054070ad1db29c579a4fc9f7fba83cc450a3b7dbcb27593e8026b259161ecfe",
+      "url": "https://raw.githubusercontent.com/ethereum-optimism/optimism/a00b39720a3f61276d2fa3991abfb672c9dd35ce/packages/contracts-bedrock/src/L1/opcm/OPContractsManagerV2.sol",
+      "matched": true
+    },
+    {
+      "id": "T067",
+      "sha256": "f17ee8b8a16650c74ad7b9b64d4fdc34ceb33ff954d811870bf3907e6b3b69f1",
+      "url": "https://raw.githubusercontent.com/apyx-labs/evm-contracts/ff159377d322304d4f1a3b2309b724f1349ff81b/src/UnlockReceipt.sol",
+      "matched": true
+    },
+    {
+      "id": "T068",
+      "sha256": "44f2da142d1be0980e35bbf40d3506c28828e26c3d119eeb08354ef74f3f3514",
+      "url": "https://raw.githubusercontent.com/centrifuge/passthrough-vaults/31773681588f2a1fb2ca51dcb84ace134ac8c67f/src/PassthroughVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T069",
+      "sha256": "a390f087f5068a6cbd296cbd952d3a5cb55ed23f3bbee5f3425c2038e4dfd55a",
+      "url": "https://raw.githubusercontent.com/centrifuge/protocol/160b2611ebcc06873c59749a9b5c570e8e1bc382/src/managers/spoke/guards/SlippageGuard.sol",
+      "matched": true
+    },
+    {
+      "id": "T070",
+      "sha256": "bb37c8620bf873724d6b8b6ae71a80ed356562cabb9a499e7d0f180f85bc8357",
+      "url": "https://raw.githubusercontent.com/flare-foundation/flare-smart-contracts-v2/13c8654014ef0f852cb3f3b1db162f9669a605ce/contracts/governance/implementation/FlareGovernedBase.sol",
+      "matched": true
+    },
+    {
+      "id": "T071",
+      "sha256": "2aa3e0362bf22229d64707576bdf423f670d4b18bcb6566c239b0c4f669468e3",
+      "url": "https://raw.githubusercontent.com/Frankencoin-ZCHF/Frankencoin/f58abd7f7423268b4271c2921e1650da92473d6c/contracts/equity/fps2/FPS2.sol",
+      "matched": true
+    },
+    {
+      "id": "T072",
+      "sha256": "2a310b802abe4010f2bbf8ed9f4354135d69270c4a1478bc970181ea5d01cca4",
+      "url": "https://raw.githubusercontent.com/Frankencoin-ZCHF/Frankencoin/f58abd7f7423268b4271c2921e1650da92473d6c/contracts/equity/fps2/GovernanceFactory.sol",
+      "matched": true
+    },
+    {
+      "id": "T073",
+      "sha256": "f51b08c14779864f91bcc322814c3839212cdb6662d881b3f6679105f3271cc5",
+      "url": "https://raw.githubusercontent.com/grove-labs/grove-basin/24da77561c117aa2cd2e57211faee9904b9e0568/src/redeemers/BUIDLTokenRedeemer.sol",
+      "matched": true
+    },
+    {
+      "id": "T074",
+      "sha256": "e42a8cdb5d71e800cebab846ecdba38ead8f21d2f68947e17cf6fbc634dc7195",
+      "url": "https://raw.githubusercontent.com/grove-labs/grove-basin/24da77561c117aa2cd2e57211faee9904b9e0568/src/GroveBasin.sol",
+      "matched": true
+    },
+    {
+      "id": "T075",
+      "sha256": "ad99209906e410f00f23bf447d99ea76aedd42f1b2c2c95a8ad16db5d64cce0a",
+      "url": "https://raw.githubusercontent.com/grove-labs/grove-basin/24da77561c117aa2cd2e57211faee9904b9e0568/src/GroveBasinFactory.sol",
+      "matched": true
+    },
+    {
+      "id": "T076",
+      "sha256": "ff489aa08d17368066e29067fa37fa0b2cb859792900899e94320a0285cdb9aa",
+      "url": "https://raw.githubusercontent.com/grove-labs/grove-basin/a0adf507aecd9b8d0dfa31ceb141e2f33572e3d7/src/redeemers/JTRSYTokenRedeemer.sol",
+      "matched": true
+    },
+    {
+      "id": "T077",
+      "sha256": "b5c02d124418b29624e69c19bdbdf707781e05b244c5ec970789bb06d19ff130",
+      "url": "https://raw.githubusercontent.com/iris-credit/iris-core/895a35ae752b91f81ab852634a6d1de17621bff5/src/Iris.sol",
+      "matched": true
+    },
+    {
+      "id": "T078",
+      "sha256": "bf4c37cc5a774cb22c51e4566edce352af4202faee398ba7637c058d27ce9fcd",
+      "url": "https://raw.githubusercontent.com/katanaperps/katana-perps-contracts-niseko/5995ab6b61af12f7f60cfb38c6fb0463be3a8b3a/contracts/bridge-adapters/KatanaPerpsStargateForwarder_v1.sol",
+      "matched": true
+    },
+    {
+      "id": "T079",
+      "sha256": "896db1035d2ba5ec3fb5cc065a7e09249249b1f6f57e7a44d7e23f2540288fc0",
+      "url": "https://raw.githubusercontent.com/kickoffbase/kickoff-contracts/f3b6390bb2056c41d71120d68aaecb57e5d205cc/src/KickoffFactory.sol",
+      "matched": true
+    },
+    {
+      "id": "T080",
+      "sha256": "bc1bf8e968bafbc4c33a2a28787e24371092b2cbb30358d1c813199d18b36056",
+      "url": "https://raw.githubusercontent.com/kickoffbase/kickoff-contracts/f3b6390bb2056c41d71120d68aaecb57e5d205cc/src/KickoffVoteSalePool.sol",
+      "matched": true
+    },
+    {
+      "id": "T081",
+      "sha256": "f3fda23a63ddc30cc54b574d9716fa20313587e2b32d6ef27bed9c2654230919",
+      "url": "https://raw.githubusercontent.com/kickoffbase/kickoff-contracts/f3b6390bb2056c41d71120d68aaecb57e5d205cc/src/LPLocker.sol",
+      "matched": true
+    },
+    {
+      "id": "T082",
+      "sha256": "561c13f895e4631794c2ef3e0f8516c2d4828a89dd90ea82e960b4fa3ed5f8c4",
+      "url": "https://raw.githubusercontent.com/layer-3/yellow/a805c88cf5ce3c7eb46cdd5446dbed6d04c50f03/src/Governor.sol",
+      "matched": true
+    },
+    {
+      "id": "T083",
+      "sha256": "02b76a2da19f29614ba32e14be5524e64694e55114f6c6f7ffe000c612476373",
+      "url": "https://raw.githubusercontent.com/lombard-finance/evm-smart-contracts/fcce2a8eae335a79aad44c977edf7bbeeac7ce29/contracts/LBTC/BridgeTokenAdapter.sol",
+      "matched": true
+    },
+    {
+      "id": "T084",
+      "sha256": "2b8cdecd99fa13521c81395df635796281286707f7e70a9d13a9a319e5bed331",
+      "url": "https://raw.githubusercontent.com/lombard-finance/evm-smart-contracts/fcce2a8eae335a79aad44c977edf7bbeeac7ce29/contracts/LBTC/NativeLBTC.sol",
+      "matched": true
+    },
+    {
+      "id": "T085",
+      "sha256": "2dbcaf35fa0400be9a4deaf4a4e1c579fe7b3258e717ded8f8cd2911eb113b5d",
+      "url": "https://raw.githubusercontent.com/NIMA-Labs/rfq-contracts/6c15ae631caa187ff4cca344a978da28a196d7e6/contracts/RFQSettlement.sol",
+      "matched": true
+    },
+    {
+      "id": "T086",
+      "sha256": "bdef383ca065219a64383a900530a7bab9c58f54f5166e7535c4ceec365cf026",
+      "url": "https://raw.githubusercontent.com/oak-network/contracts/479241c76c788842f7d258e11dd439ef1768e40f/src/treasuries/TimeConstrainedPaymentTreasury.sol",
+      "matched": true
+    },
+    {
+      "id": "T087",
+      "sha256": "b5ebe6de772dd41e531fd65d58f4e64f5e7df016586a7977ec1fba5525517e83",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/1b03f97fa84538c11d42bc4dceab577081cdd8e6/src/policies/price/PriceConfig.v2.sol",
+      "matched": true
+    },
+    {
+      "id": "T088",
+      "sha256": "4c6be19c56b498bb04ce7f914f01d1228927dc3a500aa297b6662cd9c132722a",
+      "url": "https://raw.githubusercontent.com/OlympusDAO/olympus-v3/bfd7446bcb936fbf34c368d9664f09f5a33cf65a/src/policies/V1Migrator.sol",
+      "matched": true
+    },
+    {
+      "id": "T089",
+      "sha256": "1c0d60c6bb1227e6934a332e68bbc7a314683281568c4a5db8fdc101bbe59845",
+      "url": "https://raw.githubusercontent.com/Schlagonia/ytranche/b80d27053674f518f6eaa34ae7954b904e8afea6/src/TrancheController.sol",
+      "matched": true
+    },
+    {
+      "id": "T090",
+      "sha256": "39793c5fd34cee78b94cd36c73bdeda0b660060d57c9bbd1328524b5a7ea1483",
+      "url": "https://raw.githubusercontent.com/scroll-tech/usx-contracts/d69433e75e37cab22defbf80b1fd89c4d6a526cc/src/cloak/USXRebalancer.sol",
+      "matched": true
+    },
+    {
+      "id": "T091",
+      "sha256": "3bad7b1f7466f02468105558d187935a6f56edaf0333cb1fff6154d9409cde4b",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/dc54647a8fb8cd9fe313e95d149cb9c65d36e2c6/src/facets/aave/AaveFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T092",
+      "sha256": "9d4af5cb93e5c79ecd5259ccfefefc8f7425617cfbbd4ce4ee90fd2ed52e6967",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/dc54647a8fb8cd9fe313e95d149cb9c65d36e2c6/src/facets/centrifuge/CentrifugeFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T093",
+      "sha256": "55660c627d134d437bbb1dea055517ff8aab86e3c387cce0f2e2155f22d9740a",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/dc54647a8fb8cd9fe313e95d149cb9c65d36e2c6/src/facets/farm/FarmFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T094",
+      "sha256": "74cdfd7a3b17cf405e40fa961952c7472a00bd71f0dd7efc947d77ab23ce81f5",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/fc2fe7fe5991b4f84f39ec88239b5ae4ffaacc8f/src/facets/uniswap-v3/UniswapV3Facet.sol",
+      "matched": true
+    },
+    {
+      "id": "T095",
+      "sha256": "760b72b9f624e97eb4446e70aa837a7642aed7cd3fd5629811638da107ec43ca",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/ONCHAINID/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/modules/executors/RecoveryModule.sol",
+      "matched": true
+    },
+    {
+      "id": "T096",
+      "sha256": "998a9a68d24a054b1ac5fcf24411cf3650d93f0e061e15a8d3f61729b05e5677",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/ERC-3643/base/ERC3643TrustedIssuersRegistry.sol",
+      "matched": true
+    },
+    {
+      "id": "T097",
+      "sha256": "a29dde43189e7ad0f8263e7a598311bf93455a0bae232491a1ca21c0e4209c8c",
+      "url": "https://raw.githubusercontent.com/0xIntuition/intuition-contracts-v2/105fbe01dc4498715a090c4b588c399924a1027d/src/periphery/FeeProxy.sol",
+      "matched": true
+    },
+    {
+      "id": "T098",
+      "sha256": "761e0bffe1c1d2e1c7294e5ee78b9867204eb1baaad9d49dab63765cf686928c",
+      "url": "https://raw.githubusercontent.com/0xIntuition/intuition-contracts-v2/105fbe01dc4498715a090c4b588c399924a1027d/src/protocol/curves/DynamicFeeFlatPriceCurve.sol",
+      "matched": true
+    },
+    {
+      "id": "T099",
+      "sha256": "f42fb3c5f34401e749627c48c2d90c45eaab2d3d2e24cd9866614eafe9fe4991",
+      "url": "https://raw.githubusercontent.com/0xIntuition/intuition-contracts-v2/105fbe01dc4498715a090c4b588c399924a1027d/src/protocol/MultiVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T100",
+      "sha256": "c16aff307c7e2eed2144034034bc656468ccdc4b6f0e5b3a8d7064b9cb3bed01",
+      "url": "https://raw.githubusercontent.com/LFDT-Lineth/lineth-monorepo/9c16ce37d2dca6e6106cdc83202979c138ee0130/contracts/src/bridging/token/TokenBridge.sol",
+      "matched": true
+    },
+    {
+      "id": "T101",
+      "sha256": "341e62ace2a01581326c948d63120838a36e958a4446f3b5a662ce7e0fa70dba",
+      "url": "https://raw.githubusercontent.com/chainarq/contracts-evm/95e4ecaff85eb76b0ea9a251764baf2a42ef0fe5/TerminusDelegate.sol",
+      "matched": true
+    },
+    {
+      "id": "T102",
+      "sha256": "72f9912527b7c3e55eab5390cc843b28a40deb83e7bb39f7ad625176b2797d3f",
+      "url": "https://raw.githubusercontent.com/theinterfold/interfold/467f1e9bd2d3d65931ace37dbaf195d8e9ad595a/packages/interfold-contracts/contracts/Interfold.sol",
+      "matched": true
+    },
+    {
+      "id": "T103",
+      "sha256": "75b1e8e0708f487687482a98df979df5480e43f7bf9cddeff5e34b663914fd7d",
+      "url": "https://raw.githubusercontent.com/rocket-pool/rocketpool/c9d9cbf2288ccbffe014a442b0ee458dcfc3dfe1/contracts/contract/megapool/RocketMegapoolDelegate.sol",
+      "matched": true
+    },
+    {
+      "id": "T104",
+      "sha256": "838662f6a580b1a6c2d1dd8447f48c9757f6a3f0824edd510b273c336cef9e9a",
+      "url": "https://raw.githubusercontent.com/vana-com/vana-smart-contracts/e6c258a6cb3723ec69125c2eb01293ad7be6b393/contracts/vanaStaking/vanaPoolEntity/VanaPoolEntityImplementation.sol",
+      "matched": true
+    },
+    {
+      "id": "T105",
+      "sha256": "32b14b21524abdfdf69d2d572dc5272bd6a90712874a5b1fc2db128d1b895dae",
+      "url": "https://raw.githubusercontent.com/coinlist/onchain/da33cdf99a8aeb5da881797fd040d0ca991ec007/ethereum/src/swap/ondo/Ondo.sol",
+      "matched": true
+    },
+    {
+      "id": "T106",
+      "sha256": "7ef1e38d1a4b6fbf4779321c26a67b4862f57e0ed20ec2356cd19548805d37ed",
+      "url": "https://raw.githubusercontent.com/lista-dao/moolah/47d3fc274286b947fd9f7d6778e83e0a29944c80/src/utils/BrokerInterestLockBuffer.sol",
+      "matched": true
+    },
+    {
+      "id": "T107",
+      "sha256": "9672552f6cc8a03b7b306d59e75d34a240a1647c226f70c1c9816a536570b60d",
+      "url": "https://raw.githubusercontent.com/daimon-dao/daimon-dao/4f89ab09d878b6d94e876c52be9a4920d4e8620f/src/DaimonStaking.sol",
+      "matched": true
+    },
+    {
+      "id": "T108",
+      "sha256": "f07bbc5c6fd1e8ed495f427310baeca17f13b313d3198d64f55fe1a4bcb0c57f",
+      "url": "https://raw.githubusercontent.com/sparkdotfi/permissionless-withdrawals/f372d0ad6e9cb8af18a690ee41ff3a53f0ac686e/src/PermissionlessWithdrawals.sol",
+      "matched": true
+    },
+    {
+      "id": "T109",
+      "sha256": "abed70d0a844253657fcc431379bb7319d4cd6edeaea463d5fb8946b2a00bfee",
+      "url": "https://raw.githubusercontent.com/Infrared-Trading-Technologies/contracts/275fcd47f61099aa359f93678c4a3fa44e497a67/src/ExecutionProxy.sol",
+      "matched": true
+    },
+    {
+      "id": "T110",
+      "sha256": "f03440e0107029d6fc255b8ac2bf82301d90a3bc5716f28d0ecb076605ed1fd8",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/pas/4fab3aacacb0cb04302f57b14ac67cdd0e4cf9ac/src/Configurator.sol",
+      "matched": true
+    },
+    {
+      "id": "T111",
+      "sha256": "2ef374b45dcb3730dc0539693dc55de542546d244f0db07a3a7e1c883afece53",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/7056bb17257b7745fed054e7ba158f5f48cfda2c/src/facility/base/FacilityRequests.sol",
+      "matched": true
+    },
+    {
+      "id": "T112",
+      "sha256": "8fc7e89348ad4e196a2fd57d7e1792c5b10056792eb1668c6bd69d11046a53cc",
+      "url": "https://raw.githubusercontent.com/symbioticfi/core/b2b190e8ee37cbac3d07a7d27216b4706a086baa/src/contracts/delegator/UniversalDelegator.sol",
+      "matched": true
+    },
+    {
+      "id": "T113",
+      "sha256": "7707b4487f0af99332e71cba7cc32607f1838c30548780d1b4cb9ee660db9cf6",
+      "url": "https://raw.githubusercontent.com/yoprotocol/core-v2/de928b00ce81cc5c28e75b7956a6e26acc3ce921/src/adapters/swap/YoSwapAdapter.sol",
+      "matched": true
+    },
+    {
+      "id": "T114",
+      "sha256": "54afb08e127e01ba18acdab77e3592b17c4aee18f8b3b39280374e5b44b4064d",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/bded62a403acf84f956258c0ebab61e5ed08d5b5/src/borrow/MorphoBorrowPosition.sol",
+      "matched": true
+    },
+    {
+      "id": "T115",
+      "sha256": "9a1b9c6f5b1f8ca294a4cb2285d15af8f8d5a939ffa9d3f59b9f5b057fa16a39",
+      "url": "https://raw.githubusercontent.com/vana-com/vana-smart-contracts/e6c258a6cb3723ec69125c2eb01293ad7be6b393/contracts/vanaStaking/vanaPoolStaking/VanaPoolStakingImplementation.sol",
+      "matched": true
+    },
+    {
+      "id": "T116",
+      "sha256": "92054f52584caa3454e5c048cf608dc498f1e20ea71371bd32524ee7bbb1e024",
+      "url": "https://raw.githubusercontent.com/AltitudeDP/unit-core/4a5a3b53c79b9bcf76350604d431838d9baaebcc/src/Unit.sol",
+      "matched": true
+    },
+    {
+      "id": "T117",
+      "sha256": "4bc58a5a41d161524f60900a14ff411cc9f9ea74a1461d7be037208352ebc7a6",
+      "url": "https://raw.githubusercontent.com/Infrared-Trading-Technologies/contracts/275fcd47f61099aa359f93678c4a3fa44e497a67/src/Router.sol",
+      "matched": true
+    },
+    {
+      "id": "T118",
+      "sha256": "7f3d4f7c236c351c0d1eed517241dbd973f4e392f1ec4a3fc41155ec1f65dfb6",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/ebcc56d45d1835d74915c2446ecc71cb61589c5f/src/RateLimits.sol",
+      "matched": true
+    },
+    {
+      "id": "T119",
+      "sha256": "91df47e7840ebcc7da573b884f71f4ea74efefe9941206e23902c6c11415eaf2",
+      "url": "https://raw.githubusercontent.com/altomoney/v1/438ad257e0e2a6d35fe653ddf92d80738edbfd90/contracts/lending/credit-market/AltoConvexCreditLineMarket.sol",
+      "matched": true
+    },
+    {
+      "id": "T120",
+      "sha256": "5e1c2364dedc9a85a7e9bfdf3af12a85b37889ca45e7794ddb59b8c140bf3e07",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/878a50422e894c122aca8a40ae373b4ff54c077b/src/manager/base/PositionManagerLP.sol",
+      "matched": true
+    },
+    {
+      "id": "T121",
+      "sha256": "740736afd4d35280e8d389c607f8d5c0c513ed32c91321930d55c588caeb32e6",
+      "url": "https://raw.githubusercontent.com/coinbase/x402/c0a80b76c50a351c2db45c20925d88b348b81921/contracts/evm/src/x402UptoPermit2Proxy.sol",
+      "matched": true
+    },
+    {
+      "id": "T122",
+      "sha256": "6c30c6ecc3fc2faf26378fa4282298698fb841dfaf0e057a62a1851fdb453d0c",
+      "url": "https://raw.githubusercontent.com/convex-eth/voting/a299b7b2161a09822aef5dfb8d0cf253365ca4f2/src/CurveDaoProposer.sol",
+      "matched": true
+    },
+    {
+      "id": "T123",
+      "sha256": "af8d283240e6ee2e392f717d6b92d562340c970ba9acdfc2ad525bb34503ca59",
+      "url": "https://raw.githubusercontent.com/Rock-n-Block/mezo-contracts/3a9f2c035bb223d7d7cc691528820b1339d82f40/contracts/GasStationExecutor.sol",
+      "matched": true
+    },
+    {
+      "id": "T124",
+      "sha256": "ce8f95849e221114e9cac4c08be5fc9444263732af5bd12dd8c7389559d76b88",
+      "url": "https://raw.githubusercontent.com/roycoprotocol/royco-day/539418f8c7284d501250134e93da2d1db5ef4454/src/entrypoint/RoycoDayEntryPoint.sol",
+      "matched": true
+    },
+    {
+      "id": "T125",
+      "sha256": "4717693ebcd368b7480720cd5094e2ffe4eaf906700d1392318b5678c31c2a09",
+      "url": "https://raw.githubusercontent.com/convex-eth/voting/8a6d1d243feaa0d786263f503cfce96459423aaf/src/Delegation.sol",
+      "matched": true
+    },
+    {
+      "id": "T126",
+      "sha256": "99345c4972b28873a2b7cf15e6dedd85e419d24cce2c0f7d5b69c4472005f471",
+      "url": "https://raw.githubusercontent.com/convex-eth/voting/a299b7b2161a09822aef5dfb8d0cf253365ca4f2/src/ResupplyDaoProposer.sol",
+      "matched": true
+    },
+    {
+      "id": "T127",
+      "sha256": "96965f47e8dd55bf7653a6a49718e6af8711a2ccfb1773d1be6261b53e3c7e9f",
+      "url": "https://raw.githubusercontent.com/1inch/swap-vm/60172ba83234bacb793c11564fed3a806b6d3388/src/SwapVM.sol",
+      "matched": true
+    },
+    {
+      "id": "T128",
+      "sha256": "2faf9a3a7b664e3b41a134478e24d3344234c595f935f9b726397cd8ed744b6c",
+      "url": "https://raw.githubusercontent.com/anchorvaultcoin-hash/anchor-vault-v45/0827e11860abc0d1b27b86afb8f5cd9bb73db094/src/AnchorVaultV45.sol",
+      "matched": true
+    },
+    {
+      "id": "T129",
+      "sha256": "52bfd178970f8e74790b7744e8bf541cd6791e0a8c1d819a30014c476f02f4ec",
+      "url": "https://raw.githubusercontent.com/base/contracts/e225648a7ed538e7e28c041d44f3b7a606ba7743/src/L1/proofs/tee/NitroEnclaveVerifier.sol",
+      "matched": true
+    },
+    {
+      "id": "T130",
+      "sha256": "943a59b1eb39837092a83e9e94f69431aa104f66cd0e8b443491cc1a0a5b7c66",
+      "url": "https://raw.githubusercontent.com/coinbase/custom-stablecoin/8d1bee02ca60b0032a4c9a73c32663aa57fbb0b0/evm/src/Stablecoin.sol",
+      "matched": true
+    },
+    {
+      "id": "T131",
+      "sha256": "2fba8ce65c0cad3916c1ab2b3836b438cabbbe164b248ea6f6504cdbb9d9b296",
+      "url": "https://raw.githubusercontent.com/cowprotocol/euler-integration-contracts/dcb908c9b9320c0deac5f73ab11e5a6e39da1e39/src/Inbox.sol",
+      "matched": true
+    },
+    {
+      "id": "T132",
+      "sha256": "d72960f8f1cf47e3cc6f0882c2d740b8cd50489c002c3ef39bebf17e5440a174",
+      "url": "https://raw.githubusercontent.com/drips-network/contracts/6d7150a56c64df45cb1e09f7673cc897a8f88c18/src/RepoDriver.sol",
+      "matched": true
+    },
+    {
+      "id": "T133",
+      "sha256": "58f9b6fdaecb477ebe8b4978b30eba49e875a0d9a4194645d72409c4b6d62c66",
+      "url": "https://raw.githubusercontent.com/flare-foundation/fassets/d54b04c8fa7201f038f00121af3ef9e2d4f58cf9/contracts/mintingTagManager/MintingTagManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T134",
+      "sha256": "af5a48d4728f4bc9645d54b9ef3d68cff2bad5b71ff86f8c1253b4a3f36611d7",
+      "url": "https://raw.githubusercontent.com/mento-protocol/mento-core/095d4cec3253f1b693e1e1f14490b7a36644920a/contracts/liquidityStrategies/CDPLiquidityStrategy.sol",
+      "matched": true
+    },
+    {
+      "id": "T135",
+      "sha256": "1e71255552a2c246acfc2002e25aa0ae461f6be05655d89f113e6a63c07d82f0",
+      "url": "https://raw.githubusercontent.com/OnChainDen/mls-contracts/91d2b295bb20f1a972099f2f4b8325c1af67678c/src/organization/base/OrganizationTxRecoveryBase.sol",
+      "matched": true
+    },
+    {
+      "id": "T136",
+      "sha256": "6961fb216312374b93c289b5f04f79894fc74c624abbe3bf33fd3199faf618c8",
+      "url": "https://raw.githubusercontent.com/eco/eco-routes/bc1097b3a3cbb4b59beef9ca8ca79dc8b37e7b63/contracts/IntentSource.sol",
+      "matched": true
+    },
+    {
+      "id": "T137",
+      "sha256": "2c77315fb8beda1b7b771225b27404335d8e2c118c944143298007b6eb4900c0",
+      "url": "https://raw.githubusercontent.com/sablier-labs/lockup/7c9d5d4b11142c47014393eb4df4b590f1d9bdc2/utils/src/SablierComptroller.sol",
+      "matched": true
+    },
+    {
+      "id": "T138",
+      "sha256": "6135dc8572ede624a87a5d940d39f9587fbb2735660aae6b673a3706517ae125",
+      "url": "https://raw.githubusercontent.com/FenixProtocol/nest-core/886d90b066c06aad9f44857e5dcd91bd4a84e47b/contracts/nest/CompoundVeNESTManagedNFTStrategyUpgradeable.sol",
+      "matched": true
+    },
+    {
+      "id": "T139",
+      "sha256": "a9f1067202a5dc146bdf4c2464072f93b5d8681ba8aed5405dd3c168cdfb7841",
+      "url": "https://raw.githubusercontent.com/saturn-organization/saturn-dollar/e8d167c4e8c5debca0413d16690e6a27fa4ef908/src/USDat.sol",
+      "matched": true
+    },
+    {
+      "id": "T140",
+      "sha256": "d92ae404a93fd3a18b9ec5f95df3baf6e4abe0e06b9bec22ffb6a18a5fc1d7a6",
+      "url": "https://raw.githubusercontent.com/flexmeow/flex-contracts/c0fcab95020db5c3aa51dd7f86af5752b146136b/src/lender/Lender.sol",
+      "matched": true
+    },
+    {
+      "id": "T141",
+      "sha256": "4a2c20600322895c7661441acb339acbef67a9dd8f14ce2687f181bbbbbb4a99",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/pau-administered-agent/5c267327a1abda869a5d3a76706a3de26b0d8da2/src/AdministeredAgent.sol",
+      "matched": true
+    },
+    {
+      "id": "T142",
+      "sha256": "de98d9d836e63c86c7182587d67339ee9e2fca0f3ec76591cadd950449008096",
+      "url": "https://raw.githubusercontent.com/lista-dao/lista-dao-contracts/15fe97be3548c2b8b232477e23bf976d3a63a81f/contracts/Interaction.sol",
+      "matched": true
+    },
+    {
+      "id": "T143",
+      "sha256": "b0fd76f1a920f225d496db33b1173b6859b11b5c408c53e5d3489566160059bb",
+      "url": "https://raw.githubusercontent.com/Steakhouse-Financial/vault-v2-supervisor/34b2ec29adb16c3bd7f9c9e86e1a027e2c9799bb/src/VaultV2Supervisor.sol",
+      "matched": true
+    },
+    {
+      "id": "T144",
+      "sha256": "e60d05d645615c087b7e2a853e57767abb82370a56398be9d9b79e51f6d047d1",
+      "url": "https://raw.githubusercontent.com/maple-labs/defi-strategies/6a0e36fa3ff05ce8dfbe42284d2264529531cc69/contracts/sky/MapleSkyStrategy.sol",
+      "matched": true
+    },
+    {
+      "id": "T145",
+      "sha256": "f059a049c85f6678caf02a02334362fd32365c28ce6e03ba1e32d55ad20a0336",
+      "url": "https://raw.githubusercontent.com/tenbinlabs/tenbin-contracts/820e700943c2b657c54219ab3c99039df188440a/src/CollateralManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T146",
+      "sha256": "0c8cce819fd284d1c80c9717636173180369ce4b668bf3eb0ef5d1831cf28be8",
+      "url": "https://raw.githubusercontent.com/promis-finance/promis-contracts/4cd2d43122bf10c173b16d9a017415f35839c003/contracts/oracles/OraclePromisPullAdaptor.sol",
+      "matched": true
+    },
+    {
+      "id": "T147",
+      "sha256": "489268ae461ab9042bd825c380e46a96b87910b4e01940e58fa4f1b7f9f39ac2",
+      "url": "https://raw.githubusercontent.com/Veda-Labs/boring-vault/76784f627c3f49d4bb270e90dacb9dffccc4e591/src/base/Roles/TellerWithYieldStreaming.sol",
+      "matched": true
+    },
+    {
+      "id": "T148",
+      "sha256": "640524c8df5ee544e63f7c533b92bd1957e0bf71ba6f612f58a66aaf2765c3f6",
+      "url": "https://raw.githubusercontent.com/roycoprotocol/royco-dawn/85bf7dcc64d49158cdaafc23fc1434c05c74946d/src/tranches/base/RoycoVaultTranche.sol",
+      "matched": true
+    },
+    {
+      "id": "T149",
+      "sha256": "ee3708e2a897130f52e0df33f84b648b3e2b10698b17af6ec1091f89ccd0f40e",
+      "url": "https://raw.githubusercontent.com/apyx-labs/evm-contracts/7a61f0903d023a75e3cd8e2a1d4c41be3422ea1c/src/ApyUSD.sol",
+      "matched": true
+    },
+    {
+      "id": "T150",
+      "sha256": "4d982b7b2b4ef8ea7d7db4b75891007f774afe8e4ec6815b20abd12fd998c5d9",
+      "url": "https://raw.githubusercontent.com/theinterfold/interfold/467f1e9bd2d3d65931ace37dbaf195d8e9ad595a/packages/interfold-contracts/contracts/registry/BondingRegistry.sol",
+      "matched": true
+    },
+    {
+      "id": "T151",
+      "sha256": "41b8dc6a360e54827135de0420ce0a7bef863af398507b5b61832a3e38e70bcf",
+      "url": "https://raw.githubusercontent.com/altomoney/v1/b1d504fc5895111bf641ccb27a307c22c7fba51e/contracts/lending/vault/AltoVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T152",
+      "sha256": "a55920481ea2e1f1276415af1e801c1a2309e9fba7f1952cffbffac1818515b1",
+      "url": "https://raw.githubusercontent.com/roycoprotocol/royco-vault-makina-strategy/e472acc029668676940fe306de5877a60f3147c8/src/RoycoVaultMakinaStrategy.sol",
+      "matched": true
+    },
+    {
+      "id": "T153",
+      "sha256": "50dd04ff4d733a1ea4c10d2cbf5762f000818039f9ec20ba51c8c39482ea807e",
+      "url": "https://raw.githubusercontent.com/coinbase/custom-stablecoin/8d1bee02ca60b0032a4c9a73c32663aa57fbb0b0/evm/src/TwoStepUpgradeableBeacon.sol",
+      "matched": true
+    },
+    {
+      "id": "T154",
+      "sha256": "1fddbf77852c3ba8a10528bc0c2fb737790ce2845df583fe22a93527b4aad611",
+      "url": "https://raw.githubusercontent.com/saturn-organization/saturn-yield-dollar/c5b19e55a17c5a7fcccffb379404ed1a39970a04/src/StakedUSDat.sol",
+      "matched": true
+    },
+    {
+      "id": "T155",
+      "sha256": "db904867d716673f55e68e1698bcd8103fa8d81d80cbc2d1c722262c88b701c6",
+      "url": "https://raw.githubusercontent.com/coinbase/x402/c0a80b76c50a351c2db45c20925d88b348b81921/contracts/evm/src/x402BasePermit2Proxy.sol",
+      "matched": true
+    },
+    {
+      "id": "T156",
+      "sha256": "b14d361d546ffad5787e3dd6e567bb54ff9b5ad5e280daef576d2a1e02914ffd",
+      "url": "https://raw.githubusercontent.com/sprintertech/sprinter-stash-contracts/917bb28a0774424d6d83cc50b4c9b199527a57c6/contracts/LiquidityHub.sol",
+      "matched": true
+    },
+    {
+      "id": "T157",
+      "sha256": "22a1ba4a05eea939b172e73f53bf7dae0b2389d0e45eed87fe89c60f03f26292",
+      "url": "https://raw.githubusercontent.com/lista-dao/moolah/cca375aead835fe9ea1461c47fd26b1ed7242728/src/utils/CreditToken.sol",
+      "matched": true
+    },
+    {
+      "id": "T158",
+      "sha256": "e33ee43d145cd9935550f03d093b47d09c6d5823e05f4fb29a2efa763bdf9bd5",
+      "url": "https://raw.githubusercontent.com/sunrisedotdev/settlementsale/856feeb9ca140db19fcb5a08ae615320dd8ebdb3/src/sales/SettlementSale.sol",
+      "matched": true
+    },
+    {
+      "id": "T159",
+      "sha256": "69e0d3a65e178d728de07dc02dd7a58f840946f849386c52f1411e48002ebfb9",
+      "url": "https://raw.githubusercontent.com/morpho-org/midnight/41c8405a5e4c9ea5785bdbe506d8880c4bcbd596/src/ratifiers/ApprovalRatifier.sol",
+      "matched": true
+    },
+    {
+      "id": "T160",
+      "sha256": "f42dd01dcd3429f1bf1490ef8f80297424c7e734384009965061072edc4737f2",
+      "url": "https://raw.githubusercontent.com/AltitudeDP/unit-core/4a5a3b53c79b9bcf76350604d431838d9baaebcc/src/CumulativeMerkleDrop.sol",
+      "matched": true
+    },
+    {
+      "id": "T161",
+      "sha256": "edf7398cee5e380d1be49a9774699755f2b7a0b9b9b7ec55aeb002fd187dce42",
+      "url": "https://raw.githubusercontent.com/OpenZeppelin/openzeppelin-confidential-contracts/49e71451cb06a52c0792f6104ea394475bbe26f7/contracts/token/ERC7984/ERC7984.sol",
+      "matched": true
+    },
+    {
+      "id": "T162",
+      "sha256": "499dbfa631987eac73071f0e7de46c1703695814182867b8940a3481f6adec15",
+      "url": "https://raw.githubusercontent.com/cowprotocol/euler-integration-contracts/dcb908c9b9320c0deac5f73ab11e5a6e39da1e39/src/CowEvcClosePositionWrapper.sol",
+      "matched": true
+    },
+    {
+      "id": "T163",
+      "sha256": "43baf63bfd836dcf90681e22dfb69a67e021ae2fc43a39f921a1d1b9d4160115",
+      "url": "https://raw.githubusercontent.com/scroll-tech/usx-contracts/d69433e75e37cab22defbf80b1fd89c4d6a526cc/src/cloak/PrivateGatewayScroll.sol",
+      "matched": true
+    },
+    {
+      "id": "T164",
+      "sha256": "b9b5ec9ed769e4485b9be97956a21430f7e25bb5939b721e34303ff22e31c444",
+      "url": "https://raw.githubusercontent.com/daimon-dao/daimon-dao/4f89ab09d878b6d94e876c52be9a4920d4e8620f/src/DaimonV2.sol",
+      "matched": true
+    },
+    {
+      "id": "T165",
+      "sha256": "74e2e31eddc28ca8f6b519fb999366786e5195436c2fe87c3a3be8a3cdc9c186",
+      "url": "https://raw.githubusercontent.com/morpho-org/midnight/41c8405a5e4c9ea5785bdbe506d8880c4bcbd596/src/ratifiers/EcrecoverRatifier.sol",
+      "matched": true
+    },
+    {
+      "id": "T166",
+      "sha256": "c21fb48285ffec4563f41677db3e62230f367993d8506e5e6116ee994a895677",
+      "url": "https://raw.githubusercontent.com/eco/eco-routes/bc1097b3a3cbb4b59beef9ca8ca79dc8b37e7b63/contracts/prover/LocalProver.sol",
+      "matched": true
+    },
+    {
+      "id": "T167",
+      "sha256": "ed2a172dcfeb16fc175fc1804dc9e99ea12446842f656f2c2ac82482002fe4b7",
+      "url": "https://raw.githubusercontent.com/OpenZeppelin/openzeppelin-confidential-contracts/49e71451cb06a52c0792f6104ea394475bbe26f7/contracts/token/ERC7984/extensions/ERC7984Rwa.sol",
+      "matched": true
+    },
+    {
+      "id": "T168",
+      "sha256": "a5a0be1d6ab5f85de430d8ebcd7047093371802c95b88cbc4600cf8dcb2a9d13",
+      "url": "https://raw.githubusercontent.com/FenixProtocol/nest-core/886d90b066c06aad9f44857e5dcd91bd4a84e47b/contracts/dexV2/Pair.sol",
+      "matched": true
+    },
+    {
+      "id": "T169",
+      "sha256": "033ae30ce7a728081ca6cf34e050c970a5ed23fbab21ca81b66f4c8bd759af5e",
+      "url": "https://raw.githubusercontent.com/theinterfold/interfold/467f1e9bd2d3d65931ace37dbaf195d8e9ad595a/packages/interfold-contracts/contracts/registry/CiphernodeRegistryOwnable.sol",
+      "matched": true
+    },
+    {
+      "id": "T170",
+      "sha256": "0560b47699e536400cbc97b8ae7057ab75704555c9981fb3e798be3630182738",
+      "url": "https://raw.githubusercontent.com/promis-finance/promis-contracts/4cd2d43122bf10c173b16d9a017415f35839c003/contracts/oracles/OracleRedStoneAdaptor.sol",
+      "matched": true
+    },
+    {
+      "id": "T171",
+      "sha256": "e34cae41ccdf6283f4bd7537dc7cca6005294fa1c605431658a135bba1f8817a",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/6b800cec2ce698eac65bc43d2f253d70bb7815ce/src/manager/rebalancer/Retargetter.sol",
+      "matched": true
+    },
+    {
+      "id": "T172",
+      "sha256": "69c11cf558e7b018680e689ee0fff3c2cee28b18f2efd67fe0bbefb9a7185063",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/fb03efa5fb6786b881aef017d10d926d19739a0c/src/facility/base/FacilityIntents.sol",
+      "matched": true
+    },
+    {
+      "id": "T173",
+      "sha256": "b9188f54c3b2433418bb42ffbdf42d488aebfe38ecbdfb0677719634bc43e344",
+      "url": "https://raw.githubusercontent.com/sablier-labs/lockup/7c9d5d4b11142c47014393eb4df4b590f1d9bdc2/lockup/src/SablierLockup.sol",
+      "matched": true
+    },
+    {
+      "id": "T174",
+      "sha256": "f90dcaa8b292ca9fb52ba009c72d7ac0e0d79684f20f92d803f0f2ad7216303b",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/fb03efa5fb6786b881aef017d10d926d19739a0c/src/facility/base/FacilityPositionManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T175",
+      "sha256": "43e23949d22ffc613e2cfc80511350f4f87a613f05c122cb8e571aae9c79e9e9",
+      "url": "https://raw.githubusercontent.com/saturn-organization/saturn-yield-dollar/c8c5a4cdadaa4aa52e5968eb40559e86c27ce1e7/src/WithdrawalQueueERC721.sol",
+      "matched": true
+    },
+    {
+      "id": "T176",
+      "sha256": "9e242b8bc9bf01267ad91885e004ca7a39bbbafbfa3cd5d1dedb713c0390ca4b",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/fea256adfc90d162c33917099985a69427a1129d/src/facets/curve/CurveFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T177",
+      "sha256": "7aaff464c8c82d559e1c1f2294bfcd2d9df58a95c1fce13342c3278699dfef5e",
+      "url": "https://raw.githubusercontent.com/sprintertech/sprinter-stash-contracts/917bb28a0774424d6d83cc50b4c9b199527a57c6/contracts/LiquidityPoolStablecoin.sol",
+      "matched": true
+    },
+    {
+      "id": "T178",
+      "sha256": "17c623d0b050d83bdb692a9d45cac48e50dd9f7cd01093a08412069dca4e0ec1",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/ONCHAINID/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/SmartAccount.sol",
+      "matched": true
+    },
+    {
+      "id": "T179",
+      "sha256": "4476866a00e47011a93351f31a5e6321f4e1f89fa0c7753fd09cf3148c697471",
+      "url": "https://raw.githubusercontent.com/cowprotocol/euler-integration-contracts/dcb908c9b9320c0deac5f73ab11e5a6e39da1e39/src/CowEvcCollateralSwapWrapper.sol",
+      "matched": true
+    },
+    {
+      "id": "T180",
+      "sha256": "418ebbfb6e2f9accd8d3771519ab60ceee02d25c1cae2a019fe7e70197f85180",
+      "url": "https://raw.githubusercontent.com/3FLabs/grunt/fb03efa5fb6786b881aef017d10d926d19739a0c/src/request/abstract/tokens/TokenController.sol",
+      "matched": true
+    },
+    {
+      "id": "T181",
+      "sha256": "3e9c424f7dd03f7ab8f63ae43f27d8aafcd53feea292e365dbbe0e4961d45e87",
+      "url": "https://raw.githubusercontent.com/FenixProtocol/nest-core/886d90b066c06aad9f44857e5dcd91bd4a84e47b/contracts/dexV2/RouterV2.sol",
+      "matched": true
+    },
+    {
+      "id": "T182",
+      "sha256": "c9d906f2cf1846962c9fe3b7b1bc3385db39551f2245543f4107c64b0ad12bfd",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/fea256adfc90d162c33917099985a69427a1129d/src/facets/erc4626/ERC4626Facet.sol",
+      "matched": true
+    },
+    {
+      "id": "T183",
+      "sha256": "38ce6500895ee7b954b89b73f13ee186e0790bdff388e92c060baada7abb4443",
+      "url": "https://raw.githubusercontent.com/lista-dao/moolah/dde336dd02aa932c8d625b371a7d5f9933cecf9b/src/broker/LendingBroker.sol",
+      "matched": true
+    },
+    {
+      "id": "T184",
+      "sha256": "15019b095272ad3b7842f482f92e93cb06ed5c07e8a46dc73719e288306c469c",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/fea256adfc90d162c33917099985a69427a1129d/src/facets/layer-zero/LayerZeroFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T185",
+      "sha256": "a269b4f43e281ad5d5108715fe501431ec5d02162eec3cd0745365d9a5b53e8a",
+      "url": "https://raw.githubusercontent.com/promis-finance/promis-contracts/4cd2d43122bf10c173b16d9a017415f35839c003/contracts/core/ProTokenOperations.sol",
+      "matched": true
+    },
+    {
+      "id": "T186",
+      "sha256": "f98f89bd185093db52143ec25cd7779b20a9d21eb71f29076374577d86620da8",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/utils/AccessManagedOwnableBase.sol",
+      "matched": true
+    },
+    {
+      "id": "T187",
+      "sha256": "d151b90d2ea15497980cc0608f356ebda8b8f3017abb50645012099ad7e3b98c",
+      "url": "https://raw.githubusercontent.com/vana-com/vana-smart-contracts/e6c258a6cb3723ec69125c2eb01293ad7be6b393/contracts/vanaStaking/vanaPoolTreasury/VanaPoolTreasuryImplementation.sol",
+      "matched": true
+    },
+    {
+      "id": "T188",
+      "sha256": "c24fe9df534d5f32a1e69d0c8b69b88a178150a031a82d692e1dce8626b76f4f",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/dc54647a8fb8cd9fe313e95d149cb9c65d36e2c6/src/facets/otc/OTCFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T189",
+      "sha256": "92762b4c0958120b9e13ba8feada3248f153040786771a7c03b90503e14eeb9c",
+      "url": "https://raw.githubusercontent.com/convex-eth/voting/8a6d1d243feaa0d786263f503cfce96459423aaf/src/FxGaugeExecutor.sol",
+      "matched": true
+    },
+    {
+      "id": "T190",
+      "sha256": "2e1a1876f38512b1477712342e7ec22a473a3e05815554485fd5827c28971da5",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/utils/AccessManagedOwnableUpgradeable.sol",
+      "matched": true
+    },
+    {
+      "id": "T191",
+      "sha256": "938c71235cae58c0cd7d707e62ee933d7f116a4ecdb35651eede8ee7a2d805e4",
+      "url": "https://raw.githubusercontent.com/cowprotocol/euler-integration-contracts/dcb908c9b9320c0deac5f73ab11e5a6e39da1e39/src/InboxFactory.sol",
+      "matched": true
+    },
+    {
+      "id": "T192",
+      "sha256": "e10a1ed365ebee38abe281173be5624c8304b160dd613891790f70de7b000548",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/fea256adfc90d162c33917099985a69427a1129d/src/facets/pendle/PendleFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T193",
+      "sha256": "4f420e0a8256e9b2326f39c27ccaab92250329aa32a5f1c7720a7303a0f7242b",
+      "url": "https://raw.githubusercontent.com/lista-dao/moolah/dde336dd02aa932c8d625b371a7d5f9933cecf9b/src/utils/PositionManager.sol",
+      "matched": true
+    },
+    {
+      "id": "T194",
+      "sha256": "9911ce0b3bb1e062dcef59cc23c831ee5b164c3d348ac9985457a578081ac845",
+      "url": "https://raw.githubusercontent.com/T-REX-Network/T-REX/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/ERC-3643/base/ERC3643IdentityRegistryStorage.sol",
+      "matched": true
+    },
+    {
+      "id": "T195",
+      "sha256": "6b5539009fccd255fed7c3d2ebbe4a284a7f4c10f2c288eec3edc94a01442a33",
+      "url": "https://raw.githubusercontent.com/promis-finance/promis-contracts/4cd2d43122bf10c173b16d9a017415f35839c003/contracts/vaults/ProTokenPlus/ProTokenPlusOperations.sol",
+      "matched": true
+    },
+    {
+      "id": "T196",
+      "sha256": "223bd4299726265bd717918870dd1c8463d10e29d2128270cdd70d1870d755a7",
+      "url": "https://raw.githubusercontent.com/sky-ecosystem/diamond-pau/fea256adfc90d162c33917099985a69427a1129d/src/facets/weeth/WEETHFacet.sol",
+      "matched": true
+    },
+    {
+      "id": "T197",
+      "sha256": "ce9fcc897c201fb080f686446c5e3a8e8d74c929d377a52771fd254442dbb7d0",
+      "url": "https://raw.githubusercontent.com/theinterfold/interfold/723bed2eeb93beb20900a444bf7c78aa2d8cff16/examples/CRISP/packages/crisp-contracts/contracts/CRISPProgram.sol",
+      "matched": true
+    },
+    {
+      "id": "T198",
+      "sha256": "641c0d0e0ddfe1aa34377889edc5af44ff2a9d9e2a2c15bdf37662c6b2afd678",
+      "url": "https://raw.githubusercontent.com/lista-dao/moolah/528802d300733794377708e1b4d7e49177d1c832/src/utils/PositionMigrator.sol",
+      "matched": true
+    },
+    {
+      "id": "T199",
+      "sha256": "7d369a3847364ea5dfdea265fdc9a839fa1395571d83e6938cd0d748ee7e19cc",
+      "url": "https://raw.githubusercontent.com/promis-finance/promis-contracts/4cd2d43122bf10c173b16d9a017415f35839c003/contracts/vaults/ProTokenPlus/StrategyVault.sol",
+      "matched": true
+    },
+    {
+      "id": "T200",
+      "sha256": "2e403f88d3a89404b613041b74e07d545f4add13c86ad0d871d99b3794768f77",
+      "url": "https://raw.githubusercontent.com/theinterfold/interfold/467f1e9bd2d3d65931ace37dbaf195d8e9ad595a/packages/interfold-contracts/contracts/token/InterfoldTicketToken.sol",
+      "matched": true
+    },
+    {
+      "id": "E001",
+      "sha256": "eca041273a335acea7088ac48b78be7008b2a3c75d162e7bf6180e3ff0889b35",
+      "url": "https://raw.githubusercontent.com/profmohit-edu/sarmf-framework/ee42c2a0d832b204126686439e882017639d12ef/contracts/SC01_Reentrancy/VulnerableBank.sol",
+      "matched": true
+    },
+    {
+      "id": "E002",
+      "sha256": "8705c604f369a342f0676104a930c96bfdeeb7be364bb146f5473ed31a6e43f5",
+      "url": "https://raw.githubusercontent.com/profmohit-edu/sarmf-framework/ee42c2a0d832b204126686439e882017639d12ef/contracts/SC04_UncheckedCall/UncheckedCallSample.sol",
+      "matched": true
+    },
+    {
+      "id": "E003",
+      "sha256": "76b21368effff258a5d254c340eb0815df3dbbbe0122a3a07b0f031b425c18b5",
+      "url": "https://raw.githubusercontent.com/profmohit-edu/sarmf-framework/ee42c2a0d832b204126686439e882017639d12ef/contracts/SC05_DOS/DOSSample.sol",
+      "matched": true
+    },
+    {
+      "id": "E004",
+      "sha256": "7948dece195f1f0ad590ec0471fd8e29d5dd67d8c6eaffa364f58ad711316970",
+      "url": "https://raw.githubusercontent.com/branover/defi-ctf/af3f5e1d8ea3f41953f17dea7785e79e805ac6fc/contracts/src/hacks/UnprotectedOwnership.sol",
+      "matched": true
+    },
+    {
+      "id": "E005",
+      "sha256": "0820124de03f2addf90d4cd854d29e7c03d5f17ea26ec7c50555c60f21cdb3cc",
+      "url": "https://raw.githubusercontent.com/branover/defi-ctf/af3f5e1d8ea3f41953f17dea7785e79e805ac6fc/contracts/src/hacks/VulnerableVault.sol",
+      "matched": true
+    },
+    {
+      "id": "E006",
+      "sha256": "0f9492e9e9a24f58f57b1ef2aa8aef9d525e46afbcf1f44653e44ae3383c0718",
+      "url": "https://raw.githubusercontent.com/branover/defi-ctf/af3f5e1d8ea3f41953f17dea7785e79e805ac6fc/contracts/src/tutorial/InsecureToken.sol",
+      "matched": true
+    },
+    {
+      "id": "E007",
+      "sha256": "280e657803373b361ecbb83bc7b3035add66f85ed5e6183f54c673b324607357",
+      "url": "https://raw.githubusercontent.com/branover/defi-ctf/af3f5e1d8ea3f41953f17dea7785e79e805ac6fc/contracts/src/nft/UnprotectedCollection.sol",
+      "matched": true
+    },
+    {
+      "id": "E008",
+      "sha256": "bfa4f98972f6b52a222cc45ea075fa1b2700c76cfda9f226aacfbac4eed5f08a",
+      "url": "https://raw.githubusercontent.com/OWASP/owasp-scs/fefd476b83074666ada2d816f103436a18e1ece4/docs/SCWE/SCSVS-BLOCK/SCWE-153.md",
+      "extracted_markdown_lines": [
+        29,
+        37
+      ],
+      "matched": true
+    },
+    {
+      "id": "E009",
+      "sha256": "3a10f66204b56ebbf02b4e64c511f315652a8dd3dd3ba9e71c72bc020e964067",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_01.sol",
+      "matched": true
+    },
+    {
+      "id": "E010",
+      "sha256": "3547ee96e9f9572dbe7117d61c440ccb20afa43feb83c86c00104fac8b6d9690",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_03.sol",
+      "matched": true
+    },
+    {
+      "id": "E011",
+      "sha256": "1c36d87840e125135fb7dc30a25f79481f8ab4d6bd952822c8e069c6e138673d",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_05.sol",
+      "matched": true
+    },
+    {
+      "id": "E012",
+      "sha256": "55e9996ee0fd487e9707ea0a33df8524f26a17f8dbf1cd057fd4f556534d0980",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_07.sol",
+      "matched": true
+    },
+    {
+      "id": "E013",
+      "sha256": "9f77a8cb7b945e13928e82357c8e51ea45daf05c5b175bcdbef86c5e6e89ef8d",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_09.sol",
+      "matched": true
+    },
+    {
+      "id": "E014",
+      "sha256": "796cfc96f937c421050316af4b2ba098d9c9a08088b349295300f622bed7957c",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_11.sol",
+      "matched": true
+    },
+    {
+      "id": "E015",
+      "sha256": "d953c3338570c42ed10493c2b1ae1e78b0626b19bddebd3cb205eeb252474bc9",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_13.sol",
+      "matched": true
+    },
+    {
+      "id": "E016",
+      "sha256": "19da4c94d3c3ce7147eda159e82fd38ae9d6a36494e859406131c9eec00d8af0",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_15.sol",
+      "matched": true
+    },
+    {
+      "id": "E017",
+      "sha256": "3ff37f8b4af06cff3455baf7b48829c2ed56de327ba4cfcae7ee7c082927c5e8",
+      "url": "https://raw.githubusercontent.com/dcommey-research/sol-llm-eval/3f59922febeed83707aa5acdacc5633c1a39d231/data/fresh-ccnc2027/unit_17.sol",
+      "matched": true
+    },
+    {
+      "id": "E018",
+      "sha256": "9b45cb7996795c545ccf8110a789f3035320c949764d69e4e95d8b4b0a5e5e48",
+      "url": "https://raw.githubusercontent.com/caohansg2025-cloud/EVM-Analyzer-SC6107/fe849571943a1d110b2f0f077a31f45630a4daee/test_contracts/UncheckedCall.sol",
+      "matched": true
+    },
+    {
+      "id": "E019",
+      "sha256": "6e41f40b1d5e28753f033cdfd751b7c2d8ffc04f30d1c622950be8ed0940d3af",
+      "url": "https://raw.githubusercontent.com/Augusto-Lima-AppSec/Solidity-Security-Check-GOAT/6fffbf89fd9340434a6894cb2054e75db32fb859/contracts/WeakLottery.sol",
+      "matched": true
+    },
+    {
+      "id": "E020",
+      "sha256": "3d91a4c3b884afb01825deadc56a6091ab55594ce585435c3e244a977e2757b2",
+      "url": "https://raw.githubusercontent.com/AlamTonoy/timestamp_dependence/c60abd45ca5b6cb6677dca0cd07248dffd23e301/contracts/generated/deadline_bypass/contract_001.sol",
+      "matched": true
+    },
+    {
+      "id": "E021",
+      "sha256": "c3e1c384bab99d7cbd14287df5ab027bc6c8b3a8ddf66e3a49a0ba466183d32e",
+      "url": "https://raw.githubusercontent.com/caohansg2025-cloud/EVM-Analyzer-SC6107/5811e365805b808744f48d7ccaee0d56bd52b278/test_contracts/AccessControlBug.sol",
+      "matched": true
+    },
+    {
+      "id": "E022",
+      "sha256": "e28dd9950b77c3ad75bc60ded6bfde90def57ee4592f6f1e84cdd647b07fdabb",
+      "url": "https://raw.githubusercontent.com/abroskii/solidity-vuln-scanner/3738d4ca07646a2a7bbd66d078e4d6f75207d553/fixtures/vulnerable/timestamp_dependence.sol",
+      "matched": true
+    },
+    {
+      "id": "E023",
+      "sha256": "96deaee6c5638f7cbf4c158c62a17322d90ec065ad2245616490de4bcd3d6291",
+      "url": "https://raw.githubusercontent.com/Akshath-19/simple-lottery-contract/23c50e3813b071b2641a99a04a86dbb575b4bca4/src/Raffle.sol",
+      "matched": true
+    },
+    {
+      "id": "E024",
+      "sha256": "5d0a972aea82ae8aa6606a44a0da6ed8f4674cc69e72ef6a0e14d1af04273f91",
+      "url": "https://raw.githubusercontent.com/AstraeusZhao/evm-patterns/1d2ba487dcb22c90f78326bf798c3c3f1bc0ce0c/src/Randomness/Randomness.sol",
+      "matched": true
+    },
+    {
+      "id": "E025",
+      "sha256": "5c1093ed6afb4748a70a1513b46650523abf6a2c8f725beb97dbfa3c3829f922",
+      "url": "https://raw.githubusercontent.com/Blockhertz/solidity-security-examples/df9c8580885d4c11906279566ce65858f843977a/contracts/unchecked-returns/Vulnerable.sol",
+      "matched": true
+    },
+    {
+      "id": "E026",
+      "sha256": "1d095ccdc0ede485e777e24beb37413256fe90d17b2580b244fedf09a77b0c0c",
+      "url": "https://raw.githubusercontent.com/bigguybobby/lottery/c0aab58720001daf85a6ea0222d9b434d1072db1/contracts/src/Lottery.sol",
+      "matched": true
+    },
+    {
+      "id": "E027",
+      "sha256": "cc51e24517da2fc71c9ffcec7e9982f8513fc3a7edfd1367c6dc6939bee1e791",
+      "url": "https://raw.githubusercontent.com/Emmyhack/Truent/0623383e98558869fe6aa1af5374683f229f0895/crates/analyzer/evm/tests/corpus/bad/unchecked_returns.sol",
+      "matched": true
+    },
+    {
+      "id": "E028",
+      "sha256": "961d5ab22ad2acb697ec2f80a681c2e831e77520a6446eee6db94ab73dcae2d5",
+      "url": "https://raw.githubusercontent.com/DicksonWu654/ai-scanner-solidity-fixture/d815773afc344e9a854d8e7e70dd549a5adeef6e/src/ContractA.sol",
+      "matched": true
+    },
+    {
+      "id": "E029",
+      "sha256": "5bf13edaa7a685674b8682e61b56121c32852284087220b48796ccbaec4b9bf3",
+      "url": "https://raw.githubusercontent.com/LaelaZorana/solidity-audit-ai/4e48e6997d2551afdd00e7b89ad0d75b57c0ea1c/samples/vulnerable/UncheckedCall.sol",
+      "matched": true
+    },
+    {
+      "id": "E030",
+      "sha256": "fbe96fc81bfea00558a104349b48706137c8631b58bf6ab01212242afa2578ba",
+      "url": "https://raw.githubusercontent.com/JN13012/smart-contract-ctf/17fbf5b072cd74578c09f05a7c781d2cb07f90ec/src/03-Randomness/Lottery.sol",
+      "matched": true
+    },
+    {
+      "id": "E031",
+      "sha256": "ddad21b64f0b6fdb5ee69f556e6d346baca94d67678cd7afafdbcc2fc3874704",
+      "url": "https://raw.githubusercontent.com/shawnaydelotte/smartypants/e396d752e2046a82cac1a7ce283d55975bb87387/evm/src/modules/m4-security/examples/UncheckedReturn.sol",
+      "matched": true
+    },
+    {
+      "id": "E032",
+      "sha256": "f6fb670c029a9655580561f5edc4030fb7f481eea14c87017b3a1f4c034e8b31",
+      "url": "https://raw.githubusercontent.com/Sizayd/Blockchain/86a5782634a7f86de417b31f1c07c88ee73c7b96/final-project-vulnerablevault/contracts/VulnerableVault.sol",
+      "matched": true
+    },
+    {
+      "id": "E033",
+      "sha256": "49e9d908c5f4229fc0dc91894695dfd99c8a99e3e06670e8eae3a4069c5ad609",
+      "url": "https://raw.githubusercontent.com/zainulabideen909/Smart-Contract-Vulnerability-Detection/28f0a5f6e8750eb43afafdf3c16f5299f2c8dbd6/src/vulnerable/UncheckedSendPayout.sol",
+      "matched": true
+    },
+    {
+      "id": "E034",
+      "sha256": "5f342de7a53b5d0db7ba1a41f0eac961f7494f6f5563abc1b6201eaa0a7aca8d",
+      "url": "https://raw.githubusercontent.com/LaelaZorana/solidity-audit-ai/4e48e6997d2551afdd00e7b89ad0d75b57c0ea1c/samples/vulnerable/Lottery.sol",
+      "matched": true
+    },
+    {
+      "id": "E035",
+      "sha256": "83c65eddac75f67509ac9fa6bab019f586ba545f6b0272d9c4707ee83632c78a",
+      "url": "https://raw.githubusercontent.com/abroskii/solidity-vuln-scanner/3738d4ca07646a2a7bbd66d078e4d6f75207d553/fixtures/vulnerable/unchecked_call.sol",
+      "matched": true
+    },
+    {
+      "id": "E036",
+      "sha256": "d9ccdab1411494afc37196840c9a40e9812b00929c33e48e4d2151dba5a14eed",
+      "url": "https://raw.githubusercontent.com/AstraeusZhao/evm-patterns/1d2ba487dcb22c90f78326bf798c3c3f1bc0ce0c/src/UncheckedCall/UncheckedCall.sol",
+      "matched": true
+    },
+    {
+      "id": "E037",
+      "sha256": "f3a858f623108a6c6a77f26d8b33911fe535fc8c09c379989c06004deaead781",
+      "url": "https://raw.githubusercontent.com/zainulabideen909/Smart-Contract-Vulnerability-Detection/28f0a5f6e8750eb43afafdf3c16f5299f2c8dbd6/src/vulnerable/InsecureLottery.sol",
+      "matched": true
+    }
+  ]
+}

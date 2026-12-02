@@ -1,0 +1,13 @@
+{
+  "screening_records": 363,
+  "terminal_decisions": {
+    "eligible": 272,
+    "unresolved_or_rejected_by_compiler": 47,
+    "abstract_declaration_only": 24,
+    "annotation_scope_or_source_disagreement": 8,
+    "duplicate_published_parent_or_declaration": 12
+  },
+  "selected": 200,
+  "selected_by": "label- and source-based constrained selection",
+  "scope": "Counts begin at traceable source and label bindings; search hits and unannotated candidates are excluded from this denominator."
+}

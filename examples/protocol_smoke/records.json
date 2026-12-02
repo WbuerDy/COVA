@@ -1,0 +1,266 @@
+[
+  {
+    "id": "unchecked_positive",
+    "filename": "Contract.sol",
+    "source": "pragma solidity ^0.8.20;\ncontract Caller {\n    function pay(address payable to) external payable {\n        to.call{value: msg.value}(\"\");\n    }\n}\n",
+    "evidence": [
+      {
+        "id": "report-1",
+        "source": "fixture-1",
+        "snapshot_id": "6a1a9822ae80e165aaea77730c6c06bdb5e35c910f8b0eab6af51fc3f7cb13f7",
+        "category": "SWC-104",
+        "function": "pay",
+        "quotes": [
+          "to.call{value: msg.value}(\"\")"
+        ],
+        "description": "Low-level call return may be unchecked"
+      }
+    ],
+    "tool_runs": [
+      {
+        "id": "fixture-1",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-104"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      }
+    ],
+    "upstream_cost": {
+      "calls": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "checked_negative",
+    "filename": "Contract.sol",
+    "source": "pragma solidity ^0.8.20;\ncontract Caller {\n    function pay(address payable to) external payable {\n        (bool ok,) = to.call{value: msg.value}(\"\");\n        require(ok, \"call failed\");\n    }\n}\n",
+    "evidence": [
+      {
+        "id": "report-1",
+        "source": "fixture-1",
+        "snapshot_id": "4919e82995c4be380a9feb0cc21bda8d1b8654bd8887bca58d1e6e0ac4a3ecc8",
+        "category": "SWC-104",
+        "function": "pay",
+        "quotes": [
+          "to.call{value: msg.value}(\"\")"
+        ],
+        "description": "Low-level call return may be unchecked"
+      }
+    ],
+    "tool_runs": [
+      {
+        "id": "fixture-1",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-104"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      }
+    ],
+    "upstream_cost": {
+      "calls": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "reentrant_positive",
+    "filename": "Contract.sol",
+    "source": "pragma solidity ^0.8.20;\ncontract Vault {\n    mapping(address => uint256) public balances;\n    function deposit() external payable { balances[msg.sender] += msg.value; }\n    function withdraw() external {\n        uint256 amount = balances[msg.sender];\n        require(amount > 0);\n        (bool ok,) = msg.sender.call{value: amount}(\"\");\n        require(ok, \"call failed\");\n        balances[msg.sender] = 0;\n    }\n}\n",
+    "evidence": [
+      {
+        "id": "report-1",
+        "source": "fixture-1",
+        "snapshot_id": "da09a9b0935bbdb8a7b48e6234cc24b46156831352fcd956b543242749183269",
+        "category": "SWC-107",
+        "function": "withdraw",
+        "quotes": [
+          "msg.sender.call{value: amount}(\"\")"
+        ],
+        "description": "External call may occur before balance update"
+      }
+    ],
+    "tool_runs": [
+      {
+        "id": "fixture-1",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-107"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      }
+    ],
+    "upstream_cost": {
+      "calls": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "locked_negative",
+    "filename": "Contract.sol",
+    "source": "pragma solidity ^0.8.20;\ncontract Vault {\n    bool private entered;\n    modifier nonReentrant() {\n        require(!entered, \"reentrant\");\n        entered = true;\n        _;\n        entered = false;\n    }\n    mapping(address => uint256) public balances;\n    function deposit() external payable { balances[msg.sender] += msg.value; }\n    function withdraw() external nonReentrant {\n        uint256 amount = balances[msg.sender];\n        require(amount > 0);\n        (bool ok,) = msg.sender.call{value: amount}(\"\");\n        require(ok, \"call failed\");\n        balances[msg.sender] = 0;\n    }\n}\n",
+    "evidence": [
+      {
+        "id": "report-1",
+        "source": "fixture-1",
+        "snapshot_id": "359426bab675e227e4bc60484b7e5a73f3d9b2a4959bdec23dd263051ab4f2cf",
+        "category": "SWC-107",
+        "function": "withdraw",
+        "quotes": [
+          "msg.sender.call{value: amount}(\"\")"
+        ],
+        "description": "External call may occur before balance update"
+      }
+    ],
+    "tool_runs": [
+      {
+        "id": "fixture-1",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-107"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      }
+    ],
+    "upstream_cost": {
+      "calls": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "missing_guard",
+    "filename": "Contract.sol",
+    "source": "pragma solidity ^0.8.20;\nimport \"./Ownership.sol\";\ncontract Treasury is Ownership {\n    function sweep(address payable to) external onlyOwner {\n        to.transfer(address(this).balance);\n    }\n}\n",
+    "evidence": [
+      {
+        "id": "report-1",
+        "source": "fixture-1",
+        "snapshot_id": "cc7b6038e84bee705d809991c329e1f80293d8a777eb7868cdb0d82857dc0e01",
+        "category": "SWC-105",
+        "function": "sweep",
+        "quotes": [
+          "to.transfer(address(this).balance)"
+        ],
+        "description": "Ether withdrawal may be unprotected"
+      }
+    ],
+    "tool_runs": [
+      {
+        "id": "fixture-1",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-105"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      }
+    ],
+    "upstream_cost": {
+      "calls": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  },
+  {
+    "id": "multiple_reports",
+    "filename": "Contract.sol",
+    "source": "pragma solidity ^0.8.20;\ncontract Caller {\n    function pay(address payable to) external payable {\n        to.call{value: msg.value}(\"\");\n    }\n}\n",
+    "evidence": [
+      {
+        "id": "report-1",
+        "source": "fixture-1",
+        "snapshot_id": "6a1a9822ae80e165aaea77730c6c06bdb5e35c910f8b0eab6af51fc3f7cb13f7",
+        "category": "SWC-104",
+        "function": "pay",
+        "quotes": [
+          "to.call{value: msg.value}(\"\")"
+        ],
+        "description": "Low-level call return may be unchecked"
+      },
+      {
+        "id": "report-2",
+        "source": "fixture-2",
+        "snapshot_id": "6a1a9822ae80e165aaea77730c6c06bdb5e35c910f8b0eab6af51fc3f7cb13f7",
+        "category": "SWC-104",
+        "function": "pay",
+        "quotes": [
+          "to.call{value: msg.value}(\"\")"
+        ],
+        "description": "Low-level call return may be unchecked"
+      }
+    ],
+    "tool_runs": [
+      {
+        "id": "fixture-1",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-104"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      },
+      {
+        "id": "fixture-2",
+        "tool": "synthetic-fixture",
+        "status": "ok",
+        "supports": [
+          "SWC-104"
+        ],
+        "scope": {
+          "files": [
+            "Contract.sol"
+          ]
+        }
+      }
+    ],
+    "upstream_cost": {
+      "calls": 0,
+      "usage": {
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  }
+]

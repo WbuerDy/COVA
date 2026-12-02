@@ -1,0 +1,35 @@
+{
+  "binary": "solc-v0.8.26",
+  "binary_sha256": "d5f23436f443edb85d8e76906d12f0a86ce0490e7663a9e608efeb7a93f149ef",
+  "compiler_stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "compiler_stdout_sha256": "93cc1f4ec746f1707f92c62111b21f9a3a7e930195dfba23afffc740c7573e5c",
+  "diagnostics": [],
+  "process_exit": 0,
+  "scope": "Static type/AST check of the archived abstract declarations. No deployment, wrapper or runtime experiment.",
+  "source_units": 20,
+  "standard_input_sha256": "a1467119cb8e30a0ca3af28dd444e3ec5100fe26cb109737538a0a18ffe8a276",
+  "targets": {
+    "BridgeFungible": {
+      "abstract": true,
+      "bytecode_bytes": 0,
+      "declaration_src": "1121:2410:4",
+      "path": "contracts/crosschain/bridges/abstract/BridgeFungible.sol",
+      "typechecked": true
+    },
+    "BridgeTRC20": {
+      "abstract": true,
+      "bytecode_bytes": 0,
+      "declaration_src": "532:1631:2",
+      "path": "contracts/crosschain/bridges/BridgeTRC20.sol",
+      "typechecked": true
+    },
+    "BridgeTRC7802": {
+      "abstract": true,
+      "bytecode_bytes": 0,
+      "declaration_src": "431:721:3",
+      "path": "contracts/crosschain/bridges/BridgeTRC7802.sol",
+      "typechecked": true
+    }
+  },
+  "version": "solc, the solidity compiler commandline interface\nVersion: 0.8.26+commit.8a97fa7a.Linux.g++\n"
+}

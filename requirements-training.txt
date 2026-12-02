@@ -1,0 +1,9 @@
+# Isolated .venv-train only. CUDA 13 torch wheel supplied by controller runtime.
+# First-run exact versions; core package never imports these GPU dependencies.
+torch==2.13.0+cu130
+transformers==5.19.0
+peft==0.21.2
+accelerate==1.15.0
+# Trainer checks datasets.Dataset; install the package instead of resolving the
+# repository's datasets/ directory as a namespace package.
+datasets==5.2.0

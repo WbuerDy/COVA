@@ -1,0 +1,5 @@
+# Python >= 3.10. Core integration, evaluation and tests use the standard library.
+# Local model tokenization and optional compiler ABI selector checks; no model training needed.
+transformers>=4.46,<6
+sentencepiece>=0.2,<1
+pycryptodome==4.4.0

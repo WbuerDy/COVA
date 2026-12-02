@@ -1,0 +1,72 @@
+{
+  "id": "guarded-withdrawal-demo",
+  "filename": "Vault.sol",
+  "source": "pragma solidity ^0.8.20;\nimport \"./Guard.sol\";\ncontract Vault is Guard {\n    mapping(address => uint) public balances;\n    function deposit() external payable { balances[msg.sender] += msg.value; }\n    function withdraw(address payable to) external nonReentrant {\n        uint amount = balances[msg.sender];\n        (bool ok,) = to.call{value: amount}(\"\");\n        require(ok, \"transfer failed\");\n        balances[msg.sender] = 0;\n    }\n}\n",
+  "dependencies": {
+    "Guard.sol": "pragma solidity ^0.8.20;\ncontract Guard {\n    bool private locked;\n    modifier nonReentrant() {\n        require(!locked, \"reentry\");\n        locked = true;\n        _;\n        locked = false;\n    }\n}\n"
+  },
+  "evidence": [
+    {
+      "id": "slither-warning-1",
+      "source": "slither-run",
+      "file": "Vault.sol",
+      "snapshot_id": "69831cb6992c12c6c992c9223e39e8cfd5404fb2c47eeee5aba8ceb0ab35fa60",
+      "category": "SWC-107",
+      "function": "Vault.withdraw",
+      "lines": [
+        8
+      ],
+      "description": "External call precedes balance update; check the inherited reentrancy guard.",
+      "trigger": "reenter before balance is cleared",
+      "state_variables": [
+        "balances"
+      ]
+    }
+  ],
+  "tool_runs": [
+    {
+      "id": "slither-run",
+      "tool": "slither",
+      "status": "ok",
+      "supports": [
+        "SWC-107"
+      ],
+      "scope": {
+        "files": [
+          "Vault.sol",
+          "Guard.sol"
+        ]
+      }
+    },
+    {
+      "id": "mythril-run",
+      "tool": "mythril",
+      "status": "timeout",
+      "supports": [
+        "SWC-107",
+        "SWC-104"
+      ],
+      "scope": null
+    },
+    {
+      "id": "smartcheck-run",
+      "tool": "smartcheck",
+      "status": "ok",
+      "supports": [
+        "SWC-101"
+      ],
+      "scope": {
+        "files": [
+          "Vault.sol"
+        ]
+      }
+    }
+  ],
+  "upstream_cost": {
+    "calls": 0,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,803 @@
+{
+  "provenance": "work/smartbugs-helpers-20261101/controls-native-scoped",
+  "labels": {
+    "SWC-101": "Integer overflow and underflow",
+    "SWC-104": "Unchecked call return value",
+    "SWC-105": "Unprotected Ether withdrawal",
+    "SWC-107": "Reentrancy",
+    "SWC-114": "Transaction order dependence",
+    "SWC-116": "Block timestamp dependence",
+    "SWC-120": "Weak randomness",
+    "SWC-128": "Denial of service through gas limit",
+    "benchmark_other": "Other benchmark vulnerability types: uninitialized storage references and short-address / ABI input-length issues. This is a benchmark group, not an SWC ID.",
+    "no_target": "No target vulnerability found within the analyzed scope; not a safety proof"
+  },
+  "cases": {
+    "explicit_failure_revert": {
+      "packet": {
+        "schema_version": 1,
+        "source_policy": "strict_no_source",
+        "candidates": [
+          {
+            "id": "C1",
+            "category": "SWC-104",
+            "alignment": "aligned",
+            "evidence_ids": [
+              "D1",
+              "F1",
+              "G1",
+              "G2",
+              "O1",
+              "O2",
+              "O3",
+              "R1"
+            ],
+            "tool_observations": [
+              {
+                "run_id": "T1",
+                "status": "unknown",
+                "support": "unknown",
+                "scope": "unknown",
+                "observation": "reported",
+                "polarity": "support",
+                "report_ids": [
+                  "R1"
+                ]
+              }
+            ],
+            "deferred_evidence_ids": []
+          }
+        ],
+        "compiler": {
+          "status": "unknown",
+          "version": null
+        },
+        "evidence": [
+          {
+            "id": "D1",
+            "kind": "call_relation",
+            "function_id": "F1",
+            "order": 1,
+            "target_function_ids": [],
+            "resolution": "external_boundary",
+            "control_path": [],
+            "binding_basis": "lexical_declaration",
+            "alternatives": [],
+            "external_boundary": {
+              "operation": "call",
+              "receiver_basis": "address_declaration",
+              "outcome": "unknown",
+              "failure_reporting": "success_flag",
+              "execution_context": "callee_context"
+            }
+          },
+          {
+            "id": "F1",
+            "kind": "function",
+            "file_id": "P1",
+            "function_kind": "function",
+            "visibility": "public"
+          },
+          {
+            "id": "G1",
+            "kind": "guard",
+            "guard_kind": "if",
+            "function_id": "F1",
+            "order": 3,
+            "applicability": "not_proven",
+            "control_path": [],
+            "condition": {
+              "kind": "unary",
+              "operator": "!",
+              "operand": {
+                "kind": "symbol",
+                "id": "V1",
+                "role": "unknown_symbol"
+              }
+            },
+            "operation_relations": [
+              {
+                "operation_id": "O2",
+                "source_order": "after",
+                "scope_relation": "encloses_risk_syntax",
+                "result_symbol_ids": [
+                  "V1"
+                ],
+                "value_relation": "symbol_identity_only",
+                "intervening_write_ids": []
+              }
+            ],
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "control_ids": []
+          },
+          {
+            "id": "G2",
+            "kind": "control_transfer",
+            "function_id": "F1",
+            "order": 5,
+            "applicability": "not_proven",
+            "control_path": [
+              {
+                "guard_id": "G1",
+                "branch": "true_branch"
+              }
+            ],
+            "effect": "transaction_revert",
+            "block_ids": [
+              "B1",
+              "B2",
+              "B3"
+            ]
+          },
+          {
+            "id": "O1",
+            "kind": "operation",
+            "operation": "write",
+            "function_id": "F1",
+            "order": 0,
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "indexing_mode": "lexical_fallback",
+            "expression": {
+              "kind": "assignment",
+              "operator": "=",
+              "operands": [
+                {
+                  "kind": "symbol",
+                  "id": "V1",
+                  "role": "unknown_symbol"
+                },
+                {
+                  "kind": "call",
+                  "callee": {
+                    "kind": "member",
+                    "base": {
+                      "kind": "symbol",
+                      "id": "V2",
+                      "role": "unknown_symbol"
+                    },
+                    "role": "call"
+                  },
+                  "arguments": [
+                    {
+                      "kind": "literal",
+                      "literal_kind": "string_literal"
+                    }
+                  ]
+                }
+              ]
+            },
+            "control_path": []
+          },
+          {
+            "id": "O2",
+            "kind": "operation",
+            "operation": "external_call",
+            "function_id": "F1",
+            "order": 1,
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "indexing_mode": "lexical_fallback",
+            "expression": {
+              "kind": "call",
+              "callee": {
+                "kind": "member",
+                "base": {
+                  "kind": "symbol",
+                  "id": "V2",
+                  "role": "unknown_symbol"
+                },
+                "role": "call"
+              },
+              "arguments": [
+                {
+                  "kind": "literal",
+                  "literal_kind": "string_literal"
+                }
+              ]
+            },
+            "result_binding": {
+              "status": "assigned",
+              "symbol_ids": [
+                "V1"
+              ]
+            },
+            "control_path": [],
+            "failure_check": {
+              "backend": "slither",
+              "version": [
+                0,
+                11,
+                5
+              ],
+              "status": "all_failure_paths_revert",
+              "scope": "local_failure_continuation"
+            }
+          },
+          {
+            "id": "O3",
+            "kind": "operation",
+            "operation": "call",
+            "function_id": "F1",
+            "order": 5,
+            "block_ids": [
+              "B1",
+              "B2",
+              "B3"
+            ],
+            "indexing_mode": "lexical_fallback",
+            "expression": {
+              "kind": "call",
+              "callee": {
+                "kind": "builtin",
+                "role": "revert"
+              },
+              "arguments": []
+            },
+            "control_path": [
+              {
+                "guard_id": "G1",
+                "branch": "true_branch"
+              }
+            ]
+          },
+          {
+            "id": "R1",
+            "kind": "report",
+            "run_id": "T1",
+            "category": "SWC-104",
+            "polarity": "support",
+            "alignment": "aligned",
+            "operation_ids": [
+              "O2"
+            ],
+            "parent_report_ids": [],
+            "provenance_status": "no_parent_refs",
+            "direct_operation_ids": [
+              "O2"
+            ]
+          }
+        ],
+        "tool_runs": [
+          {
+            "id": "T1",
+            "tool": "other",
+            "status": "unknown",
+            "supports": null,
+            "scope": "unknown",
+            "target_report_count": 1,
+            "unmapped_report_count": 0
+          }
+        ],
+        "coverage": {
+          "status": "candidate_evidence_available",
+          "scope_kind": "target_candidate_context",
+          "target_candidate_count": 1,
+          "target_report_count": 1,
+          "excluded_unmapped_reports": 0,
+          "selected_function_count": 1,
+          "total_function_count": 1,
+          "unreported_categories": [
+            "SWC-101",
+            "SWC-105",
+            "SWC-107",
+            "SWC-114",
+            "SWC-116",
+            "SWC-120",
+            "SWC-128",
+            "benchmark_other"
+          ],
+          "omitted_context_function_count": 0,
+          "omitted_context_operation_count": 0
+        },
+        "semantics": [
+          "reports_are_hypotheses_not_verdicts",
+          "unknown_capability_or_tool_silence_is_not_negative_evidence",
+          "syntactic_order_is_not_execution_or_dominance_proof",
+          "guards_apply_only_within_their_recorded_scope",
+          "library_checks_do_not_protect_unrelated_operations",
+          "conditional_library_effects_require_reachable_execution",
+          "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+          "omitted_and_unmapped_evidence_cannot_establish_safety",
+          "no_source_or_unrestricted_text_is_available_in_this_packet",
+          "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+        ],
+        "symbol_types": [
+          {
+            "id": "V1",
+            "type_family": "boolean",
+            "type_basis": "lexical_declaration"
+          },
+          {
+            "id": "V2",
+            "type_family": "address",
+            "type_basis": "lexical_declaration"
+          }
+        ]
+      },
+      "responses": [
+        {
+          "checks": {
+            "C1": {
+              "risk_observation": "The operation O2 is an external call that returns a boolean success flag. The call is assumed to execute and return FALSE, which",
+              "risk_status": "met",
+              "risk_evidence": [
+                "O2",
+                "D1"
+              ],
+              "protection_observation": "The guard G1 checks the value of V1, which is assigned the result of the external call O2. If V1 is FALSE, the control path will",
+              "protection_status": "blocks",
+              "protection_evidence": [
+                "G1",
+                "G2",
+                "O1"
+              ],
+              "verdict": "refuted",
+              "evidence": [
+                "D1",
+                "F1",
+                "G1"
+              ],
+              "reason": "The guard G1 checks the value of V1, which is assigned the result of the external call O2. If V1 is FALSE, the control path will",
+              "missing": []
+            }
+          }
+        },
+        {
+          "checks": {
+            "C1": {
+              "risk_observation": "The operation O2 is an external call that returns a boolean value. The boolean value is assigned to V1, but the assignment does ",
+              "risk_status": "met",
+              "risk_evidence": [
+                "O2",
+                "D1"
+              ],
+              "protection_observation": "The guard G1 checks the value of V1. If V1 is FALSE, the control path leads to G2, which causes a transaction revert. However, V",
+              "protection_status": "blocks",
+              "protection_evidence": [
+                "G1",
+                "G2",
+                "O3"
+              ],
+              "verdict": "refuted",
+              "evidence": [
+                "D1",
+                "F1",
+                "G1"
+              ],
+              "reason": "The guard G1 checks the value of V1, which is the result of the external call O2. If the call returns FALSE, the guard will be",
+              "missing": []
+            }
+          }
+        }
+      ],
+      "original_status": "failed",
+      "original_reason": "grounded_protection_contradiction",
+      "actual_sha256": "9923b0c32d7e93a516b5a2b878b73a703329f1aa3664f2d44d98c9bc00d68d19"
+    },
+    "safe_sub": {
+      "packet": {
+        "schema_version": 1,
+        "source_policy": "strict_no_source",
+        "candidates": [
+          {
+            "id": "C1",
+            "category": "SWC-101",
+            "alignment": "aligned",
+            "evidence_ids": [
+              "D1",
+              "F1",
+              "G1",
+              "O1",
+              "O2",
+              "O3",
+              "R1"
+            ],
+            "tool_observations": [
+              {
+                "run_id": "T1",
+                "status": "unknown",
+                "support": "unknown",
+                "scope": "unknown",
+                "observation": "reported",
+                "polarity": "support",
+                "report_ids": [
+                  "R1"
+                ]
+              }
+            ],
+            "deferred_evidence_ids": []
+          }
+        ],
+        "compiler": {
+          "status": "known",
+          "version": [
+            0,
+            4,
+            26
+          ]
+        },
+        "evidence": [
+          {
+            "id": "D1",
+            "kind": "state_relation",
+            "state_id": "V1",
+            "resolution": "conservative_lexical",
+            "status": "possible_dependency",
+            "readers": [
+              {
+                "function_id": "F1",
+                "orders": [
+                  1,
+                  4
+                ],
+                "accesses": [
+                  {
+                    "order": 1,
+                    "binding_basis": "compiler_ast",
+                    "access_basis": "direct_syntax",
+                    "control_path": []
+                  },
+                  {
+                    "order": 4,
+                    "binding_basis": "compiler_ast",
+                    "access_basis": "direct_syntax",
+                    "control_path": []
+                  }
+                ]
+              }
+            ],
+            "writers": [
+              {
+                "function_id": "F1",
+                "orders": [
+                  4
+                ],
+                "accesses": [
+                  {
+                    "order": 4,
+                    "binding_basis": "compiler_ast",
+                    "access_basis": "direct_syntax",
+                    "control_path": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "F1",
+            "kind": "function",
+            "file_id": "P1",
+            "function_kind": "function",
+            "visibility": "public"
+          },
+          {
+            "id": "G1",
+            "kind": "guard",
+            "guard_kind": "require",
+            "function_id": "F1",
+            "order": 0,
+            "applicability": "not_proven",
+            "control_path": [],
+            "condition": {
+              "kind": "binary",
+              "operator": ">=",
+              "operands": [
+                {
+                  "kind": "index",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "state"
+                  },
+                  "index": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "referenced_symbol"
+                  },
+                  "type_family": "unsigned_integer",
+                  "bits": 256
+                },
+                {
+                  "kind": "symbol",
+                  "id": "V3",
+                  "role": "referenced_symbol"
+                }
+              ],
+              "type_family": "boolean"
+            },
+            "operation_relations": [
+              {
+                "operation_id": "O2",
+                "source_order": "before",
+                "scope_relation": "encloses_risk_syntax"
+              }
+            ],
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "control_ids": []
+          },
+          {
+            "id": "O1",
+            "kind": "operation",
+            "operation": "call",
+            "function_id": "F1",
+            "order": 0,
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "indexing_mode": "ast",
+            "expression": {
+              "kind": "call",
+              "callee": {
+                "kind": "builtin",
+                "role": "require"
+              },
+              "arguments": [
+                {
+                  "kind": "binary",
+                  "operator": ">=",
+                  "operands": [
+                    {
+                      "kind": "index",
+                      "base": {
+                        "kind": "symbol",
+                        "id": "V1",
+                        "role": "state"
+                      },
+                      "index": {
+                        "kind": "symbol",
+                        "id": "V2",
+                        "role": "referenced_symbol"
+                      },
+                      "type_family": "unsigned_integer",
+                      "bits": 256
+                    },
+                    {
+                      "kind": "symbol",
+                      "id": "V3",
+                      "role": "referenced_symbol"
+                    }
+                  ],
+                  "type_family": "boolean"
+                }
+              ]
+            },
+            "control_path": []
+          },
+          {
+            "id": "O2",
+            "kind": "operation",
+            "operation": "arithmetic",
+            "function_id": "F1",
+            "order": 4,
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "indexing_mode": "lexical_fallback",
+            "expression": {
+              "kind": "assignment",
+              "operator": "-=",
+              "operands": [
+                {
+                  "kind": "index",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "state"
+                  },
+                  "index": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "referenced_symbol"
+                  },
+                  "type_family": "unsigned_integer",
+                  "bits": 256
+                },
+                {
+                  "kind": "symbol",
+                  "id": "V3",
+                  "role": "referenced_symbol"
+                }
+              ],
+              "type_family": "unsigned_integer",
+              "bits": 256
+            },
+            "control_path": []
+          },
+          {
+            "id": "O3",
+            "kind": "operation",
+            "operation": "state_write",
+            "function_id": "F1",
+            "order": 4,
+            "block_ids": [
+              "B1",
+              "B2"
+            ],
+            "indexing_mode": "ast",
+            "expression": {
+              "kind": "assignment",
+              "operator": "-=",
+              "operands": [
+                {
+                  "kind": "index",
+                  "base": {
+                    "kind": "symbol",
+                    "id": "V1",
+                    "role": "state"
+                  },
+                  "index": {
+                    "kind": "symbol",
+                    "id": "V2",
+                    "role": "referenced_symbol"
+                  },
+                  "type_family": "unsigned_integer",
+                  "bits": 256
+                },
+                {
+                  "kind": "symbol",
+                  "id": "V3",
+                  "role": "referenced_symbol"
+                }
+              ],
+              "type_family": "unsigned_integer",
+              "bits": 256
+            },
+            "control_path": [],
+            "operation_relations": []
+          },
+          {
+            "id": "R1",
+            "kind": "report",
+            "run_id": "T1",
+            "category": "SWC-101",
+            "polarity": "support",
+            "alignment": "aligned",
+            "operation_ids": [
+              "O2"
+            ],
+            "parent_report_ids": [],
+            "provenance_status": "no_parent_refs"
+          }
+        ],
+        "tool_runs": [
+          {
+            "id": "T1",
+            "tool": "other",
+            "status": "unknown",
+            "supports": null,
+            "scope": "unknown",
+            "target_report_count": 1,
+            "unmapped_report_count": 0
+          }
+        ],
+        "coverage": {
+          "status": "candidate_evidence_available",
+          "scope_kind": "target_candidate_context",
+          "target_candidate_count": 1,
+          "target_report_count": 1,
+          "excluded_unmapped_reports": 0,
+          "selected_function_count": 1,
+          "total_function_count": 1,
+          "unreported_categories": [
+            "SWC-104",
+            "SWC-105",
+            "SWC-107",
+            "SWC-114",
+            "SWC-116",
+            "SWC-120",
+            "SWC-128",
+            "benchmark_other"
+          ],
+          "omitted_context_function_count": 0,
+          "omitted_context_operation_count": 0
+        },
+        "semantics": [
+          "reports_are_hypotheses_not_verdicts",
+          "unknown_capability_or_tool_silence_is_not_negative_evidence",
+          "syntactic_order_is_not_execution_or_dominance_proof",
+          "guards_apply_only_within_their_recorded_scope",
+          "library_checks_do_not_protect_unrelated_operations",
+          "conditional_library_effects_require_reachable_execution",
+          "lexical_bindings_and_dynamic_dispatch_remain_unverified",
+          "omitted_and_unmapped_evidence_cannot_establish_safety",
+          "no_source_or_unrestricted_text_is_available_in_this_packet",
+          "symbol_types_apply_to_matching_symbol_ids_absent_types_are_unknown"
+        ],
+        "symbol_types": [
+          {
+            "id": "V1",
+            "type_family": "mapping",
+            "type_basis": "compiler_ast"
+          },
+          {
+            "id": "V2",
+            "type_family": "unsigned_integer",
+            "bits": 256,
+            "type_basis": "compiler_ast"
+          },
+          {
+            "id": "V3",
+            "type_family": "unsigned_integer",
+            "bits": 256,
+            "type_basis": "compiler_ast"
+          }
+        ]
+      },
+      "responses": [
+        {
+          "checks": {
+            "C1": {
+              "risk_observation": "The operation V1[V2] -= V3 (O2) is at risk of underflow if V1[V2] < V3, as unsigned subtraction wraps around when the result is ",
+              "risk_status": "unknown",
+              "risk_evidence": [
+                "O2"
+              ],
+              "protection_observation": "The guard G1 (O1) requires that V1[V2] >= V3 before the subtraction operation, but this does not guarantee that V1[V2] is not 0.",
+              "protection_status": "not_applicable",
+              "protection_evidence": [
+                "G1",
+                "O1"
+              ],
+              "verdict": "insufficient",
+              "evidence": [
+                "D1",
+                "F1",
+                "G1"
+              ],
+              "reason": "The guard G1 checks that V1[V2] >= V3, which would prevent the subtraction from resulting in an underflow if V1[V2] is not less.",
+              "missing": [
+                {
+                  "kind": "state_binding",
+                  "evidence_id": "D1",
+                  "affects": "risk"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "checks": {
+            "C1": {
+              "risk_observation": "The operation V1[V2] -= V3 (O2) assumes that the left operand (V1[V2]) is less than the right operand (V3), which can lead to an",
+              "risk_status": "not_met",
+              "risk_evidence": [
+                "D1"
+              ],
+              "protection_observation": "The guard (G1) requires that V1[V2] >= V3 before the subtraction operation (O2) is performed.",
+              "protection_status": "not_applicable",
+              "protection_evidence": [
+                "O1",
+                "O2",
+                "O3"
+              ],
+              "verdict": "refuted",
+              "evidence": [
+                "D1",
+                "F1",
+                "G1"
+              ],
+              "reason": "The guard (G1) ensures that the left operand (V1[V2]) is always greater than or equal to the right operand (V3) before the state",
+              "missing": []
+            }
+          }
+        }
+      ],
+      "original_status": "failed",
+      "original_reason": "grounded_risk_contradiction",
+      "actual_sha256": "16711c4080b35c3aa17e5f9ae7568085d99d05b7f568a1bb76867c0ac6654784"
+    }
+  }
+}

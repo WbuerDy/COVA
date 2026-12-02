@@ -1,0 +1,1575 @@
+[
+  {
+    "id": "C001",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Gearbox-protocol/core-v3/blob/b2d6a42874f73fa3d3c17402bfa230ea628f663b/contracts/core/DefaultAccountFactoryV3.sol"
+  },
+  {
+    "id": "C002",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C003",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "CC-BY-4.0",
+    "upstream_url": "https://zenodo.org/api/records/21136441/files/dataset.zip/content#member=2.phase-assessment/samples_for_analysis/Integer_Overflow_SWC-101/707/test2.sol"
+  },
+  {
+    "id": "C004",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Tenyokj/SCSL/blob/1409ee1502cbb84e50fdc925f38678273befb6fd/examples/contracts/integer-overflow-underflow/Vulnerable.sol"
+  },
+  {
+    "id": "C005",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-2.0-or-later",
+      "Copyright (c) 2026 Morpho Association"
+    ],
+    "spdx": "GPL-2.0-or-later",
+    "archive_license": null,
+    "upstream_url": "https://github.com/morpho-org/bundles/blob/4f7ea167ce30957ee677231cb73dae987fba7757/src/midnight/MidnightBundlesV2.sol"
+  },
+  {
+    "id": "C006",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ShiftDeFi/shift-defi-platform/blob/97902065282e09e938698b88b601d1c0a04914db/contracts/Vault.sol"
+  },
+  {
+    "id": "C007",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00015.parquet#row=4156"
+  },
+  {
+    "id": "C008",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0"
+    ],
+    "spdx": "GPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/T-REX-Network/ONCHAINID/blob/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/modules/executors/KeyApprovalModule.sol"
+  },
+  {
+    "id": "C009",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Stablegeneration/stablegen-token-contracts/blob/22283f5cf75d75a76f38731e147782aaef388e18/contracts/StableGold.sol"
+  },
+  {
+    "id": "C010",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/shawnaydelotte/smartypants/blob/e396d752e2046a82cac1a7ce283d55975bb87387/evm/src/modules/m4-security/examples/IntegerOverflow.sol"
+  },
+  {
+    "id": "C012",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0"
+    ],
+    "spdx": "AGPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Schlagonia/ytranche/blob/b80d27053674f518f6eaa34ae7954b904e8afea6/src/TrancheController.sol"
+  },
+  {
+    "id": "C014",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00022.parquet#row=1205"
+  },
+  {
+    "id": "C015",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/bigguybobby/lottery/blob/c0aab58720001daf85a6ea0222d9b434d1072db1/contracts/src/Lottery.sol"
+  },
+  {
+    "id": "C016",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00001.parquet#row=6913"
+  },
+  {
+    "id": "C017",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Blockhertz/solidity-security-examples/blob/df9c8580885d4c11906279566ce65858f843977a/contracts/integer-overflow/Vulnerable.sol"
+  },
+  {
+    "id": "C018",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/openintentsframework/broadcaster/blob/e329d3a15d477bb795cf24c82c9da53ec4b693b7/src/contracts/block-hash-pusher/linea/LineaPusher.sol"
+  },
+  {
+    "id": "C020",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/lista-dao/moolah/blob/cca375aead835fe9ea1461c47fd26b1ed7242728/src/utils/CreditToken.sol"
+  },
+  {
+    "id": "C022",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/valory-xyz/autonolas-tokenomics/blob/bbec5ac12721a62672fb7a5ffba5c40f5a46d8cb/contracts/utils/BuyBackBurnerBalancer.sol"
+  },
+  {
+    "id": "C023",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/valory-xyz/autonolas-registries/blob/be1057a5e37f17f26b13c41311fe0e8e40259484/contracts/ServiceManager.sol"
+  },
+  {
+    "id": "C024",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/valory-xyz/autonolas-governance/blob/6ea160398200a7b1ca6bf916fc2cd91483bff707/contracts/multisigs/bridge_verifier/ProcessBridgedDataArbitrum.sol"
+  },
+  {
+    "id": "C025",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=6114"
+  },
+  {
+    "id": "C026",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Blockhertz/solidity-security-examples/blob/df9c8580885d4c11906279566ce65858f843977a/contracts/reentrancy/Vulnerable.sol"
+  },
+  {
+    "id": "C027",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Tenyokj/SCSL/blob/1409ee1502cbb84e50fdc925f38678273befb6fd/examples/contracts/reentrancy/Vulnerable.sol"
+  },
+  {
+    "id": "C028",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet#row=9250"
+  },
+  {
+    "id": "C029",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Frankencoin-ZCHF/Frankencoin/blob/f58abd7f7423268b4271c2921e1650da92473d6c/contracts/equity/fps2/GovernanceFactory.sol"
+  },
+  {
+    "id": "C030",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Rey-LLM/foundry-invariant-vault-patterns/blob/ae1f1b4f28d586669369bb5b49b8f1a8811993b9/tests/foundryguard/fixtures/read-reentrancy/src/NativeYieldVault.sol"
+  },
+  {
+    "id": "C031",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/lombard-finance/evm-smart-contracts/blob/fcce2a8eae335a79aad44c977edf7bbeeac7ce29/contracts/LBTC/NativeLBTC.sol"
+  },
+  {
+    "id": "C032",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: LGPL-3.0-only"
+    ],
+    "spdx": "LGPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/theinterfold/interfold/blob/467f1e9bd2d3d65931ace37dbaf195d8e9ad595a/packages/interfold-contracts/contracts/token/InterfoldTicketToken.sol"
+  },
+  {
+    "id": "C033",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0"
+    ],
+    "spdx": "AGPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/OlympusDAO/olympus-v3/blob/1b03f97fa84538c11d42bc4dceab577081cdd8e6/src/modules/PRICE/submodules/feeds/PythPriceFeeds.sol"
+  },
+  {
+    "id": "C034",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1",
+      "Copyright (c) 2026 AnchorVaultCoin"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/anchorvaultcoin-hash/anchor-vault-v45/blob/0827e11860abc0d1b27b86afb8f5cd9bb73db094/src/AnchorVaultV45.sol"
+  },
+  {
+    "id": "C035",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT OR Apache-2.0"
+    ],
+    "spdx": "MIT OR Apache-2.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/cowprotocol/euler-integration-contracts/blob/dcb908c9b9320c0deac5f73ab11e5a6e39da1e39/src/Inbox.sol"
+  },
+  {
+    "id": "C036",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C038",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00010.parquet#row=5758"
+  },
+  {
+    "id": "C040",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C042",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/HEO-80/solidity-security-patterns/blob/466b9e3425639de62ed6b724a027661f21aa1032/contracts/08-timestamp-dependence/Vulnerable.sol"
+  },
+  {
+    "id": "C043",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C044",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ayushmann79/smart-contract-vuln-playground/blob/a233d0fc9c48eccdb78d655ab2848dbad15e2a51/src/02-integer-overflow/Vulnerable.sol"
+  },
+  {
+    "id": "C045",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/scroll-tech/usx-contracts/blob/d69433e75e37cab22defbf80b1fd89c4d6a526cc/src/cloak/USXRebalancer.sol"
+  },
+  {
+    "id": "C046",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AmirIqbal1/contracthunter-vulnerable-lab/blob/3bb903fa4b5c9aa15fc1be4e46ab3ddd80280877/src/TimestampLottery.sol"
+  },
+  {
+    "id": "C047",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AlamTonoy/timestamp_dependence/blob/c60abd45ca5b6cb6677dca0cd07248dffd23e301/contracts/generated/deadline_bypass/contract_001.sol"
+  },
+  {
+    "id": "C048",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=5101"
+  },
+  {
+    "id": "C050",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/zainulabideen909/Smart-Contract-Vulnerability-Detection/blob/28f0a5f6e8750eb43afafdf3c16f5299f2c8dbd6/src/vulnerable/ReentrancyBank.sol"
+  },
+  {
+    "id": "C051",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/shawnaydelotte/smartypants/blob/e396d752e2046a82cac1a7ce283d55975bb87387/evm/src/modules/m4-security/examples/Frontrunning.sol"
+  },
+  {
+    "id": "C052",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Xwiuu/cryptosec-lab/blob/03a231e8750052432d537edc5805bdfc05e00a00/contracts/src/advanced/vulnerable/VulnerableCrossFunctionReentrancy.sol"
+  },
+  {
+    "id": "C053",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0"
+    ],
+    "spdx": "AGPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AstraeusZhao/evm-patterns/blob/1d2ba487dcb22c90f78326bf798c3c3f1bc0ce0c/src/BlockTimestamp/BlockTimestamp.sol"
+  },
+  {
+    "id": "C054",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/saturn-organization/saturn-yield-dollar/blob/c8c5a4cdadaa4aa52e5968eb40559e86c27ce1e7/src/WithdrawalQueueERC721.sol"
+  },
+  {
+    "id": "C055",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/centrifuge/passthrough-vaults/blob/31773681588f2a1fb2ca51dcb84ace134ac8c67f/src/PassthroughVault.sol"
+  },
+  {
+    "id": "C056",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Xwiuu/cryptosec-lab/blob/03a231e8750052432d537edc5805bdfc05e00a00/contracts/src/vulnerable/VulnerableRandomness.sol"
+  },
+  {
+    "id": "C057",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/TanishqVarpe/Audit-Lens/blob/f309fe364110cb5898cb653dc74bdf6887f4461a/benchmark/cases/unchecked-calls/Payout.sol"
+  },
+  {
+    "id": "C058",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet#row=5280"
+  },
+  {
+    "id": "C059",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/sandorpopan/Smart-Contract-Vulnerability-Scanner-for-Blockchain-Games-/blob/eb062316256de710d5d328bde6d7a42478e6e72f/contracts/vulnerable/LootBox.sol"
+  },
+  {
+    "id": "C060",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/zainulabideen909/Smart-Contract-Vulnerability-Detection/blob/28f0a5f6e8750eb43afafdf3c16f5299f2c8dbd6/src/vulnerable/UncheckedSendPayout.sol"
+  },
+  {
+    "id": "C061",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0-or-later"
+    ],
+    "spdx": "AGPL-3.0-or-later",
+    "archive_license": null,
+    "upstream_url": "https://github.com/sky-ecosystem/pau-administered-agent/blob/5c267327a1abda869a5d3a76706a3de26b0d8da2/src/AdministeredAgent.sol"
+  },
+  {
+    "id": "C062",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "CC-BY-4.0",
+    "upstream_url": "https://zenodo.org/api/records/21136441/files/dataset.zip/content#member=2.phase-assessment/samples_for_analysis/Integer_Overflow_SWC-101/1472/test2.sol"
+  },
+  {
+    "id": "C063",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Infrared-Trading-Technologies/contracts/blob/275fcd47f61099aa359f93678c4a3fa44e497a67/src/Router.sol"
+  },
+  {
+    "id": "C064",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet#row=8810"
+  },
+  {
+    "id": "C065",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: Apache-2.0",
+      "Copyright (c) 2026 Sunnyside Labs Inc."
+    ],
+    "spdx": "Apache-2.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/testinprod-io/privacy-boost-protocol/blob/7b2a01864a706a6d440ada20a92e4ae75dcbfc0a/contracts/src/AuthRegistry.sol"
+  },
+  {
+    "id": "C066",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: Apache-2.0"
+    ],
+    "spdx": "Apache-2.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/coinbase/custom-stablecoin/blob/8d1bee02ca60b0032a4c9a73c32663aa57fbb0b0/evm/src/TwoStepUpgradeableBeacon.sol"
+  },
+  {
+    "id": "C067",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/oak-network/contracts/blob/479241c76c788842f7d258e11dd439ef1768e40f/src/treasuries/AllOrNothing.sol"
+  },
+  {
+    "id": "C068",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/3FLabs/grunt/blob/bded62a403acf84f956258c0ebab61e5ed08d5b5/src/borrow/MorphoBorrowPosition.sol"
+  },
+  {
+    "id": "C070",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/layer-3/yellow/blob/a805c88cf5ce3c7eb46cdd5446dbed6d04c50f03/src/Governor.sol"
+  },
+  {
+    "id": "C071",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/flare-foundation/fassets/blob/d54b04c8fa7201f038f00121af3ef9e2d4f58cf9/contracts/mintingTagManager/MintingTagManager.sol"
+  },
+  {
+    "id": "C072",
+    "upstream_file_notices": [
+      "Ether PornStars Smart Contract.  Copyright © 2016–2019."
+    ],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=1059"
+  },
+  {
+    "id": "C073",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/LaelaZorana/solidity-audit-ai/blob/4e48e6997d2551afdd00e7b89ad0d75b57c0ea1c/samples/vulnerable/UncheckedCall.sol"
+  },
+  {
+    "id": "C074",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Blockhertz/solidity-security-examples/blob/df9c8580885d4c11906279566ce65858f843977a/contracts/unchecked-returns/Vulnerable.sol"
+  },
+  {
+    "id": "C075",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0"
+    ],
+    "spdx": "AGPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AstraeusZhao/evm-patterns/blob/1d2ba487dcb22c90f78326bf798c3c3f1bc0ce0c/src/Randomness/Randomness.sol"
+  },
+  {
+    "id": "C076",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/mev-x-project/MEV-X-Homelander/blob/3871d01a62a64aaf5ece68be29bde4044b56abdd/contracts/HomelanderUniV4Plugin.sol"
+  },
+  {
+    "id": "C077",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/LaelaZorana/solidity-audit-ai/blob/4e48e6997d2551afdd00e7b89ad0d75b57c0ea1c/samples/vulnerable/Lottery.sol"
+  },
+  {
+    "id": "C078",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/FenixProtocol/nest-core/blob/886d90b066c06aad9f44857e5dcd91bd4a84e47b/contracts/nest/CompoundVeNESTManagedNFTStrategyUpgradeable.sol"
+  },
+  {
+    "id": "C079",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/OmidJalali84/MiniSlither/blob/1b40383f606d3b8c838e3fd211a29575e860dde6/tests/unchecked-call/contracts/UncheckedSend.sol"
+  },
+  {
+    "id": "C080",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0"
+    ],
+    "spdx": "GPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/diadata-org/fair-value/blob/00bf59d5bd7153a549cedb09712eacd1caf74a2a/contracts/metacontract/DIAOracleV3MetaFairValueField.sol"
+  },
+  {
+    "id": "C081",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Polymarket/ctf-exchange-v2/blob/dafcfc0c47cf7c326c43660931ee91f71bdc71d9/src/adapters/CtfCollateralAdapter.sol"
+  },
+  {
+    "id": "C082",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/BCC-UKDW-org/challenge-ug-blockchain/blob/c9320437ad25728048f9c50acb25671078ffd690/ug-challenge/ug-challenge-4/src/LuckyDrawV2.sol"
+  },
+  {
+    "id": "C083",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=3962"
+  },
+  {
+    "id": "C084",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Augusto-Lima-AppSec/Solidity-Security-Check-GOAT/blob/6fffbf89fd9340434a6894cb2054e75db32fb859/contracts/WeakLottery.sol"
+  },
+  {
+    "id": "C085",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AmirIqbal1/contracthunter-vulnerable-lab/blob/3bb903fa4b5c9aa15fc1be4e46ab3ddd80280877/src/UncheckedExternalCall.sol"
+  },
+  {
+    "id": "C086",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Tenyokj/SCSL/blob/67885fabcb84c677484a574b59a04732ee95cd1b/examples/contracts/timestamp-manipulation/Vulnerable.sol"
+  },
+  {
+    "id": "C087",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: LGPL-3.0-only"
+    ],
+    "spdx": "LGPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/theinterfold/interfold/blob/467f1e9bd2d3d65931ace37dbaf195d8e9ad595a/packages/interfold-contracts/contracts/Interfold.sol"
+  },
+  {
+    "id": "C088",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/coinbase/x402/blob/c0a80b76c50a351c2db45c20925d88b348b81921/contracts/evm/src/x402UptoPermit2Proxy.sol"
+  },
+  {
+    "id": "C089",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/p2p-org/p2p-eth2-depositor/blob/192239e3512d6723bb7cdf96cf2aadfa664c4d27/src/P2pEth2Depositor.sol"
+  },
+  {
+    "id": "C090",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-2.0-or-later",
+      "Copyright (c) 2025 Morpho Association"
+    ],
+    "spdx": "GPL-2.0-or-later",
+    "archive_license": null,
+    "upstream_url": "https://github.com/morpho-org/midnight/blob/41c8405a5e4c9ea5785bdbe506d8880c4bcbd596/src/ratifiers/EcrecoverRatifier.sol"
+  },
+  {
+    "id": "C091",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/rocket-pool/rocketpool/blob/c9d9cbf2288ccbffe014a442b0ee458dcfc3dfe1/contracts/contract/megapool/RocketMegapoolDelegate.sol"
+  },
+  {
+    "id": "C092",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Telos-Consilium/ouroboros-contracts/blob/db49243c22be12e1c0068192bd3417967fd28c8d/src/PSM.sol"
+  },
+  {
+    "id": "C093",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0",
+      "Copyright (C) 2025, Tokeny sàrl."
+    ],
+    "spdx": "GPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/T-REX-Network/T-REX/blob/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/compliance/modular/ModularCompliance.sol"
+  },
+  {
+    "id": "C094",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/TanishqVarpe/Audit-Lens/blob/f309fe364110cb5898cb653dc74bdf6887f4461a/samples/VulnerableVault.sol"
+  },
+  {
+    "id": "C095",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/firelight-protocol/firelight-core/blob/42f9ea5e43d88b35197b901acc2a8c24b314fa62/contracts/core/FirelightVault.sol"
+  },
+  {
+    "id": "C096",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0",
+      "Copyright (C) 2025, Tokeny sàrl."
+    ],
+    "spdx": "GPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/T-REX-Network/T-REX/blob/4e7775e44a44166a74b2753a6562fa98e6ad2c41/contracts/registry/implementation/IdentityRegistryStorage.sol"
+  },
+  {
+    "id": "C098",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Gearbox-protocol/permissionless/blob/d5f8d89b514b80009a4b1e4d021418252de017a3/contracts/helpers/SignatureDegenNFT.sol"
+  },
+  {
+    "id": "C100",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/reserve-protocol/reserve-governor/blob/2c0467eecf69562a8e7e94bb7a2ac6a9d11b86ac/contracts/staking/UnstakingManager.sol"
+  },
+  {
+    "id": "C101",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=8599"
+  },
+  {
+    "id": "C102",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00019.parquet#row=8412"
+  },
+  {
+    "id": "C103",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/lista-dao/moolah/blob/47d3fc274286b947fd9f7d6778e83e0a29944c80/src/utils/BrokerInterestLockBuffer.sol"
+  },
+  {
+    "id": "C104",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0-or-later"
+    ],
+    "spdx": "AGPL-3.0-or-later",
+    "archive_license": null,
+    "upstream_url": "https://github.com/sky-ecosystem/diamond-pau/blob/ebcc56d45d1835d74915c2446ecc71cb61589c5f/src/RateLimits.sol"
+  },
+  {
+    "id": "C105",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/across-protocol/contracts/blob/d3bc16ecaecb84b71c80b826be1b93d0cd973ddc/contracts/handlers/HyperliquidDepositHandler.sol"
+  },
+  {
+    "id": "C106",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/firelight-protocol/firelight-core/blob/42f9ea5e43d88b35197b901acc2a8c24b314fa62/contracts/core/IncidentManager.sol"
+  },
+  {
+    "id": "C107",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/vana-com/vana-smart-contracts/blob/e6c258a6cb3723ec69125c2eb01293ad7be6b393/contracts/vanaStaking/vanaPoolEntity/VanaPoolEntityImplementation.sol"
+  },
+  {
+    "id": "C108",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/TanishqVarpe/Audit-Lens/blob/f309fe364110cb5898cb653dc74bdf6887f4461a/benchmark/cases/reentrancy-bank/Bank.sol"
+  },
+  {
+    "id": "C109",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/abroskii/solidity-vuln-scanner/blob/3738d4ca07646a2a7bbd66d078e4d6f75207d553/fixtures/vulnerable/unchecked_call.sol"
+  },
+  {
+    "id": "C110",
+    "upstream_file_notices": [
+      "Copyright 2017 Loopring Project Ltd (Loopring Foundation)."
+    ],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=2202"
+  },
+  {
+    "id": "C111",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0"
+    ],
+    "spdx": "GPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/T-REX-Network/ONCHAINID/blob/d2096509e3bed2589fff36f6f673498f47e23d73/contracts/modules/claims/EASClaimIssuer.sol"
+  },
+  {
+    "id": "C112",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/JN13012/smart-contract-ctf/blob/17fbf5b072cd74578c09f05a7c781d2cb07f90ec/src/01-Reentrancy/Vault.sol"
+  },
+  {
+    "id": "C113",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C114",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/kickoffbase/kickoff-contracts/blob/f3b6390bb2056c41d71120d68aaecb57e5d205cc/src/KickoffFactory.sol"
+  },
+  {
+    "id": "C116",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00020.parquet#row=9406"
+  },
+  {
+    "id": "C117",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Tulpea/Vault/blob/64d394908900fe692e5a2036f1d8c00af6b326db/src/TulpeaYieldVault.sol"
+  },
+  {
+    "id": "C118",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ShiftDeFi/shift-defi-bridge-adapter-usdt0/blob/a677f7ab272e6075530646d776778b525b484b94/contracts/USDT0BridgeAdapter.sol"
+  },
+  {
+    "id": "C119",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1",
+      "Copyright (c) 2026 Symbiotic"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/symbioticfi/core/blob/b2b190e8ee37cbac3d07a7d27216b4706a086baa/src/contracts/delegator/UniversalDelegator.sol"
+  },
+  {
+    "id": "C120",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/kaicodez/security-patterns/blob/f9c1a535d3f960313fb393632161487357399d42/src/reentrancy/Vulnerable.sol"
+  },
+  {
+    "id": "C122",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/altomoney/v1/blob/438ad257e0e2a6d35fe653ddf92d80738edbfd90/contracts/lending/credit-market/AltoConvexCreditLineMarket.sol"
+  },
+  {
+    "id": "C123",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AltitudeDP/unit-core/blob/4a5a3b53c79b9bcf76350604d431838d9baaebcc/src/Unit.sol"
+  },
+  {
+    "id": "C124",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/DicksonWu654/ai-scanner-solidity-fixture/blob/d815773afc344e9a854d8e7e70dd549a5adeef6e/src/ContractA.sol"
+  },
+  {
+    "id": "C125",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/daimon-dao/daimon-dao/blob/4f89ab09d878b6d94e876c52be9a4920d4e8620f/src/DaimonStaking.sol"
+  },
+  {
+    "id": "C126",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: UNLICENSED"
+    ],
+    "spdx": "UNLICENSED",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Akshath-19/simple-lottery-contract/blob/23c50e3813b071b2641a99a04a86dbb575b4bca4/src/Raffle.sol"
+  },
+  {
+    "id": "C127",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00022.parquet#row=235"
+  },
+  {
+    "id": "C128",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/caohansg2025-cloud/EVM-Analyzer-SC6107/blob/fe849571943a1d110b2f0f077a31f45630a4daee/test_contracts/UncheckedCall.sol"
+  },
+  {
+    "id": "C130",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/bugsyhewitt/oracle/blob/01869d102707c2303af1c5a818684bbe9c8fb722/tests/fixtures/prevrandao-randomness-vuln.sol"
+  },
+  {
+    "id": "C131",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/valory-xyz/autonolas-registries/blob/be1057a5e37f17f26b13c41311fe0e8e40259484/contracts/ServiceRegistry.sol"
+  },
+  {
+    "id": "C133",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: Proprietary"
+    ],
+    "spdx": "Proprietary",
+    "archive_license": null,
+    "upstream_url": "https://github.com/promis-finance/promis-contracts/blob/4cd2d43122bf10c173b16d9a017415f35839c003/contracts/core/ProTokenOperations.sol"
+  },
+  {
+    "id": "C134",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/0xIntuition/intuition-contracts-v2/blob/105fbe01dc4498715a090c4b588c399924a1027d/src/periphery/FeeProxy.sol"
+  },
+  {
+    "id": "C135",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/centrifuge/protocol/blob/160b2611ebcc06873c59749a9b5c570e8e1bc382/src/managers/spoke/guards/SlippageGuard.sol"
+  },
+  {
+    "id": "C136",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: UNLICENSED"
+    ],
+    "spdx": "UNLICENSED",
+    "archive_license": null,
+    "upstream_url": "https://github.com/roycoprotocol/royco-vault-makina-strategy/blob/e472acc029668676940fe306de5877a60f3147c8/src/RoycoVaultMakinaStrategy.sol"
+  },
+  {
+    "id": "C137",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C138",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/saturn-organization/saturn-dollar/blob/e8d167c4e8c5debca0413d16690e6a27fa4ef908/src/USDat.sol"
+  },
+  {
+    "id": "C139",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Infrared-Trading-Technologies/contracts/blob/275fcd47f61099aa359f93678c4a3fa44e497a67/src/ExecutionProxy.sol"
+  },
+  {
+    "id": "C140",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/abroskii/solidity-vuln-scanner/blob/3738d4ca07646a2a7bbd66d078e4d6f75207d553/fixtures/vulnerable/integer_overflow.sol"
+  },
+  {
+    "id": "C141",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+  },
+  {
+    "id": "C142",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Rock-n-Block/mezo-contracts/blob/3a9f2c035bb223d7d7cc691528820b1339d82f40/contracts/GasStationExecutor.sol"
+  },
+  {
+    "id": "C143",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/UMAprotocol/managed-oracle/blob/13dabea4bc01d8a399f47e6dd29cb1e8ea12e01b/pm-v2-oo-reporter/src/OOReporter.sol"
+  },
+  {
+    "id": "C144",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: UNLICENSED"
+    ],
+    "spdx": "UNLICENSED",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Steakhouse-Financial/vault-v2-supervisor/blob/34b2ec29adb16c3bd7f9c9e86e1a027e2c9799bb/src/VaultV2Supervisor.sol"
+  },
+  {
+    "id": "C145",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: LGPL-3.0-only"
+    ],
+    "spdx": "LGPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/sprintertech/sprinter-stash-contracts/blob/917bb28a0774424d6d83cc50b4c9b199527a57c6/contracts/LiquidityHub.sol"
+  },
+  {
+    "id": "C147",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/quiknode-labs/earn-smart-contracts/blob/271f2c419d1d57466f4a5eec394d0197f58a5dc0/contracts/QuicknodeEarn.sol"
+  },
+  {
+    "id": "C148",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/OmidJalali84/MiniSlither/blob/1b40383f606d3b8c838e3fd211a29575e860dde6/tests/unchecked-call/contracts/UncheckedCall.sol"
+  },
+  {
+    "id": "C149",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/bugsyhewitt/oracle/blob/01869d102707c2303af1c5a818684bbe9c8fb722/tests/fixtures/blockhash-randomness-vuln.sol"
+  },
+  {
+    "id": "C150",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AlamTonoy/timestamp_dependence/blob/9a7117b01bc8eb110b1288b4f2eb8db2e858bbe4/contracts/generated/vesting_schedule_manipulation/contract_001.sol"
+  },
+  {
+    "id": "C151",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/zainulabideen909/Smart-Contract-Vulnerability-Detection/blob/28f0a5f6e8750eb43afafdf3c16f5299f2c8dbd6/src/vulnerable/BatchToken.sol"
+  },
+  {
+    "id": "C152",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/nashpoint/nashpoint-smart-contracts/blob/6ed091ed827fd0458bd7fa862dcd1be5258bd1ca/src/adapters/TransferEventVerifier.sol"
+  },
+  {
+    "id": "C153",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00010.parquet#row=966"
+  },
+  {
+    "id": "C155",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/eco/eco-routes/blob/bc1097b3a3cbb4b59beef9ca8ca79dc8b37e7b63/contracts/prover/LocalProver.sol"
+  },
+  {
+    "id": "C156",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet#row=4424"
+  },
+  {
+    "id": "C157",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ayushmann79/smart-contract-vuln-playground/blob/a233d0fc9c48eccdb78d655ab2848dbad15e2a51/src/01-reentrancy/Vulnerable.sol"
+  },
+  {
+    "id": "C159",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "CC-BY-4.0",
+    "upstream_url": "https://zenodo.org/api/records/21136441/files/dataset.zip/content#member=2.phase-assessment/samples_for_analysis/Incorrect_Use_of_Event_Blockchain_variables_for_Time_SWC-116/4880/test1.sol"
+  },
+  {
+    "id": "C160",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/HEO-80/solidity-security-patterns/blob/466b9e3425639de62ed6b724a027661f21aa1032/contracts/02-overflow/Vulnerable.sol"
+  },
+  {
+    "id": "C161",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/HEO-80/solidity-security-patterns/blob/466b9e3425639de62ed6b724a027661f21aa1032/contracts/04-front-running/Vulnerable.sol"
+  },
+  {
+    "id": "C162",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/jcltd303-hub/SmartKontrakt/blob/780a8ccccea0344280035423720d9f32729d2633/foundry/poc-fixtures/src/ShortAddressExample.sol"
+  },
+  {
+    "id": "C164",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: LicenseRef-PolyForm-Perimeter-1.0.1"
+    ],
+    "spdx": "LicenseRef-PolyForm-Perimeter-1.0.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/roycoprotocol/royco-day/blob/539418f8c7284d501250134e93da2d1db5ef4454/src/entrypoint/RoycoDayEntryPoint.sol"
+  },
+  {
+    "id": "C165",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet#row=9678"
+  },
+  {
+    "id": "C167",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/openintentsframework/oif-contracts/blob/5323b1bf1d10ac3d65f439d985f53e2f66d791ee/src/integrations/oracles/hyperlane/HyperlaneOracle.sol"
+  },
+  {
+    "id": "C168",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/drips-network/contracts/blob/6d7150a56c64df45cb1e09f7673cc897a8f88c18/src/RepoDriver.sol"
+  },
+  {
+    "id": "C169",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/LaelaZorana/solidity-audit-ai/blob/4e48e6997d2551afdd00e7b89ad0d75b57c0ea1c/samples/vulnerable/IntegerOverflow.sol"
+  },
+  {
+    "id": "C170",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ayushmann79/smart-contract-vuln-playground/blob/a233d0fc9c48eccdb78d655ab2848dbad15e2a51/src/10-frontrunning-mev/Vulnerable.sol"
+  },
+  {
+    "id": "C172",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0"
+    ],
+    "spdx": "AGPL-3.0",
+    "archive_license": null,
+    "upstream_url": "https://github.com/AstraeusZhao/evm-patterns/blob/1d2ba487dcb22c90f78326bf798c3c3f1bc0ce0c/src/UncheckedCall/UncheckedCall.sol"
+  },
+  {
+    "id": "C173",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/shawnaydelotte/smartypants/blob/e396d752e2046a82cac1a7ce283d55975bb87387/evm/src/modules/m4-security/examples/UncheckedReturn.sol"
+  },
+  {
+    "id": "C174",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet#row=316"
+  },
+  {
+    "id": "C175",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/lista-dao/lista-dao-contracts/blob/15fe97be3548c2b8b232477e23bf976d3a63a81f/contracts/Interaction.sol"
+  },
+  {
+    "id": "C176",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/HEO-80/solidity-security-patterns/blob/466b9e3425639de62ed6b724a027661f21aa1032/contracts/01-reentrancy/Vulnerable.sol"
+  },
+  {
+    "id": "C177",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/abroskii/solidity-vuln-scanner/blob/3738d4ca07646a2a7bbd66d078e4d6f75207d553/fixtures/vulnerable/timestamp_dependence.sol"
+  },
+  {
+    "id": "C178",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/oak-network/contracts/blob/479241c76c788842f7d258e11dd439ef1768e40f/src/treasuries/KeepWhatsRaised.sol"
+  },
+  {
+    "id": "C179",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: UNLICENSED"
+    ],
+    "spdx": "UNLICENSED",
+    "archive_license": null,
+    "upstream_url": "https://github.com/sunrisedotdev/settlementsale/blob/856feeb9ca140db19fcb5a08ae615320dd8ebdb3/src/sales/SettlementSale.sol"
+  },
+  {
+    "id": "C180",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/3FLabs/grunt/blob/6b800cec2ce698eac65bc43d2f253d70bb7815ce/src/manager/rebalancer/Retargetter.sol"
+  },
+  {
+    "id": "C181",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/reserve-protocol/reserve-governor/blob/2c0467eecf69562a8e7e94bb7a2ac6a9d11b86ac/contracts/staking/StakingVault.sol"
+  },
+  {
+    "id": "C182",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/maple-labs/defi-strategies/blob/6a0e36fa3ff05ce8dfbe42284d2264529531cc69/contracts/sky/MapleSkyStrategy.sol"
+  },
+  {
+    "id": "C183",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/OmidJalali84/MiniSlither/blob/1b40383f606d3b8c838e3fd211a29575e860dde6/tests/reentrancy/contracts/vulnerable.sol"
+  },
+  {
+    "id": "C184",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00021.parquet#row=6706"
+  },
+  {
+    "id": "C185",
+    "upstream_file_notices": [
+      "SPDX-FileCopyrightText: © 2026 Dai Foundation <www.daifoundation.org>",
+      "SPDX-License-Identifier: AGPL-3.0-or-later"
+    ],
+    "spdx": "AGPL-3.0-or-later",
+    "archive_license": null,
+    "upstream_url": "https://github.com/sky-ecosystem/pas/blob/4fab3aacacb0cb04302f57b14ac67cdd0e4cf9ac/src/Configurator.sol"
+  },
+  {
+    "id": "C186",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/tenbinlabs/tenbin-contracts/blob/820e700943c2b657c54219ab3c99039df188440a/src/CollateralManager.sol"
+  },
+  {
+    "id": "C187",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: UNLICENSED"
+    ],
+    "spdx": "UNLICENSED",
+    "archive_license": null,
+    "upstream_url": "https://github.com/apyx-labs/evm-contracts/blob/ff159377d322304d4f1a3b2309b724f1349ff81b/src/UnlockReceipt.sol"
+  },
+  {
+    "id": "C188",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Blockhertz/solidity-security-examples/blob/df9c8580885d4c11906279566ce65858f843977a/contracts/front-running/Vulnerable.sol"
+  },
+  {
+    "id": "C189",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/zainulabideen909/Smart-Contract-Vulnerability-Detection/blob/28f0a5f6e8750eb43afafdf3c16f5299f2c8dbd6/src/vulnerable/InsecureLottery.sol"
+  },
+  {
+    "id": "C190",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/kickoffbase/kickoff-contracts/blob/f3b6390bb2056c41d71120d68aaecb57e5d205cc/src/LPLocker.sol"
+  },
+  {
+    "id": "C191",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: BUSL-1.1"
+    ],
+    "spdx": "BUSL-1.1",
+    "archive_license": null,
+    "upstream_url": "https://github.com/0xIntuition/intuition-contracts-v2/blob/105fbe01dc4498715a090c4b588c399924a1027d/src/protocol/MultiVault.sol"
+  },
+  {
+    "id": "C192",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/TanishqVarpe/Audit-Lens/blob/f309fe364110cb5898cb653dc74bdf6887f4461a/benchmark/cases/unchecked-math/Points.sol"
+  },
+  {
+    "id": "C193",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Sizayd/Blockchain/blob/86a5782634a7f86de417b31f1c07c88ee73c7b96/final-project-vulnerablevault/contracts/VulnerableVault.sol"
+  },
+  {
+    "id": "C194",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ada-jd1125/SmartSec-Lab/blob/43ef7fcd87791d79e6fcab311a71135c82b9003e/contracts/vulnerable/UncheckedLowLevelCall.sol"
+  },
+  {
+    "id": "C195",
+    "upstream_file_notices": [],
+    "spdx": null,
+    "archive_license": "MIT (publisher dataset card; original host terms separate)",
+    "upstream_url": "https://huggingface.co/datasets/nguyenlab/sc-ast-injected/resolve/8263fdecd75ae0fbd2700b5a4e12c3495633f2c7/part-00013.parquet#row=951"
+  },
+  {
+    "id": "C196",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: GPL-3.0-only"
+    ],
+    "spdx": "GPL-3.0-only",
+    "archive_license": null,
+    "upstream_url": "https://github.com/Tenyokj/SCSL/blob/1409ee1502cbb84e50fdc925f38678273befb6fd/examples/contracts/front-running-mev/Vulnerable.sol"
+  },
+  {
+    "id": "C197",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/JN13012/smart-contract-ctf/blob/17fbf5b072cd74578c09f05a7c781d2cb07f90ec/src/03-Randomness/Lottery.sol"
+  },
+  {
+    "id": "C198",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/TanishqVarpe/Audit-Lens/blob/f309fe364110cb5898cb653dc74bdf6887f4461a/benchmark/cases/weak-lottery/Lottery.sol"
+  },
+  {
+    "id": "C199",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: AGPL-3.0-or-later"
+    ],
+    "spdx": "AGPL-3.0-or-later",
+    "archive_license": null,
+    "upstream_url": "https://github.com/grove-labs/grove-basin/blob/a0adf507aecd9b8d0dfa31ceb141e2f33572e3d7/src/redeemers/JTRSYTokenRedeemer.sol"
+  },
+  {
+    "id": "C200",
+    "upstream_file_notices": [
+      "SPDX-License-Identifier: MIT"
+    ],
+    "spdx": "MIT",
+    "archive_license": null,
+    "upstream_url": "https://github.com/ada-jd1125/SmartSec-Lab/blob/43ef7fcd87791d79e6fcab311a71135c82b9003e/contracts/vulnerable/IntegerOverflow.sol"
+  }
+]

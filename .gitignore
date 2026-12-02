@@ -1,0 +1,26 @@
+# Local credentials, models and existing runtime environments
+.env
+.env.*
+!.env.example
+.local-runtime/
+.models/
+.venv*/
+logs/
+# Research data and immutable previous experiment artifacts
+experiment_results/
+work/
+# Python and packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# Editor metadata
+.idea/
+.vscode/
+# Local backups
+*.tar
+*.tar.gz
+!/releases/category-shortlist-v1.tar.gz
+!/releases/proposals-revised-replay.tar.gz

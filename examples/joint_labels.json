@@ -1,0 +1,12 @@
+{
+  "SWC-101": "Integer overflow and underflow",
+  "SWC-104": "Unchecked call return value",
+  "SWC-105": "Unprotected Ether withdrawal",
+  "SWC-107": "Reentrancy",
+  "SWC-114": "Transaction order dependence",
+  "SWC-116": "Block timestamp dependence",
+  "SWC-120": "Weak randomness",
+  "SWC-128": "Denial of service through gas limit",
+  "short_address": "Short address / ABI input length issue (benchmark label, not an SWC ID)",
+  "no_target": "No target vulnerability found within the analyzed scope; not a safety proof"
+}

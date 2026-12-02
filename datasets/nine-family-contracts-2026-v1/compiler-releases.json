@@ -1,0 +1,92 @@
+{
+  "0.4.24": {
+    "version": "0.4.24",
+    "sha256": "665675b9e0431c2572d59d6a7112afbdc752732ea0ce9aecf1a1855f28e02a09",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.4.24+commit.e67f0147"
+  },
+  "0.4.25": {
+    "version": "0.4.25",
+    "sha256": "c9b268750506b88fe71371100050e9dd1e7edcf8f69da34d1cd09557ecb24580",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.4.25+commit.59dbf8f1"
+  },
+  "0.5.17": {
+    "version": "0.5.17",
+    "sha256": "c35ce7a4d3ffa5747c178b1e24c8541b2e5d8a82c1db3719eb4433a1f19e16f3",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.5.17+commit.d19bba13"
+  },
+  "0.5.7": {
+    "version": "0.5.7",
+    "sha256": "810c52cff29511f95c44f9a1ae2b11c04598d413d6ffa37bdb19415926fb5b37",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.5.7+commit.6da8b019"
+  },
+  "0.7.6": {
+    "version": "0.7.6",
+    "sha256": "bd69ea85427bf2f4da74cb426ad951dd78db9dfdd01d791208eccc2d4958a6bb",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.7.6+commit.7338295f"
+  },
+  "0.8.19": {
+    "version": "0.8.19",
+    "sha256": "7a5c1d3dc9a8eba62bb2ec37192c9178ae5fe8a54a56e5573fd3c9c17cd9eb48",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.19+commit.7dd6d404"
+  },
+  "0.8.20": {
+    "version": "0.8.20",
+    "sha256": "0479d44fdf9c501c25337fdc540419f1593b884a87b47f023da4f1c700fda782",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.20+commit.a1b79de6"
+  },
+  "0.8.23": {
+    "version": "0.8.23",
+    "sha256": "28726a452290c70e1984f15c53ad3088e7d98783ee3070b11b3664da77415732",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.23+commit.f704f362"
+  },
+  "0.8.24": {
+    "version": "0.8.24",
+    "sha256": "fb03a29a517452b9f12bcf459ef37d0a543765bb3bbc911e70a87d6a37c30d5f",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.24+commit.e11b9ed9"
+  },
+  "0.8.26": {
+    "version": "0.8.26",
+    "sha256": "d5f23436f443edb85d8e76906d12f0a86ce0490e7663a9e608efeb7a93f149ef",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.26+commit.8a97fa7a"
+  },
+  "0.8.27": {
+    "version": "0.8.27",
+    "sha256": "b9977d500c17cba6f0032ca939ef98c4decf6363f19f386d05fb02f708115264",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.27+commit.40a35a09"
+  },
+  "0.8.28": {
+    "version": "0.8.28",
+    "sha256": "9a0fb7e0db2c0641dbae1c5cc645dc686820c83af516226abb1c0a2f76636f25",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.28+commit.7893614a"
+  },
+  "0.8.29": {
+    "version": "0.8.29",
+    "sha256": "18d418a40dc04d17656b1b5c8a7b35cfbab8942b51f38d005d5b59e8aa6637e0",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.29+commit.ab55807c"
+  },
+  "0.8.30": {
+    "version": "0.8.30",
+    "sha256": "f3e987dc6ecebd4bd350c48edcbc320b46cf9e3109bd3fc3d88f1acaf4c428f7",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.30+commit.73712a01"
+  },
+  "0.8.33": {
+    "version": "0.8.33",
+    "sha256": "1274e5c4621ae478090c5a1f48466fd3c5f658ed9e14b15a0b213dc806215468",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.33+commit.64118f21"
+  },
+  "0.8.34": {
+    "version": "0.8.34",
+    "sha256": "d40adc6f9fdbb22a97d32a02fa05688bf2ee7886affc48c9851b0afd4a726b39",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.34+commit.80d5c536"
+  },
+  "0.8.35": {
+    "version": "0.8.35",
+    "sha256": "fa8ac9a32d301ad023a36ee5a29f8e291fe3200c60244e43c142539e82a617f4",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.35+commit.47b9dedd"
+  },
+  "0.8.39": {
+    "version": "0.8.39",
+    "sha256": "b8b0642d46838575d3177628b685564b52f51f2aee546cb4dce781951d23c666",
+    "url": "https://raw.githubusercontent.com/argotorg/solc-bin/051dbc72517dbfd55cc59f7fe07c8a8ad1a10b8d/linux-amd64/solc-linux-amd64-v0.8.39+commit.ce47f2c8"
+  }
+}

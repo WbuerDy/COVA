@@ -1,0 +1,214 @@
+{
+  "as_of": "2026-11-22",
+  "from_date": "2026-01-01",
+  "target": 200,
+  "ideal_primary_counts": [
+    22,
+    23
+  ],
+  "contracts": 200,
+  "source_groups": 110,
+  "reviewed_records": 363,
+  "eligible_codegen_after_dedup": 272,
+  "previous_roster_selected": 113,
+  "added_selected": 87,
+  "primary_counts": {
+    "access_control": 27,
+    "arithmetic": 25,
+    "bad_randomness": 24,
+    "denial_of_service": 27,
+    "front_running": 22,
+    "reentrancy": 22,
+    "short_addresses": 1,
+    "time_manipulation": 26,
+    "unchecked_low_level_calls": 26
+  },
+  "known_contract_family_pairs": {
+    "access_control": 33,
+    "arithmetic": 25,
+    "bad_randomness": 25,
+    "denial_of_service": 38,
+    "front_running": 22,
+    "reentrancy": 22,
+    "short_addresses": 1,
+    "time_manipulation": 26,
+    "unchecked_low_level_calls": 26
+  },
+  "pairs_total": 218,
+  "multilabel_contracts": 17,
+  "contributors_per_family": {
+    "access_control": 30,
+    "arithmetic": 22,
+    "bad_randomness": 20,
+    "denial_of_service": 38,
+    "front_running": 19,
+    "reentrancy": 19,
+    "short_addresses": 1,
+    "time_manipulation": 7,
+    "unchecked_low_level_calls": 16
+  },
+  "available_counts": {
+    "access_control": 64,
+    "arithmetic": 25,
+    "bad_randomness": 25,
+    "denial_of_service": 74,
+    "front_running": 22,
+    "reentrancy": 22,
+    "short_addresses": 1,
+    "time_manipulation": 34,
+    "unchecked_low_level_calls": 26
+  },
+  "known_real_audit_counts": {
+    "access_control": 31,
+    "arithmetic": 10,
+    "bad_randomness": 1,
+    "denial_of_service": 37,
+    "front_running": 12,
+    "reentrancy": 8,
+    "short_addresses": 0,
+    "time_manipulation": 0,
+    "unchecked_low_level_calls": 0
+  },
+  "by_layer": {
+    "author_fixture": {
+      "contracts": 76,
+      "labels": {
+        "access_control": 2,
+        "arithmetic": 13,
+        "bad_randomness": 20,
+        "denial_of_service": 1,
+        "front_running": 6,
+        "reentrancy": 14,
+        "short_addresses": 0,
+        "time_manipulation": 5,
+        "unchecked_low_level_calls": 18
+      }
+    },
+    "author_fixture_unverified_control": {
+      "contracts": 4,
+      "labels": {
+        "access_control": 0,
+        "arithmetic": 0,
+        "bad_randomness": 4,
+        "denial_of_service": 0,
+        "front_running": 1,
+        "reentrancy": 0,
+        "short_addresses": 0,
+        "time_manipulation": 0,
+        "unchecked_low_level_calls": 0
+      }
+    },
+    "historical_audit": {
+      "contracts": 85,
+      "labels": {
+        "access_control": 31,
+        "arithmetic": 10,
+        "bad_randomness": 1,
+        "denial_of_service": 37,
+        "front_running": 12,
+        "reentrancy": 8,
+        "short_addresses": 0,
+        "time_manipulation": 0,
+        "unchecked_low_level_calls": 0
+      }
+    },
+    "historical_reimplementation": {
+      "contracts": 1,
+      "labels": {
+        "access_control": 0,
+        "arithmetic": 0,
+        "bad_randomness": 0,
+        "denial_of_service": 0,
+        "front_running": 0,
+        "reentrancy": 0,
+        "short_addresses": 1,
+        "time_manipulation": 0,
+        "unchecked_low_level_calls": 0
+      }
+    },
+    "paired_fixture": {
+      "contracts": 9,
+      "labels": {
+        "access_control": 0,
+        "arithmetic": 0,
+        "bad_randomness": 0,
+        "denial_of_service": 0,
+        "front_running": 3,
+        "reentrancy": 0,
+        "short_addresses": 0,
+        "time_manipulation": 3,
+        "unchecked_low_level_calls": 3
+      }
+    },
+    "published_injection": {
+      "contracts": 25,
+      "labels": {
+        "access_control": 0,
+        "arithmetic": 2,
+        "bad_randomness": 0,
+        "denial_of_service": 0,
+        "front_running": 0,
+        "reentrancy": 0,
+        "short_addresses": 0,
+        "time_manipulation": 18,
+        "unchecked_low_level_calls": 5
+      }
+    }
+  },
+  "exposure": {
+    "archived_or_previously_screened_project_or_owner": 22,
+    "candidate_project_holdout": 40,
+    "in_previous_educational_collection": 28,
+    "known_historical_parent": 26,
+    "previously_evaluated_project_or_owner": 6,
+    "previously_evaluated_source": 17,
+    "public_source_novelty_unestablished": 61
+  },
+  "equal_primary_panel": 9,
+  "benchmark_dedup_scope": {
+    "smartbugs_curated": 143,
+    "SolidiFI-benchmark": 350
+  },
+  "eligibility": {
+    "standalone_bytecode": 112,
+    "with_dependency_bytecode": 88,
+    "compiler_versions": 18
+  },
+  "labels_jsonl_sha256": "9b4c40183fa6fc3a8535f869786992dccbaf5c6fd7d6ac1284eb70feb007c6e3",
+  "blind_sha256": "ede936ff4ac011f46dc9be4bc0b0fdbbb461f0ecc914b5515da2c23115d55fa8",
+  "capped_panel_contracts": 168,
+  "capped_panel_labels": {
+    "access_control": 22,
+    "arithmetic": 22,
+    "bad_randomness": 22,
+    "denial_of_service": 22,
+    "front_running": 22,
+    "reentrancy": 22,
+    "short_addresses": 1,
+    "time_manipulation": 22,
+    "unchecked_low_level_calls": 22
+  },
+  "publisher_time_template_contracts": 17,
+  "time_count_without_timestamp_unlock": 9,
+  "by_origin": {
+    "audit": 85,
+    "extra": 4,
+    "hf_injected": 22,
+    "hf_paired": 6,
+    "hf_source_only": 4,
+    "new_git": 40,
+    "old_edu": 28,
+    "short": 1,
+    "time": 7,
+    "zenodo": 3
+  },
+  "named_family_hints": 28,
+  "named_generic_hints": 26,
+  "supplemental_address_width": {
+    "records": 1,
+    "distinct_published_repairs": 1,
+    "primary_roster_counted": false,
+    "format": "typechecked abstract source with 20 locked source units",
+    "source": "adjacent-address-width/contracts.jsonl"
+  }
+}

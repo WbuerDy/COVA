@@ -1,0 +1,150 @@
+{
+  "combined_distinct_educational_time_rows": 8,
+  "consensus_sources": [
+    "https://github.com/ethereum/consensus-specs/blob/v1.5.0/specs/bellatrix/beacon-chain.md#process_execution_payload",
+    "https://docs.arbitrum.io/arbitrum-essentials/arbitrum-vs-ethereum/block-numbers-and-time"
+  ],
+  "contract_rows": 7,
+  "controls": {
+    "corrected": 4,
+    "negative-control": 2,
+    "none": 1
+  },
+  "evidence_counts": {
+    "AI-generated author-labeled silver": 1,
+    "author-designed teaching module": 1,
+    "author-labeled paired teaching dataset": 3,
+    "author-labeled research microfixture": 1,
+    "author-specified detector fixture": 1
+  },
+  "git_repo_structural_screen": {
+    "basis": "Repository trees and source-publisher READMEs; only intentionally labeled fixtures or identified closed repairs inspected. Counts describe shortlist inspections and include unproductive/missing trees.",
+    "records_listing_solidity": 66,
+    "returned_metadata_records": 84
+  },
+  "group_count_caveat": "Repository/publisher is the group. TIME-04 is a different implementation/subtype from the earlier AlphaV1. TIME-05 through TIME-07 belong to one publisher. The source groups are not independent historical audits; three fixtures are closely related auction/cooldown boundary situations across sources.",
+  "hf_source": {
+    "basis": "One record per code-and-label pair. Pin public cleaned byte container and identify original UTF-8 fields. Same author’s precursor was created February 10; its restricted files were not used.",
+    "fixed_public_parquet": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet",
+    "retained_rows": [
+      31,
+      32,
+      108
+    ],
+    "sha256": "06745e76de4dfe4f80072a1a10bfbee84c7ed303aade6bac9e1b2eafcd17aee1",
+    "timestamp_tag": 20,
+    "total_rows": 419
+  },
+  "independent_source_groups_previously_absent": 4,
+  "limits": [
+    "Six of the seven cases condition their producer-skew interpretation on a consensus model permitting timestamp latitude. Ethereum post-Merge execution payload time is prescribed by slot. TC20 is only an exact-second view gate; missing slots or target seconds outside the slot schedule suffice.",
+    "No production finding was inferred from an ordinary deadline or detector output. For an author-designed scanner fixture the pre-existing positive test is the label.",
+    "PalepuHarika gives no project-wide source-redistribution permission and the cleaned HF card has no explicit repository-wide license. Preserve links/digests and review rights before external mirroring.",
+    "Source locations are curator aligned unless the precise numeric lines were supplied by the author; two aligned HF records have exact operational lines listed by the author."
+  ],
+  "provenance_groups": {
+    "AlamTonoy/timestamp_dependence": 1,
+    "PalepuHarika/SMAI": 1,
+    "Tenyokj/SCSL": 1,
+    "minarichan/chainsentry": 1,
+    "zkaedi/solidity-vulnerability-energy-signatures-cleaned": 3
+  },
+  "real_audit_additions": 0,
+  "same_publisher_as_existing_time_item": [
+    "TIME-04"
+  ],
+  "scope": "2026-01-01 to 2026-11-21 UTC, upstream source-labeled defensive educational programs. Baseline target-labeled-contracts-2026-v2. Search of publications and source archives is nonexhaustive.",
+  "screened_exclusions": [
+    {
+      "candidate": "HEO-80",
+      "reason": "Timestamp supplies lottery parity. No separate temporal entitlement.",
+      "source": "https://github.com/HEO-80/solidity-security-patterns/tree/466b9e3425639de62ed6b724a027661f21aa1032/contracts/08-timestamp-dependence"
+    },
+    {
+      "candidate": "PalepuHarika/SMAI held-out negatives and near clones",
+      "reason": "Ten renamed Phase4 positives implement the same modulo-10 win condition, distinct from positive TC20; ordinary monotonic timelock TC21 is author-labeled safe.",
+      "source": "https://github.com/PalepuHarika/SMAI/tree/e33be4c9c926a30bbdc3e164b1f3aa72b93e5634/datasets/held_out"
+    },
+    {
+      "candidate": "Rey-LLM FG-35",
+      "reason": "saleStart is always zero, with no constructor/setter. The new payable purchase can never meet its gate in the studied chain setting. No discretionary timing that would alter the result is identified.",
+      "source": "https://github.com/Rey-LLM/foundry-invariant-vault-patterns/blob/ae1f1b4f28d586669369bb5b49b8f1a8811993b9/tests/foundryguard/fixtures/ultrapack/weak/fg35_timestamp_equality.sol"
+    },
+    {
+      "candidate": "ITherso/monolith-test",
+      "reason": "Search hits concern host filesystem timestamps and unrelated prose; no tracked Solidity file was identified.",
+      "source": "https://github.com/ITherso/monolith-test"
+    },
+    {
+      "candidate": "Digital Deed",
+      "reason": "Issuer says there is no timestamp manipulation risk; no confirmed or deliberate positive.",
+      "source": "https://github.com/folip01/Digital-Deed-RWA-project"
+    },
+    {
+      "candidate": "abroskii/solidity-vuln-scanner",
+      "reason": "Author commentary identifies the lottery as manipulable; the independent conditional in payout accepts a caller-supplied deadline and caller-supplied destination. No separately supported clock vulnerability at payout.",
+      "source": "https://github.com/abroskii/solidity-vuln-scanner"
+    },
+    {
+      "candidate": "aniskabachar/Smart_Contract_Auditor",
+      "reason": "Its timed crowdsale exercise explicitly cites the earlier SWC-registry sample, available in SmartBugs.",
+      "source": "https://github.com/aniskabachar/Smart_Contract_Auditor"
+    },
+    {
+      "candidate": "UnifiedBench",
+      "reason": "Published benchmark explicitly combines old SolidiFI, SmartBugs and CVE sources.",
+      "source": "https://github.com/EnisSard/UnifiedBench"
+    },
+    {
+      "candidate": "OWASP SCWE-031 / SCWE-065",
+      "reason": "Candidate vulnerable source predates 2026; a newer edit does not establish a new evaluated target.",
+      "source": "https://github.com/OWASP/owasp-scs"
+    },
+    {
+      "candidate": "DefiAudit0x/smart-contract-auditor",
+      "reason": "Target in benchmarks/timestamp compares block.timestamp to block.number + delay (unit mix). A second author fixture saves an ordinary claim bit until a constructor deadline, with no documented sensitive clock mechanism beyond generic expiry.",
+      "source": "https://github.com/DefiAudit0x/smart-contract-auditor"
+    },
+    {
+      "candidate": "GitHub Chinese-language audit portfolios and forks",
+      "reason": "Old compiler-era token sources lack support for initial 2026 generation or first independent labeling; analyzer support or a captured screenshot alone is insufficient.",
+      "source": "https://github.com/yaxueliu/blockchain-vulnerability-detection"
+    },
+    {
+      "candidate": "AmirIqbal1, charonsec, Blockhertz",
+      "reason": "The relevant named modules use block timestamp for lottery outcomes. No separately supported time dependency qualified.",
+      "source": "https://github.com/AmirIqbal1/contracthunter-vulnerable-lab"
+    },
+    {
+      "candidate": "zkAedi 3013 and 3014",
+      "reason": "3013 proposes different timestamps for transactions in one block while the contract records the block time for both. 3014 orders by a strict comparison of timestamps on an append-only chronological list; same-block records tie and the code preserves their order. Rejected.",
+      "source": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+    },
+    {
+      "candidate": "zkAedi 3011 and batch 1608–1692",
+      "reason": "3011 duplicates the open bidding mechanism in stronger sibling 0059; generic 1608-series records are two renamed templates (timestamp RNG or a broad 365-day gate), including titles that disagree with their code.",
+      "source": "https://huggingface.co/datasets/zkaedi/solidity-vulnerability-energy-signatures-cleaned/blob/622b974c81c9b27c74d1f9212064a623285f8b83/data/train-00000-of-00001.parquet"
+    },
+    {
+      "candidate": "AlamTonoy generated/historical layers",
+      "reason": "One distinct continuous-amount exemplar retained. Repeated names per 100-template group, old incident reconstructions, plain scheduling, and RNG-only examples do not increase time counts.",
+      "source": "https://github.com/AlamTonoy/timestamp_dependence/blob/9a7117b01bc8eb110b1288b4f2eb8db2e858bbe4/README.md"
+    },
+    {
+      "candidate": "xj210 HF mirrors, earlier same-name corpora",
+      "reason": "The same-named GitmateAI collection dates to May 2025; greatestyapper/solidity_errors_and_vulnerabilities dates to August 2025. No evidence of newly introduced paired examples in the 2026 mirrors.",
+      "source": "https://huggingface.co/datasets/GitmateAI/solidity_vulnerability_audit_dataset"
+    },
+    {
+      "candidate": "HF bulk benchmark export",
+      "reason": "Card describes an export of older SmartBugs and SolidiFI benchmark data.",
+      "source": "https://huggingface.co/datasets/pranay5255/smart-contract-vulnerability-benchmarks"
+    },
+    {
+      "candidate": "SARMF-Bench",
+      "reason": "Authors specify five categories, with no SWC-116-class time target.",
+      "source": "https://www.cambridge.org/engage/coe/article-details/69bbb18e4770e67d921afece"
+    }
+  ],
+  "time_positives_in_prior_education": 1
+}

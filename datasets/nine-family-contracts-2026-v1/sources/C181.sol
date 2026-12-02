@@ -1,0 +1,417 @@
+                               
+pragma solidity ^0.8.28;
+
+import { IERC20 } from "@openzeppelin/contracts/token/ERC20/IERC20.sol";
+import { SafeERC20 } from "@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol";
+import { Math } from "@openzeppelin/contracts/utils/math/Math.sol";
+import { EnumerableSet } from "@openzeppelin/contracts/utils/structs/EnumerableSet.sol";
+import { Time } from "@openzeppelin/contracts/utils/types/Time.sol";
+
+import {
+    AccessControlEnumerableUpgradeable
+} from "@openzeppelin/contracts-upgradeable/access/extensions/AccessControlEnumerableUpgradeable.sol";
+import { UUPSUpgradeable } from "@openzeppelin/contracts-upgradeable/proxy/utils/UUPSUpgradeable.sol";
+import { ERC20Upgradeable } from "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol";
+import {
+    ERC20PermitUpgradeable
+} from "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20PermitUpgradeable.sol";
+import {
+    ERC20VotesUpgradeable
+} from "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC20VotesUpgradeable.sol";
+import { ERC4626Upgradeable } from "@openzeppelin/contracts-upgradeable/token/ERC20/extensions/ERC4626Upgradeable.sol";
+import { NoncesUpgradeable } from "@openzeppelin/contracts-upgradeable/utils/NoncesUpgradeable.sol";
+
+import { UD60x18 } from "@prb/math/src/UD60x18.sol";
+
+import { Versioned } from "../utils/Versioned.sol";
+import { UnstakingManager } from "./UnstakingManager.sol";
+
+uint256 constant MAX_UNSTAKING_DELAY = 4 weeks;       
+uint256 constant MAX_REWARD_HALF_LIFE = 2 weeks;       
+uint256 constant MIN_REWARD_HALF_LIFE = 1 days;       
+
+uint256 constant LN_2 = 0.693147180559945309e18;                   
+
+uint256 constant SCALAR = 1e18;       
+
+   
+                      
+                                                        
+                                                                                                        
+                                                                                                                     
+                                                                             
+  
+                                                                                                                       
+   
+contract StakingVault is
+    ERC4626Upgradeable,
+    ERC20PermitUpgradeable,
+    ERC20VotesUpgradeable,
+    AccessControlEnumerableUpgradeable,
+    Versioned,
+    UUPSUpgradeable
+{
+    using EnumerableSet for EnumerableSet.AddressSet;
+
+    EnumerableSet.AddressSet private rewardTokens;
+    uint256 public rewardRatio;          
+
+    UnstakingManager public unstakingManager;
+    uint256 public unstakingDelay;       
+
+    struct RewardInfo {
+        uint256 payoutLastPaid;       
+        uint256 rewardIndex;                              
+          
+        uint256 balanceAccounted;            
+        uint256 balanceLastKnown;            
+        uint256 totalClaimed;            
+    }
+
+    struct UserRewardInfo {
+        uint256 lastRewardIndex;                              
+        uint256 accruedRewards;            
+    }
+
+    mapping(address token => RewardInfo rewardInfo) public rewardTrackers;
+    mapping(address token => bool isDisallowed) public disallowedRewardTokens;
+    mapping(address token => mapping(address user => UserRewardInfo userReward)) public userRewardTrackers;
+
+    uint256 private totalDeposited;           
+    uint256 private nativeRewardsLastPaid;       
+
+    error Vault__InvalidRewardToken(address rewardToken);
+    error Vault__DisallowedRewardToken(address rewardToken);
+    error Vault__RewardAlreadyRegistered();
+    error Vault__RewardNotRegistered();
+    error Vault__InvalidUnstakingDelay();
+    error Vault__InvalidRewardsHalfLife();
+    error Vault__InvalidAdmin(address admin);
+
+    event UnstakingDelaySet(uint256 delay);
+    event RewardTokenAdded(address rewardToken);
+    event RewardTokenRemoved(address rewardToken);
+    event RewardsClaimed(address user, address rewardToken, uint256 amount);
+    event RewardRatioSet(uint256 rewardRatio, uint256 halfLife);
+
+    constructor() {
+        _disableInitializers();
+    }
+
+                                      
+                                          
+                                                                    
+                                                       
+                                                                     
+                                                                                           
+    function initialize(
+        string memory _name,
+        string memory _symbol,
+        IERC20 _underlying,
+        address _initialAdmin,
+        uint256 _rewardPeriod,
+        uint256 _unstakingDelay
+    ) external initializer {
+        require(_initialAdmin != address(0), Vault__InvalidAdmin(_initialAdmin));
+
+        __ERC4626_init(_underlying);
+        __ERC20_init(_name, _symbol);
+        __ERC20Permit_init(_name);
+        __ERC20Votes_init();
+        __AccessControlEnumerable_init();
+        __UUPSUpgradeable_init();
+        
+        _grantRole(DEFAULT_ADMIN_ROLE, _initialAdmin);
+
+        _setRewardRatio(_rewardPeriod);
+        _setUnstakingDelay(_unstakingDelay);
+
+        unstakingManager = new UnstakingManager(_underlying);
+
+        nativeRewardsLastPaid = block.timestamp;
+    }
+
+       
+                                                      
+                                                                          
+       
+    function _authorizeUpgrade(address newImplementation) internal override onlyRole(DEFAULT_ADMIN_ROLE) { }
+
+       
+                         
+       
+    function depositAndDelegate(uint256 assets) external returns (uint256 shares) {
+        shares = deposit(assets, msg.sender);
+
+        _delegate(msg.sender, msg.sender);
+    }
+
+    function totalAssets() public view override returns (uint256) {
+                                         
+        return totalDeposited + _currentAccountedNativeRewards();
+    }
+
+    function _currentAccountedNativeRewards() internal view returns (uint256) {
+        uint256 elapsed = block.timestamp - nativeRewardsLastPaid;
+        uint256 rewardsBalance = IERC20(asset()).balanceOf(address(this)) - totalDeposited;
+
+        return _calculateHandout(rewardsBalance, elapsed);
+    }
+
+    function _deposit(address caller, address receiver, uint256 assets, uint256 shares)
+        internal
+        override
+        accrueRewards(caller, receiver)
+    {
+        totalDeposited += assets;
+        super._deposit(caller, receiver, assets, shares);
+    }
+
+       
+                     
+       
+    function _withdraw(address _caller, address _receiver, address _owner, uint256 _assets, uint256 _shares)
+        internal
+        override
+        accrueRewards(_owner, _receiver)
+    {
+        totalDeposited -= _assets;
+
+        if (unstakingDelay == 0) {
+            super._withdraw(_caller, _receiver, _owner, _assets, _shares);
+        } else {
+                                                                                                        
+            if (_caller != _owner) {
+                _spendAllowance(_owner, _caller, _shares);
+            }
+
+                                     
+            _burn(_owner, _shares);
+
+            SafeERC20.forceApprove(IERC20(asset()), address(unstakingManager), _assets);
+            unstakingManager.createLock(_receiver, _assets, block.timestamp + unstakingDelay);
+
+            emit Withdraw(_caller, _receiver, _owner, _assets, _shares);
+        }
+    }
+
+                                             
+    function setUnstakingDelay(uint256 _delay) external onlyRole(DEFAULT_ADMIN_ROLE) {
+        _setUnstakingDelay(_delay);
+    }
+
+                                             
+    function _setUnstakingDelay(uint256 _delay) internal {
+        require(_delay <= MAX_UNSTAKING_DELAY, Vault__InvalidUnstakingDelay());
+
+        unstakingDelay = _delay;
+        emit UnstakingDelaySet(_delay);
+    }
+
+       
+                              
+       
+                                               
+    function addRewardToken(address _rewardToken) external onlyRole(DEFAULT_ADMIN_ROLE) {
+        require(_rewardToken != address(this) && _rewardToken != asset(), Vault__InvalidRewardToken(_rewardToken));
+        require(!disallowedRewardTokens[_rewardToken], Vault__DisallowedRewardToken(_rewardToken));
+        require(rewardTokens.add(_rewardToken), Vault__RewardAlreadyRegistered());
+
+        RewardInfo storage rewardInfo = rewardTrackers[_rewardToken];
+
+        rewardInfo.payoutLastPaid = block.timestamp;
+        rewardInfo.balanceLastKnown = IERC20(_rewardToken).balanceOf(address(this));
+
+        emit RewardTokenAdded(_rewardToken);
+    }
+
+                                                  
+    function removeRewardToken(address _rewardToken) external onlyRole(DEFAULT_ADMIN_ROLE) {
+        disallowedRewardTokens[_rewardToken] = true;
+
+        require(rewardTokens.remove(_rewardToken), Vault__RewardNotRegistered());
+
+        emit RewardTokenRemoved(_rewardToken);
+    }
+
+                               
+                                                                       
+                                                            
+                                                                    
+    function claimRewards(address[] calldata _rewardTokens)
+        external
+        accrueRewards(msg.sender, msg.sender)
+        returns (uint256[] memory claimableRewards)
+    {
+        claimableRewards = new uint256[](_rewardTokens.length);
+
+        for (uint256 i; i < _rewardTokens.length; i++) {
+            address _rewardToken = _rewardTokens[i];
+
+            RewardInfo storage rewardInfo = rewardTrackers[_rewardToken];
+            UserRewardInfo storage userRewardTracker = userRewardTrackers[_rewardToken][msg.sender];
+
+            claimableRewards[i] = userRewardTracker.accruedRewards;
+
+            if (claimableRewards[i] != 0) {
+                                       
+                rewardInfo.totalClaimed += claimableRewards[i];
+                userRewardTracker.accruedRewards = 0;
+
+                SafeERC20.safeTransfer(IERC20(_rewardToken), msg.sender, claimableRewards[i]);
+
+                emit RewardsClaimed(msg.sender, _rewardToken, claimableRewards[i]);
+            }
+        }
+    }
+
+    function getAllRewardTokens() external view returns (address[] memory) {
+        return rewardTokens.values();
+    }
+
+       
+                           
+       
+                                 
+    function setRewardRatio(uint256 rewardHalfLife) external onlyRole(DEFAULT_ADMIN_ROLE) {
+        _setRewardRatio(rewardHalfLife);
+    }
+
+                                  
+    function _setRewardRatio(uint256 _rewardHalfLife) internal accrueRewards(msg.sender, msg.sender) {
+        require(
+            _rewardHalfLife <= MAX_REWARD_HALF_LIFE && _rewardHalfLife >= MIN_REWARD_HALF_LIFE,
+            Vault__InvalidRewardsHalfLife()
+        );
+
+                                  
+        rewardRatio = LN_2 / _rewardHalfLife;
+
+        emit RewardRatioSet(rewardRatio, _rewardHalfLife);
+    }
+
+    function poke() external accrueRewards(msg.sender, msg.sender) { }
+
+    modifier accrueRewards(address _caller, address _receiver) {
+        _accrueRewards(_caller, _receiver);
+        _;
+    }
+
+    function _accrueRewards(address _caller, address _receiver) internal {
+        address[] memory _rewardTokens = rewardTokens.values();
+        uint256 _rewardTokensLength = _rewardTokens.length;
+
+        for (uint256 i; i < _rewardTokensLength; i++) {
+            address rewardToken = _rewardTokens[i];
+
+            _accrueRewards(rewardToken);
+            _accrueUser(_receiver, rewardToken);
+
+                                                                                     
+                                                                
+                                                                                
+            if (_receiver != _caller) {
+                _accrueUser(_caller, rewardToken);
+            }
+        }
+
+           
+                                                   
+           
+        totalDeposited += _currentAccountedNativeRewards();
+        nativeRewardsLastPaid = block.timestamp;
+    }
+
+    function _accrueRewards(address _rewardToken) internal {
+        RewardInfo storage rewardInfo = rewardTrackers[_rewardToken];
+
+        uint256 balanceLastKnown = rewardInfo.balanceLastKnown;
+        rewardInfo.balanceLastKnown = IERC20(_rewardToken).balanceOf(address(this)) + rewardInfo.totalClaimed;
+
+        uint256 elapsed = block.timestamp - rewardInfo.payoutLastPaid;
+        uint256 unaccountedBalance = balanceLastKnown - rewardInfo.balanceAccounted;
+        uint256 tokensToHandout = _calculateHandout(unaccountedBalance, elapsed);
+
+        if (tokensToHandout != 0) {
+                                                                               
+            uint256 deltaIndex = (SCALAR * tokensToHandout * uint256(10 ** decimals())) / totalSupply();
+
+                                                                       
+            rewardInfo.rewardIndex += deltaIndex;
+            rewardInfo.balanceAccounted += tokensToHandout;
+        }
+
+        rewardInfo.payoutLastPaid = block.timestamp;
+    }
+
+    function _accrueUser(address _user, address _rewardToken) internal {
+        if (_user == address(0)) {
+            return;
+        }
+
+        RewardInfo memory rewardInfo = rewardTrackers[_rewardToken];
+        UserRewardInfo storage userRewardTracker = userRewardTrackers[_rewardToken][_user];
+
+                                     
+        uint256 deltaIndex = rewardInfo.rewardIndex - userRewardTracker.lastRewardIndex;
+
+        if (deltaIndex != 0) {
+                                                                                             
+                                                                               
+            uint256 supplierDelta = (balanceOf(_user) * deltaIndex) / uint256(10 ** decimals()) / SCALAR;
+
+                                   
+            userRewardTracker.accruedRewards += supplierDelta;
+            userRewardTracker.lastRewardIndex = rewardInfo.rewardIndex;
+        }
+    }
+
+       
+                                     
+       
+    function _calculateHandout(uint256 balanceAvailable, uint256 elapsed)
+        internal
+        view
+        returns (uint256 tokensToHandout)
+    {
+                                                            
+        if (balanceAvailable == 0 || elapsed == 0 || totalSupply() == 0) {
+            return 0;
+        }
+
+        uint256 handoutPercentage = 1e18 - UD60x18.wrap(1e18 - rewardRatio).powu(elapsed).unwrap() - 1;               
+
+                                                         
+        tokensToHandout = (balanceAvailable * handoutPercentage) / 1e18;
+    }
+
+       
+                
+       
+    function _update(address from, address to, uint256 value)
+        internal
+        override(ERC20Upgradeable, ERC20VotesUpgradeable)
+        accrueRewards(from, to)
+    {
+        super._update(from, to, value);
+    }
+
+    function nonces(address _owner) public view override(ERC20PermitUpgradeable, NoncesUpgradeable) returns (uint256) {
+        return super.nonces(_owner);
+    }
+
+    function decimals() public view virtual override(ERC20Upgradeable, ERC4626Upgradeable) returns (uint8) {
+        return super.decimals();
+    }
+
+       
+                    
+       
+    function clock() public view override returns (uint48) {
+        return Time.timestamp();
+    }
+
+    function CLOCK_MODE() public pure override returns (string memory) {
+        return "mode=timestamp";
+    }
+}

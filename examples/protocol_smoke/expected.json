@@ -1,0 +1,41 @@
+{
+  "purpose": "Hand-written protocol regression cases, not benchmark accuracy; expectations never enter model prompts",
+  "cases": [
+    {
+      "id": "unchecked_positive",
+      "status": "ok",
+      "label": "SWC-104",
+      "candidates": 1
+    },
+    {
+      "id": "checked_negative",
+      "status": "ok",
+      "label": "no_target",
+      "candidates": 1
+    },
+    {
+      "id": "reentrant_positive",
+      "status": "ok",
+      "label": "SWC-107",
+      "candidates": 1
+    },
+    {
+      "id": "locked_negative",
+      "status": "ok",
+      "label": "no_target",
+      "candidates": 1
+    },
+    {
+      "id": "missing_guard",
+      "status": "incomplete",
+      "label": null,
+      "candidates": 1
+    },
+    {
+      "id": "multiple_reports",
+      "status": "ok",
+      "label": "SWC-104",
+      "candidates": 2
+    }
+  ]
+}
